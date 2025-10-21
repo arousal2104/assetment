@@ -1,0 +1,271 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  バーコードやQRコード、RFIDの活用で正確かつ効率的な棚卸を実現
+  ----------------
+*/
+
+.ac_rfid {
+
+  .containers-s {
+    padding: 120px 15px;
+    @media #{vars.$sp} {
+      padding: 40px 15px;
+    }
+  }
+
+  .hero-col2 {
+    height: 450px;
+    @media #{vars.$sp} {
+      height: auto;
+    }
+    &__img {
+      img {
+        width: 490px;
+        @media #{vars.$sp} {
+          width: 75%;
+        }
+      }
+    }
+  }
+
+  .break {
+    position: relative;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      margin: auto;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-right: 130px solid transparent;
+      border-left: 130px solid transparent;
+      border-top: 60px solid #ffffff;
+      border-bottom: 0;
+      @media #{vars.$sp} {
+        border-style: solid;
+        border-right: 60px solid transparent;
+        border-left: 60px solid transparent;
+        border-top: 30px solid #ffffff;
+        border-bottom: 0;
+      }
+    }
+    .issue__balloon {
+      margin-right: 250px;
+      @media #{vars.$tab} {
+        margin-right: 150px;
+      }
+      @media #{vars.$sp} {
+        margin-right: 0;
+      }
+    }
+    .issue__txt--01 {
+      @media #{vars.$tab} {
+        text-align: center;
+      }
+    }
+    .issue__txt--03 {
+      padding-left: 112px;
+      @media #{vars.$tab} {
+        padding-left: 50px;
+      }
+      @media #{vars.$sp}  {
+        padding-left: 0;
+      }
+    }
+  }
+
+  .summary {
+    background: #F9F5EE;
+    .lead {
+      text-align: left;
+      font-weight: normal;
+      margin-bottom: 40px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+    }
+    .accident {
+      font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+      font-weight: bold;
+      text-align: center;
+      color: #B81C21;
+      text-decoration: underline;
+      margin-bottom: 65px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+      .txt-link {
+        padding-left: 40px;
+        position: relative;
+        @media #{vars.$sp} {
+          padding-left: 30px;
+        }
+        &::before {
+          content: none;
+        }
+        &::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          margin: auto;
+          width: 30px;
+          height: 26px;
+          background: url("../img/common/accident.svg") 50% / contain no-repeat;
+          @media #{vars.$sp} {
+            width: 20px;
+            height: 16px;
+          }
+        }
+      }
+    }
+    .area {
+      background: #fff;
+      padding: 50px 75px 60px;
+      @media #{vars.$sp} {
+        padding: 20px 15px 30px;
+      }
+      &:not(:last-child) {
+        margin-bottom: 65px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        font-weight: bold;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #CCC;
+        margin-bottom: 40px;
+        @media #{vars.$sp} {
+          padding-bottom: 10px;
+          margin-bottom: 20px;
+        }
+        &.v2 {
+          span {
+            &::before {
+              content: "2";
+            }
+          }
+        }
+        span {
+          display: inline-block;
+          font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          color: #B81C22;
+          position: relative;
+          padding: 0 1.5em;
+          margin-right: 15px;
+          @media #{vars.$sp} {
+            padding-right: 0;
+            margin-right: 0;
+            padding-bottom: 20px;
+            margin-bottom: 5px;
+          }
+          &::before {
+            content: "1";
+            position: absolute;
+            top: 0;
+            left: 0;
+            font-size: clamp(16px, (27 / vars.$max * 100vw), 27px);
+            line-height: 1;
+            @media #{vars.$sp} {
+              line-height: 1.5;
+            }
+          }
+          &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            margin: auto;
+            width: 10px;
+            height: 10px;
+            border-top: 1px solid #262626;
+            border-right: 1px solid #262626;
+            transform: rotate(45deg);
+            @media #{vars.$sp} {
+              left: 0;
+              bottom: 5px;
+              top: auto;
+              transform: rotate(135deg);
+            }
+          }
+        }
+        b {
+          font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+          @media #{vars.$sp} {
+            width: 100%;
+            text-align: center;
+          }
+        }
+      }
+      &__box {
+        .item {
+          &__box {
+            width: calc(100% - 45% - 40px);
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            p {
+              &:not(:last-child) {
+                margin-bottom: 1.5em;
+              }
+            }
+          }
+          &__img {
+            width: 45%;
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+          }
+        }
+        &.v2 {
+          .item {
+            &__box {
+              width: calc(100% - 35% - 40px);
+              @media #{vars.$sp} {
+                width: 100%;
+              }
+            }
+            &__img {
+              width: 35%;
+              @media #{vars.$sp} {
+                width: 100%;
+              }
+            }
+          }
+        }
+        .note {
+          margin-top: 30px;
+          @media #{vars.$sp} {
+            margin-top: 15px;
+          }
+        }
+      }
+    }
+    .brand {
+      margin-top: 120px;
+      @media #{vars.$sp} {
+        margin-top: 30px;
+      }
+    }
+  }
+
+  .each-column {
+    background: #fff;
+    .more.white {
+      background: #f5f5f5;
+      border: 1px solid #f5f5f5;
+      &:hover {
+        background: #b81c22;
+        color: #fff;
+      }
+    }
+  }
+
+}

@@ -1,0 +1,98 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  ニュース
+  ----------------
+*/
+
+.news {
+
+  &__box {
+    position: relative;
+    .ttl-primary-lower {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    .group {
+      &:not(:last-child) {
+        margin-bottom: 75px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        padding: 0 0 10px 25px;
+        border-bottom: 1px solid #B1B1B1;
+        border-left: 6px solid #B81C21;
+        font-weight: bold;
+        margin-bottom: 30px;
+        position: relative;
+        @media #{vars.$sp} {
+          padding: 0 0 10px 15px;
+          border-left: 4px solid #B81C21;
+          margin-bottom: 20px;
+          align-items: flex-start;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          bottom: -1px;
+          width: 70px;
+          height: 1px;
+          background: #B81C21;
+        }
+        .ttl {
+          font-size: clamp(18px, (22 / vars.$max * 100vw), 22px);
+        }
+        .time {
+          display: inline-block;
+          @media #{vars.$sp} {
+          }
+        }
+        .cat {
+          display: inline-block;
+          font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+          font-weight: 500;
+          background: #fff;
+          color: #B81C22;
+          border: 1px solid #B81C22;
+          border-radius: 20px;
+        }
+      }
+      &__txt {
+        p {
+          &:not(:last-child) {
+            margin-bottom: 1em;
+          }
+        }
+        figure {
+          &:not(:last-child) {
+            margin-bottom: 1em;
+          }
+        }
+        a {
+          color: #b81c21;
+          text-decoration: underline;
+          &:hover {
+            text-decoration: none;
+          }
+        }
+        .youtube {
+          position: relative;
+          width: 100%;
+          max-width: 660px;
+          margin: 0px auto;
+          aspect-ratio: 16 / 9;
+          iframe {
+            width: 100%;
+            height: 100%;
+          }
+        }
+      }
+    }
+  }
+
+}

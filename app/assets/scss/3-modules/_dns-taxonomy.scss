@@ -1,0 +1,194 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  taxonomy
+  ----------------
+*/
+
+.dns {
+  .article {
+    &__ttl {
+      font-size: clamp(20px, (36 / 1200 * 100vw), 36px);
+      font-weight: bold;
+      margin-bottom: 40px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+    }
+    &__sub {
+      font-size: clamp(18px, (28 / 1200 * 100vw), 28px);
+      font-weight: bold;
+      margin-bottom: 40px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+    }
+    &__lead {
+      font-size: clamp(18px, (22 / 1200 * 100vw), 22px);
+      margin-bottom: 70px;
+      color: #333333;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    &__wrap {
+      margin-bottom: 70px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+      .item {
+        padding: 30px 0;
+        border-bottom: 1px solid #DDD;
+        @media #{vars.$sp} {
+          padding: 15px 0;
+        }
+        &__img {
+          width: 33%;
+          text-align: center;
+          @media #{vars.$sp} {
+            width: 85%;
+            margin: 0 auto 15px;
+          }
+          img {
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
+          }
+        }
+        &__box {
+          width: calc(100% - 33% - 30px);
+          @media #{vars.$sp} {
+            width: 100%;
+          }
+          &--ttl {
+            font-size: clamp(16px, (20 / 1200 * 100vw), 20px);
+            font-weight: bold;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            overflow: hidden;
+            margin-bottom: 10px;
+          }
+          &--row {
+            margin-bottom: 10px;
+            span {
+              display: inline-block;
+            }
+            .cat {
+              display: inline-block;
+              text-align: center;
+              line-height: 1.4;
+              font-size: clamp(12px, (14 / 1200 * 100vw), 14px);
+              padding: 5px 15px;
+              color: #fff;
+              background: #0D5BAB;
+              @media #{vars.$sp} {
+                padding: 5px;
+              }
+            }
+          }
+          &--lead {
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            overflow: hidden;
+          }
+        }
+      }
+    }
+    &__toc {
+      margin: 40px 0 15px;
+      @media #{vars.$sp} {
+        margin-top: 20px;
+      }
+      &--ttl {
+        font-size: clamp(16px, (20 / 1200 * 100vw), 20px);
+        font-weight: bold;
+        margin-bottom: 15px;
+      }
+      &--list {
+        padding: 30px 35px;
+        border: 1px solid #B81C21;
+        @media #{vars.$sp} {
+          padding: 15px;
+        }
+        dl {
+          &:not(:last-child) {
+            margin-bottom: 5px;
+          }
+          dt {
+            padding-left: 1.5em;
+            position: relative;
+            &::before {
+              content: "";
+              position: absolute;
+              top: 10px;
+              left: 0;
+              width: 14px;
+              height: 10px;
+              background: url("../img/dns/common/check.svg") 50% / contain no-repeat;
+            } 
+          }
+          dd {
+            margin-bottom: 5px;
+            ul {
+              padding-left: 1.5em;
+              li {
+                list-style: disc;
+              }
+            }
+          }
+        }
+      }
+    }
+    &__desc {
+      margin-bottom: 15px;
+    }
+    &__tel {
+      margin-top: 40px;
+      @media #{vars.$sp} {
+        margin-top: 20px;
+      }
+      a {
+        color: #B81C21;
+        font-size: clamp(20px, (34 / 1200 * 100vw), 34px);
+        font-weight: bold;
+        padding-left: 40px;
+        position: relative;
+        &::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          margin: auto;
+          width: 30px;
+          height: 30px;
+          background: url("../img/dns/common/tel.svg") 50% / contain no-repeat;
+        }
+        span {
+          font-size: clamp(14px, (18 / 1200 * 100vw), 18px);
+          font-weight: 500;
+        }
+      }
+    }
+    &__img {
+      margin-bottom: 40px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+      figure {
+        width: calc(100% / 2 - 10px);
+      }
+    }
+    &__list {
+      padding-left: 1.5em;
+      margin-bottom: 15px;
+      li {
+        list-style: disc;
+        &::marker {
+          color: #DC1E28;
+        }
+      }
+    }
+  }
+}

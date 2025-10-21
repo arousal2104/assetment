@@ -1,0 +1,14 @@
+/*
+Theme Name: assetment
+Author: 
+Description: 
+*/
+@media (max-width: 767px) {
+  .voice .containers-s2 {
+    padding: 40px 15px 0;
+  }
+}
+
+.voice .containers-s2 {
+  padding: 120px 15px 0;
+}

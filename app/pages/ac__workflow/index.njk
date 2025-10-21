@@ -1,0 +1,130 @@
+{% extends "layout/ac-default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "ラベル管理でIT機器を棚卸" %}
+{% set description = "バーコードやQRコード、RFIDを活用したラベル管理による棚卸を実施することで、すべての社内パソコンの所在を徹底管理することができ、セキュリティリスクの抑止につながります。ラベル管理による棚卸の方法とメリットを紹介します。" %}
+{% set keywords = "ラベル管理" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="ac_workflow">
+
+  <section class="hero-col2">
+    <div class="containers flex aiC sp-reverse">
+      <div class="breadcrumb">
+        <ul class="flex fS">
+          <li><a href="/">TOP</a></li>
+          <li><a href="/ac/">Assetment Neo for 経理</a></li>
+          <li>ワークフローで「責任所在」を明確化</li>
+        </ul>
+      </div>
+      <div class="hero-col2__box">
+        <div class="hero-col2__box--sub">「いいかげんな実査を防止したい」とお考えの経理責任者様へ</div>
+        <h1 class="ttl-primary-lower">棚卸の結果報告をワークフローで行い<br class="pc-only">「責任所在」を明確化</h1>
+        <div class="hero-col2__box--lead">固定資産の棚卸業務をシステム化して<br class="sp-only">ミスや不正を防止</div>
+        <div class="flex fS hero-col2__box--btn">
+          <a href="/ac/service_material/" class="more">資料ダウンロード</a>
+          <a href="/ac/contact/" class="more red">まずは相談する</a>
+        </div>
+      </div>
+      <figure class="hero-col2__img core"><img src="/assets/img/workflow/img-hero.svg" alt="「責任所在」を明確化" loading="lazy" decoding="async" width="441" height="270"></figure>
+    </div>
+  </section>
+
+  <section class="break">
+    <div class="containers-s">
+      <h2 class="ttl-secondary">現場部門のいいかげんな棚卸。経理の責任になっていませんか？</h2>
+      <div class="issue">
+        <ul class="issue__balloon">
+          <li class="issue__txt issue__txt--01"><span>現場部門が実査をちゃんと行わず、<br>すべて「資産あり」と報告してくる</span></li>
+          <li class="issue__txt issue__txt--02"><span>棚卸を各部門に依頼しても、<br>上長は部下に任せっきりで自身は関与しない</span></li>
+          <li class="issue__txt issue__txt--03"><span>現場部門にちゃんと棚卸を行ってほしいが、<br>経理の指導が悪いと責任転嫁される</span></li>
+        </ul>
+        <figure class="issue__img"><img src="/assets/img/is/img-break01-ac.svg" alt="現場部門のいいかげんな棚卸。経理の責任になっていませんか？" loading="lazy" decoding="async" width="360" height="230"></figure>
+      </div>
+      <h3 class="break__ttl">固定資産管理システムだけでは、固定資産台帳の不備は防止できません。<br><span>組織間の責任分界点を明確にする棚卸業務が必要です。</span></h3>
+      <div class="taC"><a href="/ac/" class="txt-link non">物品管理システムと固定資産管理システムの違いはこちら</a></div>
+    </div>
+  </section>
+
+  <section class="summary">
+    <div class="containers-s">
+      <h2 class="ttl-secondary">物品管理のシステム化で台帳不備や不明資産を把握</h2>
+      <div class="lead">Assetment Neoは資産の『物品管理』に特化したシステムです。減価償却計算を行う固定資産管理システムとは異なり、物品管理を行う上で、正確な固定資産台帳を保全することができるシステムです。</div>
+      <div class="area">
+        <h3 class="area__ttl">棚卸完了報告をワークフローで行い「責任所在」を明確化</h3>
+        <div class="area__box">
+          <h4 class="area__box--ttl">いい加減な棚卸の原因は、現場部門からの棚卸結果の報告方法にあります。</h4>
+          <div class="area__box--txt">棚卸を担当者間のやり取りで終わらせてしまうと部門責任の考え方が薄くなってしまいます。結果としていいかげんな棚卸になったり、ミスが起きた際に責任転嫁がおこることもあります。<br><b>この問題は、現場部門の棚卸担当者が作業完了後、上長に承認を得て、上長から経理部門へ稟議するワークフローを作ることで解決できます。</b>部門の責任者として承認した棚卸作業となるため、責任所在を明確にすることができます。</div>
+          <div class="scroll">
+            <figure class="area__box--img"><img src="/assets/img/workflow/img-summary01.svg" alt="棚卸を担当者間のやり取りしていると…" loading="lazy" decoding="async" width="745" height="565"></figure>
+          </div>
+        </div>
+      </div>
+      <div class="area">
+        <h3 class="area__ttl">棚卸結果の報告で注意喚起。ミスや不正の抑止に。</h3>
+        <div class="area__box">
+          <h4 class="area__box--ttl">現場部門のいいかげんな棚卸は経理が責任を負うべきものではありません。<br>経理部門の責任は、各部門の実査の作業結果をまとめて正確に報告することです。</h4>
+          <div class="flex aiC gap40 item">
+            <div class="item__box">
+              <p>実査の精度は現場部門の責任であり、各部門の結果をまとめて会社に報告するのが経理部門の責任です。</p>
+              <p>その報告の際、部門ごとの結果を一覧化できるようにすると「A部門はB部門より見つからなかった資産が多い」といった比較がしやすくなり、問題点を発見しやすくなります。<br>こういった報告・分析を通して<b>「会社としてちゃんと資産管理を行わなければならない」という文化が社内に形成され、ひいては資産管理の成功につながります。</b></p>
+            </div>
+            <figure class="item__img">
+              <a data-fancybox href="/assets/img/workflow/img-summary02.webp" class="image">
+                <img src="/assets/img/workflow/img-summary02.webp" alt="" loading="lazy" decoding="async" width="393" height="262">
+              </a>
+              <figcaption class="item__img--caption">棚卸結果一覧</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+      <div class="brand">
+        <div class="brand__in">
+          <h3 class="brand__ttl">Assetment Neo for 経理で<br>正確で効率的な棚卸を始めませんか？</h3>
+          <div class="brand__txt">固定資産の棚卸におけるミスや不正の原因は、物品管理が徹底できていないことにあります。<br>Assetment Neo for 経理は、<b>正確かつ効率的な固定資産の棚卸を実現する社内資産管理システムです。</b></div>
+          <a href="/ac/" class="more red">Assetment Neo for 経理の詳細はこちら</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="each-column">
+    <div class="containers-s">
+      <h2 class="ttl-secondary">固定資産の棚卸ノウハウコラム</h2>
+      <div class="lead">正確な固定資産の棚卸を実現するためのノウハウを配信中です。</div>
+      <div class="flex gap30 card">
+        <a href="#" class="card__box">
+          <figure class="card__box--img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="200"></figure>
+          <h3 class="card__box--ttl">タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。</h3>
+        </a>
+        <a href="#" class="card__box">
+          <figure class="card__box--img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="200"></figure>
+          <h3 class="card__box--ttl">タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。</h3>
+        </a>
+        <a href="#" class="card__box">
+          <figure class="card__box--img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="200"></figure>
+          <h3 class="card__box--ttl">タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。タイトルが入ります。</h3>
+        </a>
+      </div>
+      <a href="/column/" class="more gray">コラムの一覧を見る</a>
+    </div>
+  </section>
+
+  {% include 'partial/inquiry.njk' %}
+
+</main>
+
+{% endblock %}

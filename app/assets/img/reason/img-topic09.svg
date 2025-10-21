@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="126" viewBox="0 0 126 126">
+  <g id="グループ_9709" data-name="グループ 9709" transform="translate(-780 -1635)">
+    <rect id="長方形_266" data-name="長方形 266" width="126" height="126" rx="5" transform="translate(780 1635)" fill="#efefef" opacity="0"/>
+    <g id="グループ_9615" data-name="グループ 9615" transform="translate(0 -4)">
+      <g id="グループ_9613" data-name="グループ 9613" transform="translate(1 47)">
+        <path id="パス_22176" data-name="パス 22176" d="M24.387,5.822,0,12.717v40.77H6.155V24.681H42.619v28.79h0v.015h6.154V12.717Z" transform="translate(787.893 1638.178)" fill="#2a3351"/>
+        <rect id="長方形_2274" data-name="長方形 2274" width="11" height="9" transform="translate(797.131 1682)" fill="#2a3351"/>
+        <rect id="長方形_2275" data-name="長方形 2275" width="11" height="9" transform="translate(797.131 1671)" fill="#2a3351"/>
+        <rect id="長方形_2276" data-name="長方形 2276" width="11" height="9" transform="translate(810.131 1682)" fill="#2a3351"/>
+      </g>
+      <g id="グループ_9614" data-name="グループ 9614" transform="translate(60 47)">
+        <path id="パス_22176-2" data-name="パス 22176" d="M24.387,5.822,0,12.717v40.77H6.155V24.681H42.619v28.79h0v.015h6.154V12.717Z" transform="translate(787.893 1638.178)" fill="#2a3351"/>
+        <rect id="長方形_2274-2" data-name="長方形 2274" width="11" height="9" transform="translate(797.131 1682)" fill="#2a3351"/>
+        <rect id="長方形_2275-2" data-name="長方形 2275" width="11" height="9" transform="translate(797.131 1671)" fill="#2a3351"/>
+        <rect id="長方形_2276-2" data-name="長方形 2276" width="11" height="9" transform="translate(810.131 1682)" fill="#2a3351"/>
+      </g>
+    </g>
+    <text id="OK" transform="translate(843.279 1681)" fill="#b81c22" font-size="20" font-family="Noto Sans JP" font-weight="700"><tspan x="-14.56" y="0">OK</tspan></text>
+  </g>
+</svg>

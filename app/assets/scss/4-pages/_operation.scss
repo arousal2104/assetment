@@ -1,0 +1,205 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  運用時のサポート
+  ----------------
+*/
+
+.operation {
+
+  .intro {
+    .containers-s {
+      padding: 120px 15px 80px;
+      @media #{vars.$sp} {
+        padding: 40px 15px 30px;
+      }
+    }
+    &__img {
+      width: calc(100% / 2 - 20px);
+      @media #{vars.$sp} {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+    &__box {
+      width: calc(100% / 2 - 10px);
+      font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      a {
+        color: #B81C21;
+        text-decoration: underline;
+        &:hover {
+          opacity: 1;
+          text-decoration: none;
+        }
+      }
+    }
+  }
+
+  .menu {
+    background: #F9F5EE;
+    .containers-s {
+      padding: 120px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+      .ttl-secondary {
+        margin-bottom: 60px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+    }
+    .item {
+      gap: 60px 30px;
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        gap: 30px 10px;
+        margin-bottom: 30px;
+      }
+      &__box {
+        background: #fff;
+        width: calc(100% / 2 - 20px);
+        padding: 25px 30px 30px;
+        text-align: center;
+        @media #{vars.$sp} {
+          width: 100%;
+        }
+        &--ttl {
+          font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+          font-weight: bold;
+          padding-bottom: 15px;
+          border-bottom: 1px solid #ccc;
+          margin-bottom: 20px;
+          @media #{vars.$sp} {
+            padding-bottom: 15px;
+          }
+        }
+        &--img {
+          margin-bottom: 30px;
+        }
+        &--txt {
+          text-align: left;
+        }
+      }
+    }
+  }
+
+  .cost {
+    background: #EA8563;
+    &__box {
+      box-shadow: 0 3px 10px rgba(0,0,0,0.16);
+      background: #fff;
+      padding: 45px 110px 50px;
+      @media #{vars.$h-sp} {
+        padding: 45px 40px 50px;
+      }
+      @media #{vars.$sp} {
+        padding: 20px;
+      }
+      dt {
+        color: #B81C21;
+        font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+        font-weight: bold;
+        padding: 10px;
+        position: relative;
+        @media #{vars.$sp} {
+          padding: 10px;
+          width: 100%;
+          text-align: center;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          right: -35px;
+          margin: auto;
+          width: 22px;
+          height: 10px;
+          background: url("../img/common/arrow03.svg") 50% / contain no-repeat;
+          @media #{vars.$sp} {
+            top: 100%;
+            bottom: auto;
+            left: 0;
+            right: 0;
+            transform: rotate( 90deg );
+          }
+        }
+      }
+      dd {
+        font-size: clamp(36px, (38 / vars.$max * 100vw), 38px);
+        font-weight: bold;
+         @media #{vars.$sp} {
+          width: 100%;
+          text-align: center;
+        }
+        span {
+          font-size: clamp(18px, (34 / vars.$max * 100vw), 34px);
+        }
+        small {
+          font-size: clamp(14px, (16 / vars.$max * 100vw), 16px);
+          font-weight: normal;
+          @media #{vars.$sp} {
+            display: block;
+          }
+        }
+      }
+    }
+  }
+
+  .other {
+    .containers-s {
+      padding: 120px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+    }
+    &__box {
+      background: #F5F5F5;
+      padding: 40px;
+      @media #{vars.$sp} {
+        padding: 0 15px 20px;
+        text-align: center;
+      }
+      &:hover {
+        opacity: 1;
+        box-shadow: 0 3px 10px rgba(184,28,33,0.5);
+        .view {
+          color: #B81C21;
+          text-decoration: underline;
+        }
+      }
+      dt {
+        width: 250px;
+        @media #{vars.$sp} {
+          width: 85%;
+        }
+      }
+      dd {
+        width: calc(100% - 250px - 50px);
+        @media #{vars.$sp} {
+          width: 100%;
+        }
+      }
+      &--ttl {
+        font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+        font-weight: bold;
+        margin-bottom: 20px;
+        @media #{vars.$sp} {
+          margin-bottom: 15px;
+        }
+      }
+      &--txt {
+        font-weight: 500;
+        margin-bottom: 20px;
+        @media #{vars.$sp} {
+          margin-bottom: 15px;
+        }
+      }
+    }
+  }
+
+}

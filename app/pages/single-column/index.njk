@@ -1,0 +1,203 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+
+  <section class="hero-non">
+    <div class="containers">
+      <div class="breadcrumb">
+        <ul class="flex fS">
+          <li><a href="/">TOP</a></li>
+          <li><a href="/">お役立ちコラム</a></li>
+          <li><a href="/">情報システム部門向け</a></li>
+          <li><a href="/">セキュリティ対策</a></li>
+          <li>記事タイトルが入ります</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="">
+    <div class="containers flex">
+
+      <!-- 投稿記事詳細メイン -->
+      <article class="main-conts single">
+
+        <h1 class="single__h1">記事タイトルが入ります記事タイトルが入ります</h1>
+
+        <div class="flex aiC fS gap10 single__time">
+          <span class="time">2024年7月30日</span>
+          <span class="cat">情報システム部門向け</span>
+        </div>
+
+        <!-- SNSシェアボタン -->
+        <ul class="flex gap20 fS aiC sns-share">
+          <li><a href="#"><img src="/assets/img/common/tw.svg" alt="Twitter" loading="lazy" decoding="async" width="32" height="32"></a></li>
+          <li><a href="#"><img src="/assets/img/common/fb.svg" alt="Facebook" loading="lazy" decoding="async" width="32" height="32"></a></li>
+        </ul>
+
+        <div class="single__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="790" height="415"></div>
+
+        <div class="single__lead">リード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入ります</div>
+
+        <dl class="understand">
+          <dt class="understand__ttl">この記事で分かること</dt>
+          <dd class="understand__txt">
+            <ul class="understand__txt--list">
+              <li>項目が入ります項目が入ります項目が入ります</li>
+              <li>項目が入ります項目が入ります項目が入ります</li>
+            </ul>
+          </dd>
+        </dl>
+        
+        <div class="single__toc">
+          <div class="single__toc--ttl">目次</div>
+          <dl>
+            <dt><a href="#">見出し①が入ります</a></dt>
+            <dt><a href="#">見出し②が入ります</a></dt>
+            <dd>
+              <ul>
+                <li><a href="#">小見出しが入ります</a></li>
+                <li><a href="#">小見出しが入ります</a></li>
+              </ul>
+            </dd>
+            <dt><a href="#">見出し③が入ります</a></dt>
+            <dd>
+              <ul>
+                <li><a href="#">小見出しが入ります</a></li>
+                <li><a href="#">小見出しが入ります</a></li>
+              </ul>
+            </dd>
+            <dt><a href="#">まとめ</a></dt>
+          </dl>
+        </div>
+
+        <h2 class="single__h2">見出し①がはいります</h2>
+
+        <div class="single__txt">
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+        </div>
+
+        <dl class="point">
+          <dt class="point__ttl">ポイント</dt>
+          <dd class="point__txt">テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</dd>
+        </dl>
+
+        <h2 class="single__h2">見出し②がはいります</h2>
+
+        <div class="single__txt">
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+        </div>
+
+        <h3 class="single__h3">小見出しが入ります</h3>
+
+        <div class="single__txt">
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>関連記事：<a href="#">記事タイトルを記載します</a></p>
+        </div>
+
+        <h3 class="single__h3">小見出しが入ります</h3>
+
+        <div class="single__txt">
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+        </div>
+
+        <!-- 記事詳細カードリンク -->
+        <a href="#" class="flex cardLink">
+          <figure class="cardLink__img"><img src="/assets/img/common/img-cardlink.webp" alt="" loading="lazy" decoding="async" width="251" height="132"></figure>
+          <summary class="cardLink__ttl"><div>関連資料：<span>ホワイトペーパータイトルを記載します</span></div></summary>
+        </a>
+
+        <h2 class="single__h2">見出しがはいります</h2>
+
+        <div class="single__img">
+          <img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="790" height="415">
+        </div>
+
+        <div class="single__txt">
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+        </div>
+
+        <h2 class="single__h2">まとめ</h2>
+
+        <div class="single__txt">
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+          <p>本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります本文が入ります</p>
+        </div>
+
+        <!-- 記事詳細下部関連コラム -->
+        <div class="relation">
+          <h2 class="relation__ttl">本記事に関連するサービス</h2>
+          <div class="flex item">
+            <a href="#" class="item__box">
+              <div class="item__box--sub">Assetment Neo for 情シス</div>
+              <h3 class="item__box--ttl">オフラインPCに潜むセキュリティリスクを防止</h3>
+              <div class="item__box--txt">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</div>
+              <div class="item__box--more">詳しく見る</div>
+            </a>
+            <a href="#" class="item__box">
+              <div class="item__box--sub">Assetment Neo for 情シス</div>
+              <h3 class="item__box--ttl">ラベルを活用したシステム管理で、社内資産の棚卸を効率化</h3>
+              <div class="item__box--txt">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</div>
+              <div class="item__box--more">詳しく見る</div>
+            </a>
+          </div>
+        </div>
+        
+
+      </article>
+
+      <!-- サイドメニュー -->
+      <aside class="side-nav">
+
+        <div class="tagList">
+          <h3 class="ttl-tertiary">タグ</h3>
+          <ul class="flex fS item">
+            <li><a href="">RFID</a></li>
+            <li><a href="">QRコード</a></li>
+            <li><a href="">オフラインパソコン</a></li>
+            <li><a href="">バーコード</a></li>
+            <li><a href="">個人情報漏えい対策</a></li>
+            <li><a href="">パソコンの盗難・紛失</a></li>
+            <li><a href="">データの消去・破棄</a></li>
+          </ul>
+        </div>
+
+        <div class="wpList">
+          <h3 class="ttl-tertiary">ホワイトペーパー</h3>
+          <a href=""><img src="/assets/img/common/bnr-wp.webp" alt="" loading="lazy" decoding="async" width="248" height="130"></a>
+        </div>
+
+      </aside>
+      
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

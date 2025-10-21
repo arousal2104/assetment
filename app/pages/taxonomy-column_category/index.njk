@@ -1,0 +1,140 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="">
+
+  <section class="hero-non">
+    <div class="containers">
+      <div class="breadcrumb">
+        <ul class="flex fS">
+          <li><a href="/">TOP</a></li>
+          <li><a href="/">お役立ちコラム</a></li>
+          <li><a href="/">情報システム部門向け</a></li>
+          <li>セキュリティ対策</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="column">
+    <div class="containers flex">
+
+      <!-- タクソノミー -->
+      <section class="main-conts article">
+
+        <h1 class="article__ttl">セキュリティ対策</h1>
+
+        <div class="article__lead">リード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入りますリード文が入ります。</div>
+
+        <div class="ctabtn">
+          <div class="balloon"><span class="balloon__txt">オフラインPCに潜むセキュリティリスクを防止</span></div>
+          <a href="#" class="more">Assetment Neo for 情シスとは</a>
+        </div>
+
+        <div class="article__wrap">
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a>
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a>
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a>
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a>
+
+          
+
+          
+
+        </div>
+
+        {% include 'partial/pagination.njk' %}
+
+      </section>
+
+      <!-- サイドメニュー -->
+      <aside class="side-nav">
+
+        <div class="tagList">
+          <h3 class="ttl-tertiary">タグ</h3>
+          <ul class="flex fS item">
+            <li><a href="">RFID</a></li>
+            <li><a href="">QRコード</a></li>
+            <li><a href="">オフラインパソコン</a></li>
+            <li><a href="">バーコード</a></li>
+            <li><a href="">個人情報漏えい対策</a></li>
+            <li><a href="">パソコンの盗難・紛失</a></li>
+            <li><a href="">データの消去・破棄</a></li>
+          </ul>
+        </div>
+
+        <div class="wpList">
+          <h3 class="ttl-tertiary">ホワイトペーパー</h3>
+          <a href=""><img src="/assets/img/common/bnr-wp.webp" alt="" loading="lazy" decoding="async" width="248" height="130"></a>
+        </div>
+
+      </aside>
+      
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

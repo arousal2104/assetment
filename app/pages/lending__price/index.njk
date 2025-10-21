@@ -1,0 +1,253 @@
+{% extends "layout/lending-default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="price">
+
+  <section class="hero-lower core">
+    <div class="containers">
+      <div class="breadcrumb">
+        <ul class="flex fS">
+          <li><a href="/">TOP</a></li>
+          <li><a href="/lending/">Assetment Neo for 貸出</a></li>
+          <li>価格</li>
+        </ul>
+      </div>
+      <h1 class="ttl-primary-lower">価格</h1>
+      <div class="hero-lower__lead">利用ユーザー数はどのエディションでも無制限。<br>価格は資産数などで変動します。</div>
+    </div>
+  </section>
+
+  <section class="fluctuation">
+    <div class="containers">
+      <h2 class="ttl-secondary">機能と資産数によって価格が変わります</h2>
+      <div class="fluctuation__lead">Assetment Neoは、標準機能とオプション機能を組み合わせてお使いいただく製品です。標準機能である台帳管理（資産情報・組織変更・廃棄）をベースに、目的に応じてオプション機能を追加することで、さまざまな業務に対応することができます。<br>Standardエディションは利用する機能と資産数により、月額6万円から28万円までと価格に幅があります。お客様の要件にあわせた組み合わせのご提案が可能ですので、お気軽にお問い合わせください。<br><br><a href="#standard">Standardの機能組み合わせ例はこちら</a></div>
+      <h3 class="ttl-quaternary">価格イメージ</h3>
+      <div class="scroll">
+        <figure class="fluctuation__img"><img src="/assets/img/price/img-image.webp" alt="価格イメージ"></figure>
+      </div>
+      <h3 class="ttl-quaternary">価格詳細</h3>
+      <div class="scroll">
+        <table class="fluctuation__menu">
+          <colgroup>
+            <col>
+            <col>
+            <col>
+            <col>
+            <col>
+          </colgroup>
+          <tr>
+            <th colspan="2" class="taL">Edition</th>
+            <th>Light</th>
+            <th>Standard</th>
+            <th>Enterprise</th>
+          </tr>
+          <tr>
+            <td colspan="2">管理対象資産数 ※4</td>
+            <td>1,000まで</td>
+            <td>1,000～50,000</td>
+            <td>無制限</td>
+          </tr>
+          <tr>
+            <td colspan="2">利用ユーザー数</td>
+            <td colspan="3"><b class="cR">無制限</b> ※5</td>
+          </tr>
+          <tr>
+            <td colspan="2">月額料金 ※1</td>
+            <td><b>40,000円 ~<br>60,000円</b> ※2</td>
+            <td><b>60,000円 ~<br>280,000円</b> ※2</td>
+            <td><b>個別見積</b> ※3</td>
+          </tr>
+          
+          <tr>
+            <td rowspan="3">標準機能</td>
+            <td class="taL">資産情報</td>
+            <td>〇</td>
+            <td>〇</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>組織変更</td>
+            <td>〇</td>
+            <td>〇</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>廃棄</td>
+            <td>〇</td>
+            <td>〇</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td rowspan="13">オプション機能</td>
+            <td class="taL">ワークフロー</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>ラベル印刷</td>
+            <td>選択</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>棚卸</td>
+            <td>選択</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>利用者報告</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>図面</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>リース・レンタル</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>貸出管理</td>
+            <td>選択</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>移動管理</td>
+            <td>選択</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>修理・点検</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>保守契約</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>IT資産連携</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>構成管理</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+          <tr>
+            <td>スマホ月額</td>
+            <td>-</td>
+            <td>選択</td>
+            <td>〇</td>
+          </tr>
+        </table>
+      </div>
+      <ul class="fluctuation__note">
+        <li>価格は予告なく変更される場合があります。</li>
+        <li>管理対象資産数とは、廃棄日が設定されていない、Activeな資産数を指します。</li>
+        <li>Enterpriseでは同時アクセス数やデータ量、障害復旧時間に応じたサーバー提供を行うため、要件確認後の価格提示となります。</li>
+        <li>資産数と選択機能の組み合わせで価格が変動します。</li>
+        <li>本サービスは利用ユーザー数の制限を設けていないので、多人数で利用することが可能です。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="standard" class="standard">
+    <div class="containers-s">
+      <h2 class="ttl-secondary">機能組み合わせ例</h2>
+      <div class="summary">
+        <h3 class="summary__ttl"><span><small>CASE 01 ー</small> 社内機材の貸出管理</span></h3>
+        <div class="summary__box">
+          <dl class="flex summary__box--item">
+            <dt class="core">ニーズ</dt>
+            <dd>撮影現場で使う機材の管理をしたい。どの機器がいつからいつまで貸し出されているのかを把握し、別プロジェクトとのダブルブッキングが起こらないようにしたい。</dd>
+            <dt class="core">Edition</dt>
+            <dd>Light</dd>
+            <dt class="core">資産数</dt>
+            <dd>500資産</dd>
+          </dl>
+          <dl class="flex jcC aiC gap30 summary__box--price">
+            <dt>価格</dt>
+            <dd>月額 <b>55,000</b><span> 円</span><small>（税抜）</small></dd>
+          </dl>
+          <ul class="flex card">
+            <li class="card__box">
+              <h4 class="card__box--ttl">全機能</h4>
+              <figure class="card__box--img core"><img src="/assets/img/price/img-case07.svg" alt="全機能"></figure>
+            </li>
+            <li class="card__box">
+              <h4 class="card__box--ttl v2">必要な機能</h4>
+              <figure class="card__box--img core"><img src="/assets/img/price/img-case08.svg" alt="必要な機能"></figure>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="summary">
+        <h3 class="summary__ttl"><span><small>CASE 02 ー</small> 自社製品の外部へのデモ機貸出</span></h3>
+        <div class="summary__box">
+          <dl class="flex summary__box--item">
+            <dt class="core">ニーズ</dt>
+            <dd>自社製品を評価してもらうため、製品のデモ機を顧客へ貸し出す業務がある。煩雑な貸出管理を効率化し、ラベルを貼って定期的に棚卸も行いたい。</dd>
+            <dt class="core">Edition</dt>
+            <dd>Standard</dd>
+            <dt class="core">資産数</dt>
+            <dd>3,000資産</dd>
+          </dl>
+          <dl class="flex jcC aiC gap30 summary__box--price">
+            <dt>価格</dt>
+            <dd>月額 <b>86,400</b><span> 円</span><small>（税抜）</small></dd>
+          </dl>
+          <ul class="flex card">
+            <li class="card__box">
+              <h4 class="card__box--ttl">全機能</h4>
+              <figure class="card__box--img core"><img src="/assets/img/price/img-case09.svg" alt="全機能"></figure>
+            </li>
+            <li class="card__box">
+              <h4 class="card__box--ttl v2">必要な機能</h4>
+              <figure class="card__box--img core"><img src="/assets/img/price/img-case10.svg" alt="必要な機能"></figure>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {% include 'partial/inquiry-lending.njk' %}
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,197 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  選ばれる理由　共通
+  ----------------
+*/
+
+.reason {
+
+  .worry {
+    .containers {
+      padding: 120px 15px;
+      max-width: 1000px;
+      @media #{vars.$sp} {
+        padding: 50px 15px;
+      }
+    }
+    &__ttl {
+      color: #B81C22;
+      font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 30px;
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+      }
+      span {
+        background-image: linear-gradient(to bottom, transparent 60%, #F8E5E4 60%);
+      }
+    }
+    &__box {
+      margin-bottom: 65px;
+      max-width: 970px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+      &.col2 {
+        max-width: 792px;
+        margin: 0 auto 65px;
+        li {
+          width: calc(100% / 2 - 20px);
+          font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+          @media #{vars.$sp} {
+            width: 100%;
+          }
+        }
+      }
+      li {
+        width: calc(100% / 3 - 20px);
+        font-size: clamp(14px, (16 / vars.$max * 100vw), 16px);
+        text-align: center;
+        background: #EEE;
+        padding: 35px 15px;
+        font-weight: bold;
+        @media #{vars.$sp} {
+          width: 100%;
+          padding: 15px;
+        }
+        &:not(:last-child) {
+          @media #{vars.$sp} {
+/*            margin-bottom: 20px;*/
+          }
+        }
+      }
+    }
+    &__txt {
+      font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+      max-width: 792px;
+      margin: 0 auto;
+      p {
+        &:not(:last-child) {
+          margin-bottom: 1.5em;
+        }
+      }
+    }
+  }
+
+  .topic {
+    .containers-s {
+      padding: 120px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+    }
+    .ttl-secondary {
+      margin-bottom: 90px;
+      @media #{vars.$sp} {
+        margin-bottom: 50px;
+      }
+    }
+    .card {
+      gap: 80px 40px;
+      text-align: center;
+      @media #{vars.$sp} {
+        gap: 40px 15px;
+      }
+      &__box {
+        width: calc(100% / 3 - 30px);
+        padding: 40px;
+        background: #fff;
+        position: relative;
+        @media #{vars.$sp} {
+          width: 100%;
+          padding: 20px;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          top: -40px;
+          left: 0;
+          right: 0;
+          margin: auto;
+          width: 62px;
+          height: 62px;
+          @media #{vars.$sp} {
+            top: -25px;
+            width: 40px;
+            height: 40px;
+          }
+        }
+        &.v1 {
+          &::before {
+            background: url("../img/reason/num01.svg") 50% / contain no-repeat;
+          }
+        }
+        &.v2 {
+          &::before {
+            background: url("../img/reason/num02.svg") 50% / contain no-repeat;
+          }
+        }
+        &.v3 {
+          &::before {
+            background: url("../img/reason/num03.svg") 50% / contain no-repeat;
+          }
+        }
+        &.v4 {
+          &::before {
+            background: url("../img/reason/num04.svg") 50% / contain no-repeat;
+          }
+        }
+        &.v5 {
+          &::before {
+            background: url("../img/reason/num05.svg") 50% / contain no-repeat;
+          }
+        }
+        
+        &--ttl {
+          font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+          font-weight: bold;
+          margin-bottom: 20px;
+          position: relative;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            width: 126px;
+            height: 126px;
+            @media #{vars.$sp} {
+              width: 80px;
+              height: 80px;
+            }
+          }
+        }
+        &--img {
+          display: inline-block;
+          width: 126px;
+        }
+        &--txt {
+          text-align: left;
+          margin-bottom: 20px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+        }
+        .txt-link {
+          display: block;
+          text-align: left;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+
+  .inquiry {
+    background: linear-gradient(to bottom, #F9F5EE, #EDE1D1);
+  }
+
+}
+
+
+

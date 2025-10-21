@@ -1,0 +1,65 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="news">
+
+  <section class="news__box">
+    <div class="containers">
+      <div class="breadcrumb">
+        <ul class="flex fS">
+          <li><a href="/">TOP</a></li>
+          <li>ニュース</li>
+        </ul>
+      </div>
+      <h1 class="ttl-primary-lower">ニュース</h1>
+      <div class="group">
+        <h2 class="flex aiC sp-reverse group__ttl">
+          <div class="ttl">冬期休業のお知らせ</div>
+          <div class="flex jcE aiC date">
+            <time class="time">2024/00/00</time>
+            <span class="cat">お役立ちコラム</span>
+            <span class="cat">お役立ちコラム</span>
+          </div>
+        </h2>
+        <div class="group__txt">
+          <p>誠に勝手ながら、弊社では下記の期間を冬期休業期間とさせていただきます。<br>ご迷惑をおかけいたしますが、何卒ご理解いただきますようお願いいたします。</p>
+          <p>期間中にいただいたお問い合わせにつきましては、2025年1月6日（月）より順次回答いたします。</p>
+        </div>
+      </div>
+      <div class="group">
+        <h2 class="flex aiC sp-reverse group__ttl">
+          <div class="ttl">冬期休業のお知らせ</div>
+          <div class="flex jcE aiC date">
+            <time class="time">2024/00/00</time>
+            <span class="cat">お役立ちコラム</span>
+          </div>
+        </h2>
+        <div class="group__txt">
+          <p>誠に勝手ながら、弊社では下記の期間を冬期休業期間とさせていただきます。<br>ご迷惑をおかけいたしますが、何卒ご理解いただきますようお願いいたします。</p>
+          <p>期間中にいただいたお問い合わせにつきましては、2025年1月6日（月）より順次回答いたします。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

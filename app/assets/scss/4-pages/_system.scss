@@ -1,0 +1,90 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  仕様・セキュリティ
+  ----------------
+*/
+
+.system {
+
+  .hero-lower {
+    .ttl-primary-lower {
+    }
+  }
+
+  .intro {
+    .containers {
+      padding: 100px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+    }
+    &__img {
+      @media #{vars.$sp} {
+        // width: 700px;
+      }
+    }
+  }
+
+  .spec {
+    background: #F9F5EE;
+    .containers-s {
+      padding: 120px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+    }
+    table {
+      width: calc(100% / 2 - 10px);
+      border: 1px solid #D1D1D1;
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      &:not(:last-child) {
+        @media #{vars.$sp} {
+          margin-bottom: 10px;
+        }
+      }
+      th,td {
+        padding: 20px 15px;
+        border-bottom: 1px solid #D1D1D1;
+        vertical-align: top;
+        @media #{vars.$sp} {
+          padding: 10px;
+        }
+      }
+      th {
+        background: #F5F5F5;
+        font-weight: bold;
+        width: 45%;
+        text-align: left;
+        @media #{vars.$sp} {
+          display: block;
+          width: 100%;
+        }
+      }
+      td {
+        background: #fff;
+        width: 55%;
+        @media #{vars.$sp} {
+          display: block;
+          width: 100%;
+        }
+        dl {
+          dt {
+            width: 48px;
+          }
+          dd {
+            width: calc(100% - 48px);
+          }
+        }
+      }
+      tr:last-child {
+        th,td {
+          border-bottom: 1px solid #D1D1D1;
+        }
+      }
+    }
+  }
+
+}

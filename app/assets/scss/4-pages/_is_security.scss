@@ -1,0 +1,333 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  使われていないパソコンだけを棚卸
+  ----------------
+*/
+
+.is_security {
+
+  .containers-s {
+    padding: 120px 15px;
+    @media #{vars.$sp} {
+      padding: 40px 15px;
+    }
+  }
+
+  .correctly {
+    .containers-s {
+      padding: 120px 15px 0;
+      @media #{vars.$sp} {
+        padding: 40px 15px 0;
+      }
+    }
+    .sp-reverse {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    &__box {
+      width: calc(100% / 2 - 10px);
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      p {
+        font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+        &:not(:last-child) {
+          margin-bottom: 1em;
+        }
+      }
+    }
+    &__img {
+      width: calc(100% / 2 - 20px);
+      @media #{vars.$sp} {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+    .group {
+      background: #EEE;
+      padding: 50px 80px;
+      position: relative;
+      @media #{vars.$sp} {
+        padding: 20px 15px;
+      }
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        margin: auto;
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-right: 95px solid transparent;
+        border-left: 95px solid transparent;
+        border-top: 40px solid #EEEEEE;
+        border-bottom: 0;
+        @media #{vars.$sp} {
+          border-style: solid;
+          border-right: 40px solid transparent;
+          border-left: 40px solid transparent;
+          border-top: 20px solid #EEEEEE;
+          border-bottom: 0;
+        }
+      }
+      &__ttl {
+        font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+        text-align: center;
+        border-bottom: 1px solid #BBB;
+        padding-bottom: 15px;
+        font-weight: bold;
+        margin-bottom: 50px;
+        @media #{vars.$sp} {
+          margin-bottom: 20px;
+        }
+      }
+      &__catch {
+        font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+        text-align: center;
+        span {
+          background: #fff;
+          padding: 0 10px;
+        }
+        b {
+          color: #B81C21;
+        }
+      }
+      .item {
+        margin-bottom: 130px;
+        position: relative;
+        @media #{vars.$sp} {
+          margin-bottom: 60px;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          right: 0;
+          bottom: -80px;
+          margin: auto;
+          width: 20px;
+          height: 30px;
+          background: url("../img/is_security/under.svg") 50% / contain no-repeat;
+          @media #{vars.$sp} {
+            bottom: -40px;
+            width: 15px;
+            height: 25px;
+          }
+        }
+        &__img {
+          width: 40%;
+          @media #{vars.$sp} {
+            width: 100%;
+            margin-bottom: 15px;
+          }
+        }
+        &__txt {
+          width: calc(100% - 40% - 60px);
+          font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          font-weight: bold;
+          @media #{vars.$sp} {
+            width: 100%;
+            padding-left: 1.5em;
+          }
+          li {
+            list-style: disc;
+            &::marker {
+              color: #B81C21;
+            }
+            &:not(:last-child) {
+              margin-bottom: 40px;
+              @media #{vars.$sp} {
+                margin-bottom: 15px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .growth {
+    .flex {
+      margin-bottom: 100px;
+      position: relative;
+      @media #{vars.$sp} {
+        margin-bottom: 60px;
+        justify-content: center;
+      }
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -60px;
+        margin: auto;
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-right: 17px solid transparent;
+        border-left: 17px solid transparent;
+        border-top: 12px solid #b81c21;
+        border-bottom: 0;
+        @media #{vars.$sp} {
+          bottom: -40px;
+        }
+      }
+      li {
+        @media #{vars.$sp} {
+          width: calc(100% / 3);
+        }
+      }
+    }
+    &__ttl {
+      text-align: center;
+      font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+      font-weight: bold;
+      margin-bottom: 30px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+      span {
+        background-image: linear-gradient(to bottom, transparent 60%, #FFFF66 60%);
+      }
+    }
+    .tit {
+      display: inline;
+      @media #{vars.$sp} {
+        display: block;
+      }
+    }
+    .lead {
+      font-weight: normal;
+    }
+    .txt-link {
+      font-weight: 500;
+    }
+  }
+
+  .try {
+    background: #F9F5EE;
+    &__box {
+      width: calc(100% / 2 - 10px);
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      p {
+        font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+        &:not(:last-child) {
+          margin-bottom: 1em;
+        }
+      }
+    }
+    &__img {
+      width: calc(100% / 2 - 20px);
+      @media #{vars.$sp} {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+  }
+
+  .grasp {
+    .item {
+      .flex {
+        margin-bottom: 60px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        padding-bottom: 15px;
+        font-size: clamp(16px, (24 / vars.$max * 100vw), 24px);
+        font-weight: bold;
+        text-align: center;
+        border-bottom: 1px solid #C3B994;
+        margin-bottom: 30px;
+        @media #{vars.$sp} {
+          padding-bottom: 10px;
+          margin-bottom: 20px;
+        }
+        span {
+          display: inline-block;
+          font-size: clamp(18px, (27 / vars.$max * 100vw), 27px);
+          color: #B81C21;
+          margin-right: 0.5em;
+        }
+      }
+      .lead {
+        font-weight: normal;
+        margin-bottom: 80px;
+        @media #{vars.$sp} {
+          margin-bottom: 40px;
+        }
+        &.mb0 {
+          margin-bottom: 0;
+        }
+      }
+      .method {
+        width: calc(100% / 2 - 20px);
+        border: 5px solid #F5F5F5;
+        padding: 50px 35px 40px;
+        text-align: center;
+        position: relative;
+        margin-bottom: 60px;
+        @media #{vars.$sp} {
+          width: 100%;
+          padding: 20px 15px 15px;
+          border: 3px solid #F5F5F5;
+          margin-bottom: 40px;
+        }
+        &__num {
+          text-align: center;
+          color: #B81C22;
+          font-size: clamp(24px, (44 / vars.$max * 100vw), 44px);
+          line-height: 1;
+          font-weight: 500;
+          position: absolute;
+          top: -65px;
+          left: 20px;
+          @media #{vars.$sp} {
+            top: -35px;
+          }
+          small {
+            font-size: clamp(14px, (16 / vars.$max * 100vw), 16px);
+            font-weight: bold;
+          }
+        }
+        &__ttl {
+          font-size: clamp(16px, (20 / vars.$max * 100vw), 20px);
+          font-weight: bold;
+          margin-bottom: 20px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+        }
+        &__img {
+          margin: 0 auto 20px;
+          width: 240px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+          // &.v2 {
+          //   width: 104px;
+          // }
+        }
+        &__txt {
+          text-align: left;
+        }
+      }
+    }
+  }
+
+  .inquiry {
+    background: linear-gradient(to bottom, #F9F5EE, #EDE1D1);
+  }
+
+}
+
+
+

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="120" viewBox="0 0 260 120">
+  <g id="グループ_9417" data-name="グループ 9417" transform="translate(-589.75 -5901.378)">
+    <g id="長方形_79" data-name="長方形 79" opacity="0">
+      <rect id="長方形_79-2" data-name="長方形 79" width="260" height="120" transform="translate(589.75 5901.378)" fill="#a6a6a6"/>
+      <path id="長方形_79_-_アウトライン" data-name="長方形 79 - アウトライン" d="M1,1V119H259V1H1M0,0H260V120H0Z" transform="translate(589.75 5901.378)" fill="#707070"/>
+    </g>
+    <g id="グループ_9195" data-name="グループ 9195" transform="translate(374.572 755.034)">
+      <g id="グループ_3837" data-name="グループ 3837" transform="translate(316.891 5183.13)">
+        <path id="パス_12043" data-name="パス 12043" d="M369.065,5238.36H313a2.5,2.5,0,0,1-1.593-4.427L362.118,5192H313a2.5,2.5,0,0,1,0-5h56.065a2.5,2.5,0,0,1,1.593,4.427l-50.712,41.934h49.118a2.5,2.5,0,0,1,0,5Z" transform="translate(-313 -5189.5)" fill="#2a3351"/>
+        <path id="多角形_18" data-name="多角形 18" d="M8.3,0l8.3,16.6H0Z" transform="translate(67.695 38.208) rotate(90)" fill="#2a3351"/>
+      </g>
+      <rect id="長方形_1160" data-name="長方形 1160" width="17.217" height="17.217" rx="3" transform="translate(309.181 5174.237)" fill="#fff"/>
+      <path id="長方形_1160_-_アウトライン" data-name="長方形 1160 - アウトライン" d="M3,3V14.217H14.217V3H3M3,0H14.217a3,3,0,0,1,3,3V14.217a3,3,0,0,1-3,3H3a3,3,0,0,1-3-3V3A3,3,0,0,1,3,0Z" transform="translate(309.181 5174.237)" fill="#b81c21"/>
+      <rect id="長方形_1161" data-name="長方形 1161" width="16.401" height="16.401" rx="3" transform="translate(370.331 5171.533) rotate(45)" fill="#fff"/>
+      <path id="長方形_1161_-_アウトライン" data-name="長方形 1161 - アウトライン" d="M3,3V13.4H13.4V3H3M3,0H13.4a3,3,0,0,1,3,3V13.4a3,3,0,0,1-3,3H3a3,3,0,0,1-3-3V3A3,3,0,0,1,3,0Z" transform="translate(370.331 5171.533) rotate(45)" fill="#b81c21"/>
+      <circle id="楕円形_112" data-name="楕円形 112" cx="8.68" cy="8.68" r="8.68" transform="translate(306.999 5220.583)" fill="#fff"/>
+      <path id="楕円形_112_-_アウトライン" data-name="楕円形 112 - アウトライン" d="M8.68,3a5.68,5.68,0,1,0,5.68,5.68A5.686,5.686,0,0,0,8.68,3m0-3A8.68,8.68,0,1,1,0,8.68,8.68,8.68,0,0,1,8.68,0Z" transform="translate(306.999 5220.583)" fill="#b81c21"/>
+    </g>
+  </g>
+</svg>

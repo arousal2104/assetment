@@ -1,0 +1,345 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  棚卸だけでは不十分 組織変更の対応や廃棄管理も重要
+  ----------------
+*/
+
+.ac_discard {
+
+  .containers-s {
+    padding: 120px 15px;
+    @media #{vars.$sp} {
+      padding: 40px 15px;
+    }
+  }
+
+  .hero-col2 {
+    height: 450px;
+    @media #{vars.$sp} {
+      height: auto;
+    }
+    &__img {
+      img {
+        width: 490px;
+        @media #{vars.$sp} {
+          width: 75%;
+        }
+      }
+    }
+  }
+
+  .break {
+    position: relative;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      margin: auto;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-right: 130px solid transparent;
+      border-left: 130px solid transparent;
+      border-top: 60px solid #ffffff;
+      border-bottom: 0;
+      @media #{vars.$sp} {
+        border-style: solid;
+        border-right: 60px solid transparent;
+        border-left: 60px solid transparent;
+        border-top: 30px solid #ffffff;
+        border-bottom: 0;
+      }
+    }
+    .issue {
+      padding: 30px 0;
+      @media #{vars.$sp} {
+        padding: 20px 15px;
+      }
+      &__ttl {
+        font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+      }
+      &__txt {
+        span {
+          text-align: center;
+          b {
+            display: inline-block;
+            margin-top: 20px;
+            position: relative;
+            &::before {
+              content: "";
+              position: absolute;
+              left: 0;
+              right: 0;
+              top: -15px;
+              margin: auto;
+              width: 15px;
+              height: 15px;
+              background: url("../img/common/anc02.svg") 50% / contain no-repeat;
+            }
+          }
+        }
+        &--01 {
+          text-align: left;
+          span {
+            &::after {
+              transform: rotate(45deg);
+              bottom: 18px;
+            }
+          }
+        }
+        &--02 {
+          span {
+            &::after {
+              top: 30%;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .summary {
+    background: #F9F5EE;
+    .lead {
+      text-align: left;
+      font-weight: normal;
+      margin-bottom: 40px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+    }
+    .area {
+      background: #fff;
+      padding: 50px 75px 60px;
+      @media #{vars.$sp} {
+        padding: 20px 15px 30px;
+      }
+      &.pb20 {
+        padding: 50px 75px 20px;
+        @media #{vars.$sp} {
+          padding: 20px 15px 10px;
+        }
+      }
+      &:not(:last-child) {
+        margin-bottom: 65px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        font-weight: bold;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #CCC;
+        margin-bottom: 40px;
+        @media #{vars.$sp} {
+          padding-bottom: 10px;
+          margin-bottom: 20px;
+        }
+        &.v2 {
+          span {
+            &::before {
+              content: "2";
+            }
+          }
+        }
+        span {
+          display: inline-block;
+          font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          color: #B81C22;
+          position: relative;
+          padding: 0 1.5em;
+          margin-right: 15px;
+          @media #{vars.$sp} {
+            padding-right: 0;
+            margin-right: 0;
+            padding-bottom: 20px;
+            margin-bottom: 5px;
+          }
+          &::before {
+            content: "1";
+            position: absolute;
+            top: 0;
+            left: 0;
+            font-size: clamp(16px, (27 / vars.$max * 100vw), 27px);
+            line-height: 1;
+            @media #{vars.$sp} {
+              line-height: 1.5;
+            }
+          }
+          &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            margin: auto;
+            width: 10px;
+            height: 10px;
+            border-top: 1px solid #262626;
+            border-right: 1px solid #262626;
+            transform: rotate(45deg);
+            @media #{vars.$sp} {
+              left: 0;
+              bottom: 5px;
+              top: auto;
+              transform: rotate(135deg);
+            }
+          }
+        }
+        b {
+          font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+          @media #{vars.$sp} {
+            width: 100%;
+            text-align: center;
+          }
+        }
+      }
+      &__box {
+        .item {
+          &__box {
+            width: calc(100% - 45% - 40px);
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            p {
+              &:not(:last-child) {
+                margin-bottom: 1.5em;
+              }
+            }
+          }
+          &__img {
+            width: 45%;
+            text-align: center;
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            &--ttl {
+              display: inline-block;
+              background: #EFEFEF;
+              font-weight: 500;
+              padding: 5px 20px;
+              margin-bottom: 30px;
+              position: relative;
+              &::before {
+                content: "";
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 100%;
+                margin: auto;
+                width: 0;
+                height: 0;
+                border-style: solid;
+                border-right: 10px solid transparent;
+                border-left: 10px solid transparent;
+                border-top: 14px solid #efefef;
+                border-bottom: 0;
+              }
+            }
+            &--img {
+              width: 75%;
+              margin: 0 auto 40px;
+              position: relative;
+              @media #{vars.$sp} {
+                width: 100%;
+              }
+              &::before {
+                content: "";
+                position: absolute;
+                left: 0;
+                right: 0;
+                bottom: -30px;
+                margin: auto;
+                width: 0;
+                height: 0;
+                border-style: solid;
+                border-right: 17px solid transparent;
+                border-left: 17px solid transparent;
+                border-top: 12px solid #b81c21;
+                border-bottom: 0;
+              }
+              .border {
+                border: 1px solid #333;
+              }
+            }
+            &--txt {
+              color: #B81C22;
+              font-weight: bold;
+            }
+          }
+        }
+        &.v2 {
+          .item {
+            &__box {
+              width: 100%;
+              &--list {
+                font-weight: bold;
+                margin-bottom: 1.5em;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                ul {
+                  li {
+                    padding-left: 1.5em;
+                    position: relative;
+                    &::before {
+                      content: "";
+                      position: absolute;
+                      top: 10px;
+                      left: 0;
+                      width: 15px;
+                      height: 10px;
+                      background: url("../img/discard/check.svg") 50% / contain no-repeat;
+                    }
+                    &:not(:last-child) {
+                      margin-bottom: 10px;
+                    }
+                  }
+                }
+              }
+            }
+            &__img {
+              width: 100%;
+              margin-top: 40px;
+              @media #{vars.$sp} {
+                margin-top: 20px;
+              }
+              .video {
+                width: 100%;
+              }
+            }
+          }
+        }
+        .note {
+          margin-top: 30px;
+          @media #{vars.$sp} {
+            margin-top: 15px;
+          }
+        }
+      }
+    }
+    .brand {
+      margin-top: 120px;
+      @media #{vars.$sp} {
+        margin-top: 30px;
+      }
+    }
+  }
+
+  .each-column {
+    background: #fff;
+    .more.white {
+      background: #f5f5f5;
+      border: 1px solid #f5f5f5;
+      &:hover {
+        background: #b81c22;
+        color: #fff;
+      }
+    }
+  }
+
+}

@@ -1,0 +1,191 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  棚卸の結果報告をワークフローで行い「責任所在」を明確化
+  ----------------
+*/
+
+.ac_workflow {
+
+  .containers-s {
+    padding: 120px 15px;
+    @media #{vars.$sp} {
+      padding: 40px 15px;
+    }
+  }
+
+  .hero-col2 {
+    height: 450px;
+    @media #{vars.$sp} {
+      height: auto;
+    }
+    &__img {
+      img {
+        width: 490px;
+        @media #{vars.$sp} {
+          width: 75%;
+        }
+      }
+    }
+  }
+
+  .break {
+    position: relative;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      margin: auto;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-right: 130px solid transparent;
+      border-left: 130px solid transparent;
+      border-top: 60px solid #ffffff;
+      border-bottom: 0;
+      @media #{vars.$sp} {
+        border-style: solid;
+        border-right: 60px solid transparent;
+        border-left: 60px solid transparent;
+        border-top: 30px solid #ffffff;
+        border-bottom: 0;
+      }
+    }
+    .issue__txt--03 {
+      padding-left: 40px;
+      @media #{vars.$sp}  {
+        padding-left: 0;
+      }
+    }
+  }
+
+  .summary {
+    background: #F9F5EE;
+    .lead {
+      text-align: left;
+      font-weight: normal;
+      margin-bottom: 65px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    .area {
+      background: #fff;
+      padding: 50px 75px 60px;
+      @media #{vars.$sp} {
+        padding: 20px 15px 30px;
+      }
+      &:not(:last-child) {
+        margin-bottom: 65px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        text-align: center;
+        color: #B81C22;
+        font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+        font-weight: bold;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #CCC;
+        margin-bottom: 40px;
+        @media #{vars.$sp} {
+          padding-bottom: 10px;
+          margin-bottom: 20px;
+        }
+      }
+      &__box {
+        &--ttl {
+          text-align: center;
+          font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+          font-weight: bold;
+          margin-bottom: 30px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+        }
+        &--txt {
+          font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          margin-bottom: 30px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+        }
+        &--img {
+          background: #F2F2F2;
+          padding: 45px 70px 50px;
+          @media #{vars.$sp} {
+            padding: 20px 15px 30px;
+          }
+        }
+        .item {
+          &__box {
+            width: calc(100% - 40% - 40px);
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            p {
+              &:not(:last-child) {
+                margin-bottom: 1.5em;
+              }
+            }
+          }
+          &__img {
+            width: 40%;
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            .image > img {
+              border: 1px solid #333;
+            }
+            &--caption {
+              padding-top: 0.5em;
+              font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+            }
+          }
+        }
+      }
+    }
+    .brand {
+      margin-top: 120px;
+      @media #{vars.$sp} {
+        margin-top: 30px;
+      }
+    }
+  }
+
+  .balloon__txt {
+    background: #F9F5EE;
+    position: relative;
+    margin-bottom: 15px;
+    text-align: center;
+    padding: 14px;
+    &::after {
+      position: absolute;
+      content: "";
+      clip-path: polygon(100% 0, 0 0, 50% 100%);
+      width: 20px;
+      height: 14px;
+      background: #F9F5EE;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+
+  .each-column {
+    background: #fff;
+    .more.white {
+      background: #f5f5f5;
+      border: 1px solid #f5f5f5;
+      &:hover {
+        background: #b81c22;
+        color: #fff;
+      }
+    }
+  }
+  
+
+}

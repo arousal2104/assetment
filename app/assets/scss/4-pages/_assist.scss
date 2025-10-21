@@ -1,0 +1,260 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  貸出業務の管理者を強力にサポート
+  ----------------
+*/
+
+.assist {
+
+  .hero-col2 {
+    height: auto;
+    .hero-col2__img {
+      img {
+        width: 366px;
+        @media #{vars.$sp} {
+          width: 60%;
+        }
+      }
+    }
+  }
+
+  .busy {
+    .speech {
+      margin-bottom: 40px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+      span {
+        font-size: clamp(14px, (22 / vars.$max * 100vw), 22px);
+        font-weight: bold;
+      }
+    }
+    .card {
+      width: calc(100% / 3 - 30px);
+      background: #fff;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.16);
+      text-align: center;
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      &__ttl {
+        color: #B81C21;
+        font-weight: bold;
+        padding: 25px;
+        margin: 0 40px;
+        border-bottom: 1px solid #CCC;
+        @media #{vars.$sp} {
+          padding: 20px 0 10px;
+          margin: 0 15px;
+        }
+      }
+      &__box {
+        padding: 20px 40px 30px;
+        @media #{vars.$sp} {
+          width: 100%;
+          margin: 0 auto;
+          padding: 15px;
+        }
+        &--txt {
+          font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          margin-bottom: 10px;
+          height: 65px;
+          @media #{vars.$sp} {
+            height: auto;
+          }
+        }
+        &--img {
+          margin: 0 auto 15px;
+          @media #{vars.$sp} {
+            width: 60%;
+          }
+        }
+        &--btn {
+          display: inline-block;
+          font-weight: 500;
+          padding-left: 40px;
+          position: relative;
+          @media #{vars.$sp} {
+            padding-left: 30px;
+          }
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            width: 23px;
+            height: 23px;
+            background: url("../img/common/arrow-under.svg") 50% / contain no-repeat;
+            transform: rotate(90deg);
+            @media #{vars.$sp} {
+              width: 20px;
+              height: 20px;
+            }
+          }
+        }
+      }
+      &:hover {
+        opacity: 1;
+        box-shadow: 0 3px 10px rgba(184,28,33,0.5);
+        .card__box--btn {
+          color: #B81C21;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+
+  .general {
+    
+    .containers-s {
+      padding: 120px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+    }
+    .item {
+      position: relative;
+      padding: 45px 40px 65px;
+      background: #fff;
+      border: 1px solid #CCC;
+      @media #{vars.$sp} {
+        padding: 40px 15px 30px;
+      }
+      &::before {
+        content: "";
+        position: absolute;
+        top: -67px;
+        width: 45%;
+        height: 486px;
+        background: url("../img/lending/bg-scene.webp") top / contain no-repeat;
+        z-index: -1;
+        @media #{vars.$sp} {
+          height: 200px;
+          top: -20px;
+        }
+      }
+      &.left {
+        &::before {
+          left: 0;
+          margin-left: calc(50% - 50vw);
+        }
+      }
+      &.right {
+        &::before {
+          left: auto;
+          right: 0;
+          margin-right: calc(50% - 50vw);
+        }
+      }
+      &:not(:last-child) {
+        margin-bottom: 140px;
+        @media #{vars.$sp} {
+          margin-bottom: 40px;
+        }
+      }
+      &:last-child {
+        margin-bottom: 80px;
+        @media #{vars.$sp} {
+          margin-bottom: 40px;
+        }
+      }
+      &.last {
+        margin-bottom: 80px;
+        @media #{vars.$sp} {
+          margin-bottom: 40px;
+        }
+      }
+      &__sub {
+        color: #fff;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: -28px;
+        margin: 0 auto 30px;
+        text-align: center;
+        @media #{vars.$sp} {
+          margin: 0 auto 40px;
+          top: -20px;
+        }
+        span {
+          display: inline-block;
+          font-size: clamp(14px, (22 / vars.$max * 100vw), 22px);
+          font-weight: 700;
+          padding: 8px 30px;
+          background: #293351;
+          border-radius: 30px;
+          position: relative;
+          &::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 100%;
+            margin: auto;
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-right: 7px solid rgba(0, 0, 0, 0);
+            border-left: 7px solid rgba(0, 0, 0, 0);
+            border-top: 10px solid #2a3351;
+            border-bottom: 0;
+          }
+        }
+      }
+      &__ttl {
+        text-align: center;
+        font-size: clamp(18px, (28 / vars.$max * 100vw), 28px);
+        font-weight: bold;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #CCC;
+        margin-bottom: 40px;
+        @media #{vars.$sp} {
+          margin-bottom: 20px;
+        }
+      }
+      &__img {
+        width: 40%;
+        font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+        position: relative;
+        @media #{vars.$sp} {
+          width: 100%;
+          margin-bottom: 15px;
+        }
+        .bottom {
+          // position: absolute;
+          // bottom: 0;
+          text-align: right;
+        }
+        .top {
+          position: absolute;
+          top: 5%;
+          left: 34%;
+        }
+        .middle {
+          position: absolute;
+          top: 20px;
+          right: 0;
+        }
+      }
+      &__txt {
+        width: calc(100% - 40% - 30px);
+        @media #{vars.$sp} {
+          width: 100%;
+        }
+        p {
+          &:not(:last-child) {
+            margin-bottom: 1em;
+          }
+        }
+      }
+    }
+  }
+
+  .inquiry {
+    background: linear-gradient(to bottom, #F9F5EE, #EDE1D1);
+  }
+
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="106" viewBox="0 0 205 106">
+  <g id="グループ_9562" data-name="グループ 9562" transform="translate(-221 -1183)">
+    <rect id="長方形_1821" data-name="長方形 1821" width="205" height="106" transform="translate(221 1183)" fill="#faf9f5" opacity="0"/>
+    <g id="グループ_9626" data-name="グループ 9626">
+      <g id="グループ_9622" data-name="グループ 9622" transform="translate(62.671 5.065)">
+        <rect id="長方形_2278" data-name="長方形 2278" width="7.771" height="7.771" transform="translate(249.518 1231.513)" fill="#293351"/>
+        <rect id="長方形_2280" data-name="長方形 2280" width="7.77" height="7.771" transform="translate(237.476 1231.513)" fill="#293351"/>
+        <rect id="長方形_2281" data-name="長方形 2281" width="7.77" height="7.77" transform="translate(273.604 1219.471)" fill="#293351"/>
+        <rect id="長方形_2282" data-name="長方形 2282" width="7.771" height="7.77" transform="translate(261.561 1219.471)" fill="#293351"/>
+        <path id="パス_22191" data-name="パス 22191" d="M272.121,280.307l-2.311-1.8-4.209,5.414-2.5-2-1.829,2.284,4.815,3.853Z" transform="translate(-1.204 952.337)" fill="#293351"/>
+        <rect id="長方形_2285" data-name="長方形 2285" width="7.771" height="7.77" transform="translate(249.518 1219.471)" fill="#293351"/>
+      </g>
+      <g id="グループ_9625" data-name="グループ 9625">
+        <g id="グループ_9624" data-name="グループ 9624">
+          <path id="長方形_2286" data-name="長方形 2286" d="M5,5V53H66V5H5M0,0H71V58H0Z" transform="translate(288 1207)" fill="#293351"/>
+          <rect id="長方形_2287" data-name="長方形 2287" width="71" height="11" transform="translate(288 1207)" fill="#293351"/>
+        </g>
+        <g id="グループ_9623" data-name="グループ 9623" transform="translate(1)">
+          <rect id="長方形_2288" data-name="長方形 2288" width="4" height="12" rx="2" transform="translate(307 1201)" fill="#293351"/>
+          <path id="長方形_2288_-_アウトライン" data-name="長方形 2288 - アウトライン" d="M2,0A2,2,0,0,0,0,2v8a2,2,0,0,0,4,0V2A2,2,0,0,0,2,0M2-2A4,4,0,0,1,6,2v8a4,4,0,0,1-8,0V2A4,4,0,0,1,2-2Z" transform="translate(307 1201)" fill="#fff"/>
+          <rect id="長方形_2289" data-name="長方形 2289" width="4" height="12" rx="2" transform="translate(334 1201)" fill="#293351"/>
+          <path id="長方形_2289_-_アウトライン" data-name="長方形 2289 - アウトライン" d="M2,0A2,2,0,0,0,0,2v8a2,2,0,0,0,4,0V2A2,2,0,0,0,2,0M2-2A4,4,0,0,1,6,2v8a4,4,0,0,1-8,0V2A4,4,0,0,1,2-2Z" transform="translate(334 1201)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,128 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  各　見出し
+  ----------------
+*/
+.ttl-primary {
+	font-size: clamp(24px, (42 / vars.$max * 100vw), 42px);
+	font-weight: 700;
+	line-height: 1.4;
+  text-align: center;
+	margin-bottom: 35px;
+	@media #{vars.$sp} {
+		margin-bottom: 15px;
+	}
+  span {
+    font-size: clamp(20px, (36 / vars.$max * 100vw), 36px);
+  }
+}
+
+.ttl-primary-lower {
+	font-size: clamp(23px, (36 / vars.$max * 100vw), 36px);
+	font-weight: 700;
+	line-height: 1.5;
+  text-align: center;
+	margin-bottom: 30px;
+	@media #{vars.$sp} {
+		margin-bottom: 15px;
+	}
+  &.cW {
+    color: #fff;
+  }
+}
+
+.ttl-secondary {
+	font-size: clamp(18px, (28 / vars.$max * 100vw), 28px);
+	font-weight: 700;
+	line-height: 1.5;
+	text-align: center;
+	margin-bottom: 40px;
+	@media #{vars.$sp} {
+		margin-bottom: 20px;
+	}
+  &.cW {
+    color: #fff;
+  }
+  &.pt100 {
+    padding-top: 100px;
+    margin-bottom: 60px;
+    @media #{vars.$sp} {
+      padding-top: 60px;
+      margin-bottom: 30px;
+    }
+  }
+  b {
+    font-size: clamp(22px, (34 / vars.$max * 100vw), 34px);
+  }
+}
+
+.ttl-tertiary {
+	font-weight: 500;
+	padding-bottom: 15px;
+	border-bottom: 1px solid #262626;
+	margin-bottom: 20px;
+	@media #{vars.$sp} {
+		padding-bottom: 10px;
+		margin-bottom: 15px;
+	}
+  &.cW {
+    color: #fff;
+  }
+}
+
+.ttl-quaternary {
+	font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+  font-weight: bold;
+  padding: 0 20px 10px;
+  margin-bottom: 50px;
+  border-bottom: 1px solid #B1B1B1;
+  border-left: 6px solid #B81C21;
+  position: relative;
+  @media #{vars.$sp} {
+    padding: 0 10px 5px;
+    margin-bottom: 30px;
+    border-left: 4px solid #B81C21;
+  }
+  &::before {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 70px;
+    height: 1px;
+    background: #B81C21;
+    @media #{vars.$sp} {
+      width: 50px;
+    }
+  }
+}
+
+.ttl-quinary {
+	
+}
+
+.lead {
+	font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+	text-align: center;
+	margin-bottom: 30px;
+	@media #{vars.$sp} {
+		margin-bottom: 15px;
+	}
+  &.cW {
+    color: #fff;
+  }
+  &.mb60 {
+    margin-bottom: 60px;
+    @media #{vars.$sp} {
+      margin-bottom: 30px;
+    }
+  }
+  &.mb0 {
+    margin-bottom: 0;
+  }
+}
+
+.note {
+	font-size: clamp(10px, (12 / vars.$max * 100vw), 12px);
+}

@@ -1,0 +1,155 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="main-column">
+
+  <section class="hero-lower core">
+    <div class="containers">
+      <div class="breadcrumb">
+        <ul class="flex fS">
+          <li><a href="/">TOP</a></li>
+          <li>お役立ちコラム</li>
+        </ul>
+      </div>
+      <h1 class="ttl-primary-lower">お役立ちコラム</h1>
+      <div class="hero-lower__lead">クラウド型社内資産管理システム「Assetment Neo」を提供する株式会社アセットメントのお役立ちコラムです。<br>社内資産管理の考え方や棚卸しノウハウに関する記事を配信しています。</div>
+      <div class="flex jcC gap30 hero-lower__btn">
+        <a href="" class="more white">情報システム部門向け</a>
+        <a href="" class="more white">経理部門向け</a>
+        <a href="" class="more white">持出・貸出管理部門向け</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="column">
+    <div class="containers flex">
+
+      <!-- タクソノミー -->
+      <section class="main-conts article">
+
+        <div class="article__wrap">
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a>
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a>
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a>
+
+          <a href="#" class="flex item">
+            <figure class="item__img"><img src="/assets/img/common/img01.webp" alt="" loading="lazy" decoding="async" width="320" height="168"></figure>
+            <summary class="item__box">
+              <div class="flex fS aiC gap10 item__box--row">
+                <span class="time">2024年7月30日</span>
+                <span class="cat">情報システム部門向け</span>
+                <span class="cat">カテゴリ名</span>
+              </div>
+              <h2 class="item__box--ttl">テキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入りますテキストが入ります</h2>
+            </summary>
+          </a> 
+
+        </div>
+
+        {% include 'partial/pagination.njk' %}
+
+      </section>
+
+      <!-- サイドメニュー -->
+      <aside class="side-nav">
+
+        <div class="popularList">
+          <h3 class="ttl-tertiary">人気記事</h3>
+          <a href="#" class="flex aiC inherit item">
+            <div class="item__img"><img src="/assets/img/common/img-blog01.webp" alt="" loading="lazy" decoding="async" width="" height=""></div>
+            <div class="item__ttl">テキストがはいりますテキストがはいりますテキストがはいります</div>
+          </a>
+          <a href="#" class="flex aiC inherit item">
+            <div class="item__img"><img src="/assets/img/common/img-blog01.webp" alt="" loading="lazy" decoding="async" width="" height=""></div>
+            <div class="item__ttl">テキストがはいりますテキストがはいりますテキストがはいります</div>
+          </a>
+          <a href="#" class="flex aiC inherit item">
+            <div class="item__img"><img src="/assets/img/common/img-blog01.webp" alt="" loading="lazy" decoding="async" width="" height=""></div>
+            <div class="item__ttl">テキストがはいりますテキストがはいりますテキストがはいります</div>
+          </a>
+          <a href="#" class="flex aiC inherit item">
+            <div class="item__img"><img src="/assets/img/common/img-blog01.webp" alt="" loading="lazy" decoding="async" width="" height=""></div>
+            <div class="item__ttl">テキストがはいりますテキストがはいりますテキストがはいります</div>
+          </a>
+          <a href="#" class="flex aiC inherit item">
+            <div class="item__img"><img src="/assets/img/common/img-blog01.webp" alt="" loading="lazy" decoding="async" width="" height=""></div>
+            <div class="item__ttl">テキストがはいりますテキストがはいりますテキストがはいります</div>
+          </a>
+        </div>
+
+        <div class="catList">
+          <h3 class="ttl-tertiary">部門向けお役立ちコラム</h3>
+          <ul class="catList__list">
+            <li><a href="#" class="cat">情報システム部門向け</a></li>
+            <li><a href="#" class="cat">経理部門向け</a></li>
+            <li><a href="#" class="cat">持出・貸出管理部門向け</a></li>
+          </ul>
+        </div>
+
+        <div class="blogList">
+          <h3 class="ttl-tertiary">社内ブログ</h3>
+          <ul class="blogList__list">
+            <li><a href="#">Assetment Neoのこと</a></li>
+            <li><a href="#">企業活動紹介</a></li>
+          </ul>
+        </div>
+
+      </aside>
+      
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

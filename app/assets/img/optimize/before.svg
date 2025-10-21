@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="106" viewBox="0 0 276 106">
+  <g id="グループ_9570" data-name="グループ 9570" transform="translate(-312 -895)">
+    <rect id="長方形_2267" data-name="長方形 2267" width="276" height="106" transform="translate(312 895)" fill="rgba(0,0,0,0.33)" opacity="0"/>
+    <g id="グループ_9183" data-name="グループ 9183" transform="translate(412.471 916.828)">
+      <g id="グループ_9182" data-name="グループ 9182" transform="translate(9.828 0)">
+        <path id="パス_15136" data-name="パス 15136" d="M45.669,21.6l-17.722-.655-.274-16.9,4.056.708L44.736,17.563Z" transform="translate(6.796 -3.759)" fill="#e9e9f0" opacity="0.15"/>
+        <path id="パス_11973" data-name="パス 11973" d="M101.457,69.084l-39.978,0a7.4,7.4,0,0,1-7.442-7.33l.2-50.317A8.587,8.587,0,0,1,56.92,5.656a8.4,8.4,0,0,1,5.773-2.761H90.7a8.084,8.084,0,0,1,5.7,2.325l.019.02,10.117,10.508a7.85,7.85,0,0,1,2.361,5.626v40.37A7.4,7.4,0,0,1,101.457,69.084ZM62.694,4.895a6.511,6.511,0,0,0-4.345,2.161,6.7,6.7,0,0,0-2.11,4.382l-.2,50.317a5.392,5.392,0,0,0,5.442,5.326l39.978,0a5.4,5.4,0,0,0,5.443-5.339V22.935H92.458a3.29,3.29,0,0,1-2.376-.78,3.149,3.149,0,0,1-.8-2.361V5.545a1,1,0,0,1,.24-.65H62.694Zm28.359.011a1,1,0,0,1,.231.639V19.794a1.475,1.475,0,0,0,.2.935c.078.077.308.205.973.205h14.426a5.866,5.866,0,0,0-1.757-3.771l-.019-.019L94.99,6.638A6.178,6.178,0,0,0,91.053,4.906Z" transform="translate(-55.037 -3.895)" fill="#2a3351"/>
+      </g>
+      <g id="グループ_9180" data-name="グループ 9180" transform="translate(0.151 6.656)">
+        <rect id="長方形_1151" data-name="長方形 1151" width="23.352" height="22.24" rx="2" transform="translate(0 0)" fill="#2a3351"/>
+        <g id="グループ_3784" data-name="グループ 3784" transform="translate(4.803 4.768)">
+          <path id="パス_11974" data-name="パス 11974" d="M-1,0H2.377L11.5,12.384H8.122Z" transform="translate(1)" fill="#fff"/>
+          <path id="パス_11975" data-name="パス 11975" d="M12.5,0H9.122L0,12.384H3.377Z" transform="translate(0)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="グループ_9181" data-name="グループ 9181" transform="translate(19.223 32.094)">
+        <path id="パス_11976" data-name="パス 11976" d="M2.726,2.726V17.717h28.62V2.726H2.726M0,0H34.071V20.443H0Z" transform="translate(0)" fill="#2a3351"/>
+        <path id="パス_11978" data-name="パス 11978" d="M29.983.863H0V-.5H29.983Z" transform="translate(2.044 7.314)" fill="#2a3351"/>
+        <path id="パス_11977" data-name="パス 11977" d="M29.983.863H0V-.5H29.983Z" transform="translate(2.044 12.766)" fill="#2a3351"/>
+        <path id="パス_11980" data-name="パス 11980" d="M.863,17.717H-.5V0H.863Z" transform="translate(12.084 0.681)" fill="#2a3351"/>
+        <path id="パス_11979" data-name="パス 11979" d="M.863,17.717H-.5V0H.863Z" transform="translate(21.624 0.681)" fill="#2a3351"/>
+      </g>
+    </g>
+  </g>
+</svg>

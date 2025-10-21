@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="106" viewBox="0 0 205 106">
+  <g id="グループ_9560" data-name="グループ 9560" transform="translate(-221 -1183)">
+    <rect id="長方形_1821" data-name="長方形 1821" width="205" height="106" transform="translate(221 1183)" fill="#faf9f5" opacity="0"/>
+    <g id="在庫アイコン1" transform="translate(284.057 1192.719)">
+      <path id="パス_22184" data-name="パス 22184" d="M53.08,229.077V205.192H20.874v25.871H53.08Zm-3.97-1.985H24.844v-17.93H32.89v8.6l4.087-1.77,4.087,1.77v-8.6H49.11Z" transform="translate(-15.32 -175.31)" fill="#293351"/>
+      <path id="パス_22185" data-name="パス 22185" d="M269.977,231.063h32.206V205.192H269.977Zm3.97-21.9h8.046v8.6l4.087-1.77,4.087,1.77v-8.6h8.046v17.93H273.947Z" transform="translate(-228.146 -175.31)" fill="#293351"/>
+      <path id="パス_22186" data-name="パス 22186" d="M179.476,23.885V0h-32.2V25.871h32.2Zm-3.97-1.985H151.241V3.97h8.046v8.6l4.086-1.77,4.087,1.77V3.97h8.046Z" transform="translate(-123.31)" fill="#293351"/>
+      <path id="パス_22187" data-name="パス 22187" d="M76.648,416.181v-4.607H2.943v4.607H9.927v5.412H2.943V426.2H76.648v-4.607H69.813v-5.412Zm-54.053,0H33.536v5.412H22.6Zm34.549,5.412H46.2v-5.412H57.145Z" transform="translate(0 -351.637)" fill="#293351"/>
+    </g>
+  </g>
+</svg>

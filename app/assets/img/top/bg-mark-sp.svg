@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="683" height="400" viewBox="0 0 683 400">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.572" y1="1" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.6"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <rect id="長方形_1618" data-name="長方形 1618" width="603" height="384" fill="#fff"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x2="0.247" y2="0.45" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffc64d"/>
+      <stop offset="1" stop-color="#ffc64d"/>
+    </linearGradient>
+  </defs>
+  <g id="グループ_9077" data-name="グループ 9077" transform="translate(-69 -201)">
+    <g id="グループ_7580" data-name="グループ 7580" transform="translate(-41 18)">
+      <rect id="長方形_294" data-name="長方形 294" width="683" height="400" transform="translate(110 183)" fill="url(#linear-gradient)"/>
+      <g id="マスクグループ_91" data-name="マスクグループ 91" transform="translate(110 183)" clip-path="url(#clip-path)">
+        <path id="パス_9617" data-name="パス 9617" d="M-250.993,106.355H-841.41V406.21S-855.392,313.1-671.426,197.6C-517.077,100.7-250.993,106.355-250.993,106.355Z" transform="translate(841.41 -106.354)" opacity="0.25" fill="url(#linear-gradient-2)" style="mix-blend-mode: multiply;isolation: isolate"/>
+      </g>
+    </g>
+  </g>
+</svg>

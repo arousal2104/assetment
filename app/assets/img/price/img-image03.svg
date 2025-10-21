@@ -1,0 +1,1030 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="722" height="395" viewBox="0 0 722 395">
+  <defs>
+    <filter id="パス_15132" x="361" y="0" width="360" height="395" filterUnits="userSpaceOnUse">
+      <feOffset input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient" x1="0.5" y1="0.96" x2="0.5" y2="7.269" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#4f748f"/>
+      <stop offset="1" stop-color="#283640"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" y1="-0.661" x2="0.5" y2="9.465" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#395e79"/>
+      <stop offset="1" stop-color="#12202a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="0.504" y1="-0.209" x2="0.504" y2="9.954" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-4" x1="0.5" y1="0.252" x2="0.5" y2="10.408" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-5" x1="0.5" y1="0.258" x2="0.5" y2="6.568" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="0.5" y1="-2.009" x2="0.5" y2="8.15" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-7" x1="0.504" y1="-1.544" x2="0.504" y2="8.581" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-8" x1="0.5" y1="-1.092" x2="0.5" y2="9.067" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-9" x1="0.5" y1="-0.441" x2="0.5" y2="5.859" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-10" x1="0.5" y1="-3.353" x2="0.5" y2="6.804" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-11" x1="0.504" y1="-2.896" x2="0.504" y2="7.261" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-12" x1="0.5" y1="-2.439" x2="0.5" y2="7.727" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-13" x1="0.5" y1="-1.144" x2="0.5" y2="5.166" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-14" x1="0.5" y1="-4.699" x2="0.5" y2="5.466" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-15" x1="0.504" y1="-4.242" x2="0.504" y2="5.923" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-16" x1="0.5" y1="-3.779" x2="0.5" y2="6.38" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-17" x1="0.5" y1="-1.837" x2="0.5" y2="4.453" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-18" x1="0.5" y1="-6.043" x2="0.5" y2="4.123" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-19" x1="0.504" y1="-5.566" x2="0.504" y2="4.569" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-20" x1="0.5" y1="-5.107" x2="0.5" y2="5.021" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-21" x1="0.5" y1="-2.543" x2="0.5" y2="3.759" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-22" x1="0.5" y1="-7.361" x2="0.5" y2="2.768" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-23" x1="0.504" y1="-6.933" x2="0.504" y2="3.236" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-24" x1="0.5" y1="-6.466" x2="0.5" y2="3.693" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-25" x1="0.5" y1="-3.234" x2="0.5" y2="3.054" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-26" x1="0.5" y1="-8.703" x2="0.5" y2="1.428" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-27" x1="0.504" y1="-8.273" x2="0.504" y2="1.89" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-28" x1="0.5" y1="-7.789" x2="0.5" y2="2.346" xlink:href="#linear-gradient-2"/>
+    <linearGradient id="linear-gradient-29" x1="0.5" y1="0.022" x2="0.5" y2="1.008" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#74a5c5"/>
+      <stop offset="1" stop-color="#617a91"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-30" x1="0.5" y1="0.165" x2="0.5" y2="7.906" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5182a2"/>
+      <stop offset="1" stop-color="#3e576e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-31" y1="-1.124" y2="6.618" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-32" y1="-2.409" y2="5.326" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-33" y1="-3.697" y2="4.038" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-34" y1="-4.988" y2="2.75" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-35" y1="-6.271" y2="1.462" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-36" x1="0.496" y1="-0.535" x2="0.496" y2="9.144" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-37" x1="0.496" y1="0.122" x2="0.496" y2="9.089" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-38" x1="0.496" y1="-1.883" x2="0.496" y2="7.828" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-39" x1="0.496" y1="-1.224" x2="0.496" y2="7.773" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-40" x1="0.496" y1="-3.227" x2="0.496" y2="6.482" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-41" x1="0.496" y1="-2.567" x2="0.496" y2="6.426" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-42" x1="0.496" y1="-4.571" x2="0.496" y2="5.141" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-43" x1="0.496" y1="-3.911" x2="0.496" y2="5.086" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-44" x1="0.496" y1="-5.917" x2="0.496" y2="3.798" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-45" x1="0.496" y1="-5.255" x2="0.496" y2="3.742" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-46" x1="0.496" y1="-7.235" x2="0.496" y2="2.446" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-47" x1="0.496" y1="-6.578" x2="0.496" y2="2.391" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-48" x1="0.496" y1="-8.578" x2="0.496" y2="1.107" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-49" x1="0.496" y1="-7.921" x2="0.496" y2="1.052" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-50" x1="0.504" y1="0.878" x2="0.504" y2="10.56" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-51" x1="0.504" y1="-0.018" x2="0.504" y2="9.159" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-52" x1="0.504" y1="-0.466" x2="0.504" y2="9.239" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-53" x1="0.504" y1="-1.365" x2="0.504" y2="7.837" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-54" x1="0.504" y1="-1.81" x2="0.504" y2="7.899" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-55" x1="0.504" y1="-2.709" x2="0.504" y2="6.497" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-56" x1="0.504" y1="-3.153" x2="0.504" y2="6.555" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-57" x1="0.504" y1="-4.049" x2="0.504" y2="5.153" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-58" x1="0.504" y1="-4.5" x2="0.504" y2="5.218" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-59" x1="0.504" y1="-5.399" x2="0.504" y2="3.813" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-60" x1="0.504" y1="-5.844" x2="0.504" y2="3.874" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-61" x1="0.504" y1="-6.742" x2="0.504" y2="2.469" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-62" x1="0.504" y1="-7.181" x2="0.504" y2="2.528" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-63" x1="0.504" y1="-8.077" x2="0.504" y2="1.123" xlink:href="#linear-gradient-30"/>
+    <linearGradient id="linear-gradient-64" x1="0.497" y1="-1.753" x2="0.497" y2="2.259" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-65" x1="0.503" y1="-2.424" x2="0.503" y2="1.604" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-66" y1="-3.064" y2="0.952" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-67" x1="0.503" y1="-3.669" x2="0.503" y2="0.343" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-68" x1="-1.63" y1="-5.565" x2="1.254" y2="2.659" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-69" x1="-1.497" y1="-5.18" x2="1.392" y2="3.043" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-70" x1="-1.127" y1="-1.708" x2="1.762" y2="2.219" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-71" x1="-0.989" y1="-1.524" x2="1.899" y2="2.403" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-72" x1="-1.36" y1="-4.804" x2="1.529" y2="3.427" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-73" x1="-1.239" y1="-4.427" x2="1.665" y2="3.8" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-74" x1="0.497" y1="0.217" x2="0.497" y2="1.981" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-75" x1="0.503" y1="-0.074" x2="0.503" y2="1.69" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-76" y1="-0.357" y2="1.404" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-77" x1="0.503" y1="-0.625" x2="0.503" y2="1.138" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-78" x1="-0.683" y1="-0.613" x2="2.206" y2="2.108" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-79" x1="-0.55" y1="-0.489" x2="2.333" y2="2.231" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-80" x1="-0.74" y1="-2.107" x2="1.793" y2="3.228" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-81" x1="0.5" y1="-0.52" x2="0.5" y2="5.624" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#8aafca"/>
+      <stop offset="1" stop-color="#63717b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-82" x1="0.517" y1="-1.703" x2="0.517" y2="10.279" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-83" x1="-0.647" y1="-1.915" x2="1.887" y2="3.417" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-84" x1="0.497" y1="-0.532" x2="0.497" y2="5.677" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-85" x1="0.483" y1="-1.699" x2="0.483" y2="10.266" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-86" x1="-0.56" y1="-1.721" x2="1.98" y2="3.614" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-87" x1="0.5" y1="-0.524" x2="0.5" y2="5.645" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-88" x1="0.481" y1="-1.697" x2="0.481" y2="10.254" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-89" x1="-0.467" y1="-1.53" x2="2.073" y2="3.803" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-90" x1="0.497" y1="-0.52" x2="0.497" y2="5.63" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-91" x1="0.5" y1="-1.697" x2="0.5" y2="10.264" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-92" x1="-0.387" y1="-1.355" x2="2.153" y2="3.98" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-93" x1="0.5" y1="-0.52" x2="0.5" y2="5.63" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-94" x1="0.481" y1="-1.697" x2="0.481" y2="10.268" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-95" x1="-1.98" y1="-4.707" x2="0.56" y2="0.625" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-96" x1="0.5" y1="-0.524" x2="0.5" y2="5.661" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-97" x1="0.517" y1="-1.694" x2="0.517" y2="10.246" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-98" x1="-1.887" y1="-4.524" x2="0.647" y2="0.814" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-99" x1="0.497" y1="-0.528" x2="0.497" y2="5.664" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-100" x1="0.483" y1="-1.702" x2="0.483" y2="10.273" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-101" x1="-1.8" y1="-4.327" x2="0.74" y2="1.011" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-103" x1="0.481" y1="-1.7" x2="0.481" y2="10.279" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-104" x1="-1.7" y1="-4.13" x2="0.833" y2="1.203" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-107" x1="-1.62" y1="-3.955" x2="0.913" y2="1.377" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-108" x1="0.5" y1="-0.528" x2="0.5" y2="5.63" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-109" x1="0.481" y1="-1.697" x2="0.481" y2="10.264" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-110" x1="-1.347" y1="-3.383" x2="1.187" y2="1.952" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-111" x1="0.5" y1="-0.532" x2="0.5" y2="5.677" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-113" x1="-1.26" y1="-3.194" x2="1.28" y2="2.144" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-114" x1="0.497" y1="-0.516" x2="0.497" y2="5.611" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-115" x1="0.483" y1="-1.702" x2="0.483" y2="10.277" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-116" x1="-1.167" y1="-2.994" x2="1.373" y2="2.338" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-117" x1="0.5" y1="-0.524" x2="0.5" y2="5.629" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-118" x1="0.481" y1="-1.7" x2="0.481" y2="10.283" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-119" x1="-1.073" y1="-2.806" x2="1.467" y2="2.53" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-121" x1="0.5" y1="-1.697" x2="0.5" y2="10.268" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-122" x1="-0.993" y1="-2.631" x2="1.547" y2="2.704" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-124" x1="0.481" y1="-1.697" x2="0.481" y2="10.275" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-125" x1="0.497" y1="-1.783" x2="0.497" y2="7.349" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-126" x1="-8.94" y1="-0.532" x2="-8.94" y2="5.661" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#aed3ee"/>
+      <stop offset="1" stop-color="#87959f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-127" x1="-43.965" y1="-1.694" x2="-43.965" y2="10.243" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-128" x1="0.497" y1="-1.478" x2="0.497" y2="7.638" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-129" x1="-6.395" y1="-0.528" x2="-6.395" y2="5.648" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-130" x1="-30.3" y1="-1.693" x2="-30.3" y2="10.24" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-131" y1="-1.171" y2="7.944" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-132" x1="-3.993" y1="-0.524" x2="-3.993" y2="5.637" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-133" x1="-19" y1="-1.7" x2="-19" y2="10.279" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-134" x1="0.497" y1="-0.873" x2="0.497" y2="8.262" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-135" x1="-1.448" y1="-0.532" x2="-1.448" y2="5.675" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-136" x1="-5.75" y1="-1.697" x2="-5.75" y2="10.264" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-137" y1="-0.586" y2="8.549" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-138" x1="0.895" y1="-0.524" x2="0.895" y2="5.667" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-139" x1="7.179" y1="-1.697" x2="7.179" y2="10.264" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-140" x1="-0.14" y1="-0.845" x2="2.393" y2="4.487" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-141" x1="0.5" y1="-0.524" x2="0.5" y2="5.669" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-142" x1="0.517" y1="-1.694" x2="0.517" y2="10.243" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-143" x1="-0.047" y1="-0.656" x2="2.487" y2="4.682" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-144" x1="0.497" y1="-0.532" x2="0.497" y2="5.685" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-145" x1="0.483" y1="-1.702" x2="0.483" y2="10.273" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-146" x1="0.04" y1="-0.459" x2="2.58" y2="4.879" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-148" x1="0.481" y1="-1.694" x2="0.481" y2="10.243" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-149" x1="0.133" y1="-0.268" x2="2.673" y2="5.065" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-150" x1="0.497" y1="-0.52" x2="0.497" y2="5.622" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-152" x1="0.22" y1="-0.093" x2="2.753" y2="5.239" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-153" x1="0.5" y1="-0.52" x2="0.5" y2="5.622" xlink:href="#linear-gradient-81"/>
+    <linearGradient id="linear-gradient-155" x1="0.497" y1="-1.786" x2="0.497" y2="7.349" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-156" x1="-8.94" y1="-0.532" x2="-8.94" y2="5.653" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-157" x1="-43.965" y1="-1.694" x2="-43.965" y2="10.246" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-158" x1="0.497" y1="-1.485" x2="0.497" y2="7.651" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-160" x1="-30.3" y1="-1.695" x2="-30.3" y2="10.266" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-161" y1="-1.177" y2="7.958" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-162" x1="-3.993" y1="-0.528" x2="-3.993" y2="5.683" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-163" x1="-19" y1="-1.703" x2="-19" y2="10.279" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-164" x1="0.497" y1="-0.87" x2="0.497" y2="8.27" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-166" x1="-5.75" y1="-1.697" x2="-5.75" y2="10.254" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-167" y1="-0.586" y2="8.555" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-168" x1="0.895" y1="-0.532" x2="0.895" y2="5.675" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-169" x1="7.179" y1="-1.701" x2="7.179" y2="10.271" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-170" x1="0.497" y1="-4.49" x2="0.497" y2="4.642" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-171" x1="-8.94" y1="-0.52" x2="-8.94" y2="5.624" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-172" x1="-43.965" y1="-1.7" x2="-43.965" y2="10.279" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-173" x1="0.497" y1="-4.192" x2="0.497" y2="4.946" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-174" x1="-6.395" y1="-0.528" x2="-6.395" y2="5.64" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-175" x1="-30.3" y1="-1.699" x2="-30.3" y2="10.277" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-176" y1="-3.882" y2="5.254" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-178" x1="-19" y1="-1.694" x2="-19" y2="10.243" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-179" x1="0.497" y1="-3.575" x2="0.497" y2="5.561" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-181" x1="-5.75" y1="-1.697" x2="-5.75" y2="10.261" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-182" y1="-3.29" y2="5.842" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-183" x1="0.895" y1="-0.52" x2="0.895" y2="5.638" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-184" x1="7.179" y1="-1.701" x2="7.179" y2="10.264" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-185" x1="0.497" y1="-3.11" x2="0.497" y2="6.023" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-187" x1="-43.965" y1="-1.7" x2="-43.965" y2="10.283" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-188" x1="0.497" y1="-2.811" x2="0.497" y2="6.33" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-191" y1="-2.501" y2="6.628" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-192" x1="-3.993" y1="-0.528" x2="-3.993" y2="5.675" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-193" x1="-19" y1="-1.7" x2="-19" y2="10.269" xlink:href="#linear-gradient-126"/>
+    <linearGradient id="linear-gradient-194" x1="0.497" y1="-2.197" x2="0.497" y2="6.944" xlink:href="#linear-gradient-29"/>
+    <linearGradient id="linear-gradient-197" y1="-1.904" y2="7.211" xlink:href="#linear-gradient-29"/>
+    <filter id="パス_15132-2" x="1" y="0" width="360" height="395" filterUnits="userSpaceOnUse">
+      <feOffset input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="5" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="貸出_svg化_" data-name="貸出（svg化）" transform="translate(-359 -971)">
+    <g id="グループ_10414" data-name="グループ 10414">
+      <g id="コンポーネント_377_4" data-name="コンポーネント 377 – 4" transform="translate(735 986)">
+        <g transform="matrix(1, 0, 0, 1, -376, -15)" filter="url(#パス_15132)">
+          <path id="パス_15132-3" data-name="パス 15132" d="M0,0H330V365H0Z" transform="translate(376 15)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="グループ_10409" data-name="グループ 10409">
+        <rect id="長方形_1194" data-name="長方形 1194" width="92" height="28" rx="14" transform="translate(854 972)" fill="#2a3351"/>
+        <path id="パス_22480" data-name="パス 22480" d="M-32.154,0V-9.631h5.9v1.605h-3.98V-5.8h3.371v1.615h-3.371v2.569h4.123V0Zm7.839,0V-7.277h1.556l.149.96h.036a5.09,5.09,0,0,1,1.046-.806,2.579,2.579,0,0,1,1.32-.334,1.941,1.941,0,0,1,1.712.77,3.709,3.709,0,0,1,.537,2.147V0h-1.908V-4.3a2.085,2.085,0,0,0-.247-1.183A.91.91,0,0,0-20.9-5.82a1.425,1.425,0,0,0-.773.206,4.463,4.463,0,0,0-.735.608V0Zm10.991.179a2.512,2.512,0,0,1-1.389-.343,1.95,1.95,0,0,1-.766-.954,3.9,3.9,0,0,1-.238-1.422V-5.773h-1.021V-7.192l1.133-.085.214-1.972h1.579v1.972h1.8v1.5h-1.8v3.227a1.393,1.393,0,0,0,.256.922.917.917,0,0,0,.737.3,1.549,1.549,0,0,0,.381-.05,2.3,2.3,0,0,0,.338-.11l.318,1.394q-.289.094-.673.182A3.9,3.9,0,0,1-13.323.179Zm5.656,0A3.74,3.74,0,0,1-9.51-.275a3.336,3.336,0,0,1-1.3-1.31A4.112,4.112,0,0,1-11.3-3.639a4.252,4.252,0,0,1,.281-1.589,3.665,3.665,0,0,1,.764-1.2,3.362,3.362,0,0,1,1.091-.762,3.126,3.126,0,0,1,1.251-.262,2.989,2.989,0,0,1,1.681.445,2.763,2.763,0,0,1,1.019,1.23,4.441,4.441,0,0,1,.344,1.8,4.739,4.739,0,0,1-.025.5,2.851,2.851,0,0,1-.062.38H-9.445a2.259,2.259,0,0,0,.357.992,1.793,1.793,0,0,0,.7.606,2.188,2.188,0,0,0,.968.207,2.685,2.685,0,0,0,.837-.128A3.743,3.743,0,0,0-5.787-1.8l.644,1.174a4.691,4.691,0,0,1-1.191.584A4.218,4.218,0,0,1-7.668.179ZM-9.475-4.38H-6.5a1.86,1.86,0,0,0-.337-1.167A1.238,1.238,0,0,0-7.88-5.983a1.489,1.489,0,0,0-.713.179,1.575,1.575,0,0,0-.57.533A2.157,2.157,0,0,0-9.475-4.38ZM-3.291,0V-7.277h1.556l.149,1.287h.036A3.136,3.136,0,0,1-.6-7.081a1.967,1.967,0,0,1,1.12-.375,2.426,2.426,0,0,1,.5.041,1.788,1.788,0,0,1,.35.112l-.32,1.646q-.2-.055-.367-.086a2.269,2.269,0,0,0-.406-.031,1.557,1.557,0,0,0-.879.323,2.372,2.372,0,0,0-.776,1.114V0ZM2.384,2.794V-7.277H3.94l.149.752h.036a4.718,4.718,0,0,1,1-.662,2.548,2.548,0,0,1,1.135-.269A2.563,2.563,0,0,1,7.8-7a2.893,2.893,0,0,1,.981,1.286,5.115,5.115,0,0,1,.34,1.953,4.709,4.709,0,0,1-.443,2.131A3.355,3.355,0,0,1,7.532-.282a2.7,2.7,0,0,1-1.5.461A2.227,2.227,0,0,1,5.1-.028a3.408,3.408,0,0,1-.871-.58L4.291.578V2.794ZM5.612-1.4A1.314,1.314,0,0,0,6.4-1.649a1.669,1.669,0,0,0,.556-.772,3.6,3.6,0,0,0,.2-1.3,3.987,3.987,0,0,0-.151-1.181,1.474,1.474,0,0,0-.464-.733,1.277,1.277,0,0,0-.823-.251,1.479,1.479,0,0,0-.71.184,3.138,3.138,0,0,0-.718.563v3.211a2.094,2.094,0,0,0,.688.421A1.961,1.961,0,0,0,5.612-1.4ZM10.757,0V-7.277h1.556l.149,1.287H12.5a3.136,3.136,0,0,1,.949-1.091,1.967,1.967,0,0,1,1.12-.375,2.426,2.426,0,0,1,.5.041,1.788,1.788,0,0,1,.35.112l-.32,1.646q-.2-.055-.367-.086a2.269,2.269,0,0,0-.406-.031,1.557,1.557,0,0,0-.879.323,2.372,2.372,0,0,0-.776,1.114V0Zm5.675,0V-7.277H18.34V0Zm.957-8.458a1.125,1.125,0,0,1-.8-.285,1,1,0,0,1-.3-.765.977.977,0,0,1,.3-.748,1.128,1.128,0,0,1,.8-.284,1.134,1.134,0,0,1,.8.284.967.967,0,0,1,.309.748.991.991,0,0,1-.309.765A1.13,1.13,0,0,1,17.389-8.458ZM22.466.179a4.132,4.132,0,0,1-1.475-.285A4.6,4.6,0,0,1,19.7-.838l.867-1.209a4.977,4.977,0,0,0,.964.589,2.367,2.367,0,0,0,.985.214,1.233,1.233,0,0,0,.8-.216.694.694,0,0,0,.258-.558.582.582,0,0,0-.219-.46,2.2,2.2,0,0,0-.57-.337q-.351-.149-.733-.292a6.95,6.95,0,0,1-.908-.446,2.38,2.38,0,0,1-.743-.671A1.693,1.693,0,0,1,20.1-5.239a2.028,2.028,0,0,1,.333-1.153,2.228,2.228,0,0,1,.941-.782,3.367,3.367,0,0,1,1.431-.283,3.487,3.487,0,0,1,1.412.271,4.818,4.818,0,0,1,1.064.624l-.861,1.152a4.386,4.386,0,0,0-.774-.452,1.91,1.91,0,0,0-.786-.172,1.137,1.137,0,0,0-.736.2.634.634,0,0,0-.236.511.545.545,0,0,0,.2.431,1.815,1.815,0,0,0,.532.3l.718.276q.365.136.723.308a3.031,3.031,0,0,1,.652.424,1.9,1.9,0,0,1,.471.6,1.9,1.9,0,0,1,.176.859A2.147,2.147,0,0,1,25.03-.959a2.259,2.259,0,0,1-.972.832A3.689,3.689,0,0,1,22.466.179Zm7.528,0a3.74,3.74,0,0,1-1.842-.454,3.336,3.336,0,0,1-1.3-1.31,4.112,4.112,0,0,1-.483-2.054,4.252,4.252,0,0,1,.281-1.589,3.665,3.665,0,0,1,.764-1.2A3.362,3.362,0,0,1,28.5-7.194a3.126,3.126,0,0,1,1.251-.262,2.989,2.989,0,0,1,1.681.445,2.763,2.763,0,0,1,1.019,1.23,4.441,4.441,0,0,1,.344,1.8,4.739,4.739,0,0,1-.025.5,2.851,2.851,0,0,1-.062.38H28.217a2.259,2.259,0,0,0,.357.992,1.793,1.793,0,0,0,.7.606,2.188,2.188,0,0,0,.968.207,2.685,2.685,0,0,0,.837-.128,3.743,3.743,0,0,0,.794-.374l.644,1.174a4.691,4.691,0,0,1-1.191.584A4.218,4.218,0,0,1,29.994.179ZM28.187-4.38h2.977a1.86,1.86,0,0,0-.337-1.167,1.238,1.238,0,0,0-1.045-.435,1.489,1.489,0,0,0-.713.179,1.575,1.575,0,0,0-.57.533A2.157,2.157,0,0,0,28.187-4.38Z" transform="translate(900 991)" fill="#fff"/>
+      </g>
+      <g id="グループ_10412" data-name="グループ 10412">
+        <path id="パス_22494" data-name="パス 22494" d="M-25.291-16.994l2.354.69a15.744,15.744,0,0,1-1.283,2.165,18.1,18.1,0,0,1-1.587,1.958A16.565,16.565,0,0,1-27.491-10.6a5.689,5.689,0,0,0-.575-.53q-.363-.3-.736-.581t-.656-.463A12.009,12.009,0,0,0-27.065-14.3,11.313,11.313,0,0,0-25.291-16.994Zm-.163,2.11h13.78v2.113H-26.031Zm-3.568,4.66h18.081V-8.08H-29.023Zm.327,4.688h17.463v2.145H-28.7Zm5.935-8.6h2v9.716h-2Zm-3.553,0h2.124v9.738h-2.124Zm7.032,0h2v9.738h-2Zm3.519,0h2.2v9.738h-2.2Zm-7.6,11.856,2.225-.254q.2.907.346,1.973a17.106,17.106,0,0,1,.166,1.8l-2.358.345q0-.491-.044-1.153t-.127-1.375Q-23.242-1.653-23.366-2.276Zm3.977.054,2.256-.385q.253.591.494,1.272t.422,1.322a10.839,10.839,0,0,1,.265,1.148l-2.4.472a14.772,14.772,0,0,0-.4-1.827Q-19.043-1.3-19.389-2.222Zm3.977-.113,2.3-.719q.466.611.954,1.337t.919,1.429a10.772,10.772,0,0,1,.68,1.27L-13.02,1.8A10.69,10.69,0,0,0-13.625.539q-.392-.713-.864-1.47T-15.412-2.335Zm-11.557-.639,2.334.566A13.2,13.2,0,0,1-25.58-.116a8.6,8.6,0,0,1-1.338,1.93l-2.31-.931a7.282,7.282,0,0,0,1.309-1.7A10.114,10.114,0,0,0-26.969-2.974ZM2.858-15.333H5.092V-4.021H2.858Zm3.6-1.316H8.761V-1.043A4.143,4.143,0,0,1,8.544.463a1.651,1.651,0,0,1-.768.837,4.115,4.115,0,0,1-1.428.373,19.887,19.887,0,0,1-2.027.09A8.451,8.451,0,0,0,4.04.563,9.968,9.968,0,0,0,3.593-.661q.782.02,1.475.03t.957.006a.513.513,0,0,0,.333-.092.439.439,0,0,0,.1-.332ZM-4.7-16.861h2.28V1.774H-4.7ZM-.666-7.047h2.16V-1.92A3.876,3.876,0,0,1,1.355-.783a1.279,1.279,0,0,1-.579.715A2.483,2.483,0,0,1-.238.243,11.06,11.06,0,0,1-1.569.286,4.826,4.826,0,0,0-1.784-.745a8.222,8.222,0,0,0-.373-1q.412.02.764.02t.489,0a.21.21,0,0,0,.238-.238Zm-7.823,0H.187v2.14H-6.348V.188h-2.14Zm-.779-3.61H1.966v2.176H-9.267Zm2.088-3.67H1.182v2.171H-7.612Zm-.554-2.29,2.207.448a26,26,0,0,1-.859,3.094A15.944,15.944,0,0,1-7.5-10.507a5.372,5.372,0,0,0-.612-.317q-.381-.173-.779-.324t-.686-.249a10.83,10.83,0,0,0,1.1-2.384A21.089,21.089,0,0,0-7.734-16.617Zm27.847,4.184h6.9v1.953h-6.9ZM16.674-.844q.909-.137,2.1-.337T21.3-1.613q1.336-.232,2.672-.474L24.15,0q-1.732.4-3.489.787t-3.195.7ZM18.755-16.1h2.327V-.29H18.755Zm1.358,0H28.1v9.356H20.113V-8.8h5.612v-5.232H20.113Zm4.168,7.986a17.616,17.616,0,0,0,1.033,3.318A9.914,9.914,0,0,0,27-2.1,7.149,7.149,0,0,0,29.5-.29a7.337,7.337,0,0,0-.558.585,8.229,8.229,0,0,0-.571.739q-.265.386-.434.7A8.345,8.345,0,0,1,25.227-.507a12.134,12.134,0,0,1-1.791-3.23A25.271,25.271,0,0,1,22.3-7.785Zm2.9,1.51L29.057-5.3q-.824.8-1.733,1.57T25.663-2.42L24.176-3.564q.475-.4,1.029-.913t1.078-1.076A12.894,12.894,0,0,0,27.177-6.6Zm-15.7-9.528h4.99v2.14H13.71v15.8H11.472Zm4.333,0h.417l.338-.087,1.632.94q-.266.874-.587,1.855t-.646,1.937q-.325.956-.64,1.74a5.992,5.992,0,0,1,1.275,2.2,7.151,7.151,0,0,1,.287,1.907A4.9,4.9,0,0,1,17.659-4a2.033,2.033,0,0,1-.72.994,1.86,1.86,0,0,1-.55.286,4.423,4.423,0,0,1-.63.155,5.37,5.37,0,0,1-.654.046q-.367.006-.736,0a6.719,6.719,0,0,0-.15-1.076,3.719,3.719,0,0,0-.386-1.069q.282.029.511.031t.413,0a1.428,1.428,0,0,0,.321-.051,1.073,1.073,0,0,0,.281-.127.755.755,0,0,0,.272-.427,2.581,2.581,0,0,0,.077-.712,5.361,5.361,0,0,0-.292-1.614A5.526,5.526,0,0,0,14.22-9.489q.224-.669.454-1.494t.443-1.655q.213-.83.394-1.556t.3-1.208Z" transform="translate(894 1046)" fill="#b81c21"/>
+        <path id="パス_22496" data-name="パス 22496" d="M-43.552-9.318a2.714,2.714,0,0,0-.172.468q-.076.272-.136.5-.12.512-.3,1.152t-.433,1.328a12.956,12.956,0,0,1-.6,1.361,8.815,8.815,0,0,1-.777,1.261,10.73,10.73,0,0,1-1.468,1.563A10.972,10.972,0,0,1-49.306-.369,12.649,12.649,0,0,1-51.6.619L-53.12-1.057a11.722,11.722,0,0,0,2.41-.824A8.592,8.592,0,0,0-48.944-3,9.089,9.089,0,0,0-47.633-4.34a6.748,6.748,0,0,0,.8-1.277A10.045,10.045,0,0,0-46.29-7a8.578,8.578,0,0,0,.3-1.294h-6.52q-.481,0-.935.018t-.731.043v-1.978q.215.025.514.051t.615.044q.316.018.54.018h6.479q.21,0,.514-.018a3,3,0,0,0,.58-.09ZM-34.96-.313a3.913,3.913,0,0,0,.082-.473,4.722,4.722,0,0,0,.032-.553V-9.5a5.67,5.67,0,0,0-.052-.825q-.052-.35-.055-.381h2.077q0,.031-.048.387a6.684,6.684,0,0,0-.045.831v7.316a6.952,6.952,0,0,0,1.192-.684,9.628,9.628,0,0,0,1.208-1.011,8.568,8.568,0,0,0,1.059-1.257l1.074,1.543A11,11,0,0,1-29.827-2.1,16.875,16.875,0,0,1-31.515-.766,14.778,14.778,0,0,1-33.185.243a2.856,2.856,0,0,0-.364.228l-.24.181Zm-6.484-.2A5.6,5.6,0,0,0-39.931-2.07a7.528,7.528,0,0,0,.87-1.8A5.614,5.614,0,0,0-38.827-5q.08-.678.121-1.455T-38.659-8q.007-.768.007-1.4a6.291,6.291,0,0,0-.036-.727,5.1,5.1,0,0,0-.1-.561h2.058q0,.028-.026.225t-.047.474q-.023.277-.023.567,0,.622-.014,1.438t-.058,1.671q-.044.856-.122,1.62A8.283,8.283,0,0,1-37.238-3.4,8.08,8.08,0,0,1-38.2-1.2,8.207,8.207,0,0,1-39.738.616Zm18.319-4.242h8.589v1.3h-8.589Zm1.144,2.66.845-1.009q.341.2.715.465t.7.527a5,5,0,0,1,.539.481L-20.071-.5a4.874,4.874,0,0,0-.522-.519q-.325-.284-.688-.568T-21.981-2.1Zm4.552-3.179.822-.736a8.367,8.367,0,0,1,.7.492A3.7,3.7,0,0,1-15.34-5l-.865.8a4.508,4.508,0,0,0-.545-.543A7.549,7.549,0,0,0-17.43-5.277Zm-4.769,1.2h1.482A16.247,16.247,0,0,1-21-2.031a6.219,6.219,0,0,1-.675,1.818,4.422,4.422,0,0,1-1.346,1.445A3.786,3.786,0,0,0-23.438.64a2.969,2.969,0,0,0-.53-.514A3.232,3.232,0,0,0-22.89-1.026a4.932,4.932,0,0,0,.5-1.454A12.8,12.8,0,0,0-22.2-4.075Zm2.4-7.807h1.468q-.044,1.915.046,3.666t.288,3.226a18.4,18.4,0,0,0,.509,2.561,5.861,5.861,0,0,0,.723,1.687,1.147,1.147,0,0,0,.923.6.386.386,0,0,0,.375-.269,4.154,4.154,0,0,0,.169-1.1,3.184,3.184,0,0,0,.535.433,4.519,4.519,0,0,0,.556.317,4.609,4.609,0,0,1-.323,1.24,1.247,1.247,0,0,1-.544.611,1.934,1.934,0,0,1-.883.174A2.123,2.123,0,0,1-17.539.571a5.279,5.279,0,0,1-1.1-1.931,16,16,0,0,1-.688-2.9q-.251-1.659-.357-3.6T-19.8-11.882Zm3.208,8.4,1.392.525A7.786,7.786,0,0,1-17.162-.435a9.849,9.849,0,0,1-2.844,1.677,4.112,4.112,0,0,0-.4-.553,5.752,5.752,0,0,0-.48-.521A8.361,8.361,0,0,0-18.265-1.3,6.2,6.2,0,0,0-16.588-3.483ZM-18.545-9.26l.623-.915a10.705,10.705,0,0,1,.9.73,4.533,4.533,0,0,1,.7.751l-.648,1.041a5.015,5.015,0,0,0-.691-.8Q-18.121-8.913-18.545-9.26Zm2.618,1.625.94-.354A8.8,8.8,0,0,1-14.521-6.9a5.846,5.846,0,0,1,.272,1l-1.008.42a7.021,7.021,0,0,0-.248-1.04A8.729,8.729,0,0,0-15.927-7.635Zm-2.364.753q.631-.039,1.435-.1l1.683-.131.03,1.066-1.5.2q-.731.1-1.4.171ZM-17-11.809l1.263.466q-.343.593-.688,1.208T-17.055-9.1l-.894-.405q.171-.319.348-.719t.337-.821Q-17.105-11.462-17-11.809Zm1.178,1.5,1.156.553q-.376.594-.806,1.233T-16.328-7.3q-.425.591-.814,1.04l-.876-.488a13.192,13.192,0,0,0,.783-1.091q.405-.623.781-1.274T-15.823-10.311ZM-23.44-9.26l.623-.915a10.705,10.705,0,0,1,.9.73,4.409,4.409,0,0,1,.7.751l-.645,1.041a5.164,5.164,0,0,0-.694-.8Q-23.019-8.913-23.44-9.26Zm2.388,1.789.94-.31a8.32,8.32,0,0,1,.413,1.1,5.615,5.615,0,0,1,.222,1.005l-1.011.385a5.915,5.915,0,0,0-.193-1.048A9.512,9.512,0,0,0-21.052-7.471Zm-2.289.807q.632-.039,1.45-.1l1.708-.13.03,1.139q-.776.095-1.529.18t-1.434.152Zm1.446-5.146,1.252.477q-.342.593-.684,1.219t-.621,1.06l-.9-.394q.174-.33.351-.741t.337-.842Q-22-11.462-21.9-11.809Zm1.178,1.5,1.153.553q-.39.616-.836,1.3t-.9,1.3q-.45.621-.853,1.093l-.868-.474q.392-.493.817-1.152t.82-1.345Q-20.987-9.726-20.718-10.311Zm-6.664,1.32h4.28v1.534h-4.28Zm1.509-2.9h1.5V1.247h-1.5ZM-25.9-7.929l.87.295q-.124.815-.32,1.7T-25.8-4.184q-.253.859-.553,1.6a8.213,8.213,0,0,1-.638,1.278,5.144,5.144,0,0,0-.329-.73q-.218-.409-.386-.695A7.6,7.6,0,0,0-27.131-3.8q.276-.61.513-1.314t.422-1.427Q-26.011-7.267-25.9-7.929ZM-24.452-7a5.4,5.4,0,0,1,.331.5q.219.358.479.78t.468.783q.208.361.292.515l-.793,1.164q-.1-.308-.282-.741t-.393-.885q-.208-.453-.4-.852t-.314-.643Zm13-4.963,1.752.369q-.252.638-.541,1.292t-.576,1.234q-.288.58-.549,1.036l-1.464-.38a12.042,12.042,0,0,0,.522-1.1q.26-.618.487-1.262T-11.456-11.96Zm-2.12,2.872,1.732-.063q.975-.035,2.057-.089t2.166-.1l-.014,1.465Q-8.663-7.8-9.7-7.734t-1.992.129q-.953.058-1.75.111Zm.835,2.251H-8.3v1.378h-2.893v6.7h-1.553Zm3.648,0h1.662v6.39a2.489,2.489,0,0,1-.126.87.981.981,0,0,1-.489.521,2.238,2.238,0,0,1-.845.232q-.49.045-1.121.045a4.489,4.489,0,0,0-.216-.767,5.035,5.035,0,0,0-.324-.726q.376.014.736.019t.5-.009A.273.273,0,0,0-9.141-.3a.234.234,0,0,0,.047-.173Zm-2.943,2.116h3.883v1.247h-3.883Zm0,2.054h3.883v1.25h-3.883Zm5.708-9.175h1.673v4.205q0,.373.108.467a.865.865,0,0,0,.5.094h1.536a.511.511,0,0,0,.352-.106.724.724,0,0,0,.169-.414,8.313,8.313,0,0,0,.08-.926,2.719,2.719,0,0,0,.436.253,5.089,5.089,0,0,0,.544.221A4.875,4.875,0,0,0-.419-7.9a5.08,5.08,0,0,1-.29,1.414,1.307,1.307,0,0,1-.6.707,2.3,2.3,0,0,1-1.043.2H-4.274a3.445,3.445,0,0,1-1.271-.185,1.064,1.064,0,0,1-.615-.628,3.567,3.567,0,0,1-.168-1.225Zm4.2.828,1.068,1.221q-.629.3-1.353.573t-1.466.511q-.742.234-1.443.425a2.867,2.867,0,0,0-.193-.581A6.022,6.022,0,0,0-5.8-9.436q.652-.213,1.321-.474t1.278-.548Q-2.589-10.746-2.132-11.014Zm-4.2,5.72h1.662v4.41q0,.373.12.474a.9.9,0,0,0,.526.1h1.59a.518.518,0,0,0,.378-.124.9.9,0,0,0,.183-.487A9.927,9.927,0,0,0-1.783-2a3.7,3.7,0,0,0,.707.362A5.807,5.807,0,0,0-.3-1.378,6.06,6.06,0,0,1-.6.159a1.406,1.406,0,0,1-.6.776,2.2,2.2,0,0,1-1.074.222H-4.265A3.443,3.443,0,0,1-5.531.972,1.082,1.082,0,0,1-6.155.344,3.435,3.435,0,0,1-6.328-.873Zm4.3.578,1.1,1.231a12.981,12.981,0,0,1-1.382.652q-.752.3-1.528.568t-1.506.473a3.579,3.579,0,0,0-.21-.594q-.153-.349-.282-.583.683-.221,1.381-.514t1.329-.609A10.516,10.516,0,0,0-2.028-4.716Zm-7.526-5.709,1.422-.536q.351.506.682,1.09t.6,1.153a6.3,6.3,0,0,1,.4,1.029l-1.531.611a7,7,0,0,0-.359-1.028Q-8.582-8.682-8.9-9.29T-9.554-10.425Z" transform="translate(981 1046)" fill="#262626"/>
+        <path id="パス_22495" data-name="パス 22495" d="M1.112-10.546l.734-1.138q.471.107,1.023.283t1.076.364a8.233,8.233,0,0,1,.868.359l-.758,1.27q-.325-.174-.835-.386T2.153-10.2Q1.595-10.4,1.112-10.546ZM.492-8.175q.775-.148,1.853-.4t2.186-.5L4.688-7.75q-.914.282-1.845.547l-1.718.487ZM6.7-10.962h5.375v1.185H5.76Zm4.98,0h.24l.251-.05,1.105.282q-.275.573-.629,1.155a7.107,7.107,0,0,1-.694.973l-1.306-.393a7.107,7.107,0,0,0,.574-.837,5.717,5.717,0,0,0,.459-.938Zm-3.548.5h1.5a6.066,6.066,0,0,1-.337,1.357,3.22,3.22,0,0,1-.687,1.077,3.884,3.884,0,0,1-1.221.82,9.278,9.278,0,0,1-1.952.587,3.208,3.208,0,0,0-.325-.621,3.922,3.922,0,0,0-.437-.574,8.751,8.751,0,0,0,1.653-.394,3.208,3.208,0,0,0,1-.555,2.047,2.047,0,0,0,.544-.742A3.792,3.792,0,0,0,8.131-10.463Zm1.417.355a2.868,2.868,0,0,0,.29.755,2.1,2.1,0,0,0,.619.665,3.976,3.976,0,0,0,1.174.533,11.634,11.634,0,0,0,1.946.37,4.048,4.048,0,0,0-.473.662,4.77,4.77,0,0,0-.361.723,8.7,8.7,0,0,1-2.136-.586A4.278,4.278,0,0,1,9.3-7.84a3.5,3.5,0,0,1-.72-1.03A6.73,6.73,0,0,1,8.2-9.975ZM6.653-11.9l1.479.242a11.045,11.045,0,0,1-.954,1.593A7.377,7.377,0,0,1,5.835-8.65,3.151,3.151,0,0,0,5.244-9.1a4.305,4.305,0,0,0-.673-.347A5.837,5.837,0,0,0,5.858-10.63,6.165,6.165,0,0,0,6.653-11.9ZM4.019-4.271v.6h6.089v-.6Zm0,1.547v.612h6.089v-.612Zm0-3.095v.592h6.089v-.592ZM2.4-6.824h9.4v5.709H2.4ZM7.789-.379l1.4-.8q.743.265,1.523.568t1.484.6q.7.3,1.2.545l-1.961.756q-.392-.235-.976-.522T9.191.182Q8.506-.12,7.789-.379Zm-3.1-.851,1.535.7A10.662,10.662,0,0,1,4.9.184Q4.143.533,3.346.817T1.83,1.306Q1.685,1.133,1.465.9T1.007.438A4.879,4.879,0,0,0,.582.071q.744-.135,1.507-.336T3.53-.713A7.9,7.9,0,0,0,4.686-1.23ZM18.8-5.272h7.719v1.291H18.8Zm-.3,2.351h7.624v1.283H18.5ZM17.4-.406h9.864V.986H17.4Zm4.039-5.9h1.651V.449H21.444ZM18.853-6.37l1.495.349A9.261,9.261,0,0,1,19.5-4.249a8.065,8.065,0,0,1-1.091,1.432,3.942,3.942,0,0,0-.389-.279q-.238-.153-.493-.3t-.443-.228A5.587,5.587,0,0,0,18.131-4.86,6.717,6.717,0,0,0,18.853-6.37ZM16.478-7.964h10.9v1.447h-10.9Zm-1.044-2.9H26.668v1.422H15.434Zm4.76-1.036h1.687v1.868H20.194ZM15.55-7.964h1.61v2.286q0,.735-.061,1.63a17.114,17.114,0,0,1-.229,1.833,11.784,11.784,0,0,1-.479,1.827,6.65,6.65,0,0,1-.811,1.608,3.735,3.735,0,0,0-.37-.368q-.243-.217-.5-.413a2.948,2.948,0,0,0-.43-.287,5.749,5.749,0,0,0,.684-1.4,9.824,9.824,0,0,0,.381-1.54,13.653,13.653,0,0,0,.164-1.528q.037-.746.037-1.376Zm2.021-1.4,1.521-.4a6.886,6.886,0,0,1,.432.867,4.014,4.014,0,0,1,.263.833l-1.626.443a4.3,4.3,0,0,0-.212-.836A7.14,7.14,0,0,0,17.571-9.36ZM23.038-9.9l1.921.4q-.314.532-.614,1.031t-.541.854L22.42-8.022q.117-.28.235-.609t.222-.661Q22.981-9.624,23.038-9.9Zm5.375,5.308H35.5v1.356H28.413Zm.164-4.942H35.45V-8.21H28.577Zm2.36,3.943,1.556.327q-.349.72-.751,1.5T30.95-2.273q-.39.716-.73,1.284l-1.47-.447q.338-.54.728-1.255t.774-1.477Q30.635-4.93,30.937-5.59ZM32.92-3.652l1.545.137a7,7,0,0,1-.577,1.892A4.223,4.223,0,0,1,32.864-.279a5.475,5.475,0,0,1-1.55.925,12.342,12.342,0,0,1-2.166.626A2.976,2.976,0,0,0,28.88.527a3.449,3.449,0,0,0-.409-.646,8.67,8.67,0,0,0,2.3-.57,3.3,3.3,0,0,0,1.415-1.106A4.693,4.693,0,0,0,32.92-3.652Zm.988-8.074,1.419.563q-.343.468-.668.924t-.6.779L32.98-9.943q.24-.367.506-.874A8.842,8.842,0,0,0,33.908-11.726Zm-2.665-.181h1.542V-5.4H31.243Zm-2.324.744,1.208-.5a6.973,6.973,0,0,1,.518.888,4.306,4.306,0,0,1,.33.854l-1.284.564a4.07,4.07,0,0,0-.292-.873A8.141,8.141,0,0,0,28.919-11.163Zm2.368,2.288,1.086.66a7.389,7.389,0,0,1-.88,1.116,10.771,10.771,0,0,1-1.142,1.049,9.328,9.328,0,0,1-1.2.82,7.375,7.375,0,0,0-.383-.637,3.412,3.412,0,0,0-.476-.59,6.63,6.63,0,0,0,1.14-.618,8.087,8.087,0,0,0,1.065-.85A4.767,4.767,0,0,0,31.287-8.875Zm1.359.407q.193.09.54.288l.746.427q.4.23.726.427t.47.3L34.24-5.863q-.193-.187-.5-.449t-.658-.543q-.351-.281-.674-.536T31.851-7.8Zm3.772-.894h5.147V-7.81H36.418Zm.153-2.545,1.7.245A26.814,26.814,0,0,1,37.7-8.873a17.3,17.3,0,0,1-.846,2.494,9.586,9.586,0,0,1-1.148,2.007,3.238,3.238,0,0,0-.371-.384q-.245-.222-.507-.444t-.45-.359A7.238,7.238,0,0,0,35.4-7.288a14.166,14.166,0,0,0,.722-2.183A21.213,21.213,0,0,0,36.571-11.907Zm2.542,3.5,1.72.157a20.659,20.659,0,0,1-.938,4.215A9.762,9.762,0,0,1,38.139-.9a9,9,0,0,1-2.891,2.2A4.448,4.448,0,0,0,35,.813Q34.827.52,34.634.233a3.477,3.477,0,0,0-.358-.46,7.348,7.348,0,0,0,2.583-1.822,7.7,7.7,0,0,0,1.517-2.7A16.959,16.959,0,0,0,39.113-8.408Zm-1.741.289A19.854,19.854,0,0,0,38.187-4.8a9.977,9.977,0,0,0,1.4,2.726A6.244,6.244,0,0,0,41.74-.227a4.433,4.433,0,0,0-.414.42Q41.1.452,40.9.728a5.078,5.078,0,0,0-.331.507A7.38,7.38,0,0,1,38.24-.937a11.655,11.655,0,0,1-1.481-3.09,27.655,27.655,0,0,1-.911-3.847Zm-7.389,6.7.9-1.143q.821.311,1.643.718t1.527.836a11.522,11.522,0,0,1,1.182.81L34.066.994a9.289,9.289,0,0,0-1.1-.83q-.659-.435-1.429-.849A17.08,17.08,0,0,0,29.984-1.424Z" transform="translate(819 1046)" fill="#262626"/>
+      </g>
+      <path id="パス_22493" data-name="パス 22493" d="M-35.819-16.767H-23.2V1.683h-2.4V-14.581h-7.921V1.863h-2.3ZM-32.977-12h6.909v1.826h-6.909ZM-34.629-1.555h10.191V.631H-34.629Zm4.061-12.6h1.952V-7.4h-1.952Zm-.057,7.541v2.2h2.139v-2.2Zm-1.809-1.739h5.851v5.668h-5.851Zm-5.984-9.428,2.308.7a35.051,35.051,0,0,1-1.454,3.646,33.024,33.024,0,0,1-1.858,3.467,20.487,20.487,0,0,1-2.114,2.875q-.091-.309-.3-.829t-.455-1.049a8.974,8.974,0,0,0-.447-.853,16.628,16.628,0,0,0,1.688-2.259,24.119,24.119,0,0,0,1.484-2.741A24.289,24.289,0,0,0-38.419-17.779Zm-1.719,5.76,2.374-2.373.021.023V1.905h-2.395Zm30.849-3.26h2.444V-3.4H-9.289Zm4.957-2.137h2.5V-1.171a4.4,4.4,0,0,1-.254,1.7A1.783,1.783,0,0,1-3,1.419,5.361,5.361,0,0,1-4.7,1.81q-1.05.095-2.5.09a6.07,6.07,0,0,0-.2-.831Q-7.539.6-7.714.12A5.765,5.765,0,0,0-8.084-.7q1.038.037,1.953.045t1.237,0a.666.666,0,0,0,.428-.12.52.52,0,0,0,.134-.41ZM-16.728-7.8H-11.9v2.2h-4.824Zm3.713,0h2.329l-.008.172q-.008.172-.008.389a3.307,3.307,0,0,1-.016.362q-.093,2.533-.221,4.134a21.186,21.186,0,0,1-.307,2.458A2.965,2.965,0,0,1-11.719.935a1.816,1.816,0,0,1-.7.575,3.39,3.39,0,0,1-.879.234,8,8,0,0,1-1.113.082q-.686.012-1.435-.018a4.73,4.73,0,0,0-.2-1.121,4.05,4.05,0,0,0-.466-1.061q.662.068,1.232.081t.843.013a1.435,1.435,0,0,0,.4-.048.66.66,0,0,0,.3-.211,2.252,2.252,0,0,0,.315-.941,20.638,20.638,0,0,0,.228-2.163q.1-1.437.172-3.781Zm-4.253-6.846v2.882h3.961v-2.882Zm-2.28-2.214h8.668V-9.53h-8.668Zm2.139,6.654h2.465q-.084,1.659-.278,3.348a22.473,22.473,0,0,1-.622,3.282A12.769,12.769,0,0,1-17.062-.59,9.334,9.334,0,0,1-19.122,1.9,6.361,6.361,0,0,0-19.887.9a5.451,5.451,0,0,0-.934-.833,7.249,7.249,0,0,0,1.774-2.113,10.415,10.415,0,0,0,.99-2.559A18.44,18.44,0,0,0-17.6-7.4Q-17.477-8.829-17.409-10.208Zm23.825-1.44v1.3h8.81v-1.3Zm0,3.354v1.313h8.81V-8.294Zm0-6.693v1.3h8.81v-1.3Zm-2.432-2.2h13.8V-4.778H3.984Zm7.8,10.706h2.579v5.03q0,.514.16.648a1.3,1.3,0,0,0,.74.134h2.2a.735.735,0,0,0,.557-.194,1.544,1.544,0,0,0,.271-.8q.086-.606.128-1.84a3.776,3.776,0,0,0,.672.413,7.384,7.384,0,0,0,.859.359q.451.157.781.243A10.532,10.532,0,0,1,20.29.09a2.247,2.247,0,0,1-.932,1.269,3.294,3.294,0,0,1-1.659.357H14.911a5.078,5.078,0,0,1-1.927-.291,1.658,1.658,0,0,1-.942-.984,5.513,5.513,0,0,1-.258-1.873Zm-5.136.861h2.7A15.978,15.978,0,0,1,8.889-3,6.028,6.028,0,0,1,7.838-.866,6.266,6.266,0,0,1,5.79.783,13.914,13.914,0,0,1,2.349,1.968a3.731,3.731,0,0,0-.34-.757A9.742,9.742,0,0,0,1.483.389,5.254,5.254,0,0,0,.934-.276,13.419,13.419,0,0,0,3.843-1.1,4.768,4.768,0,0,0,5.509-2.239a3.715,3.715,0,0,0,.805-1.486A11.168,11.168,0,0,0,6.647-5.617ZM25.7-15.885h2.444V1.866H25.7ZM22.863-12.1h7.361v2.345H22.863Zm3.048,1.106,1.471.643q-.3,1.125-.721,2.344t-.913,2.411a24.069,24.069,0,0,1-1.066,2.241,13.006,13.006,0,0,1-1.175,1.821,9.357,9.357,0,0,0-.53-1.235q-.347-.688-.649-1.165a11.009,11.009,0,0,0,1.082-1.48q.527-.85,1.006-1.811T25.28-9.15Q25.662-10.117,25.911-10.992Zm3.038-6.634,1.683,1.941a20.7,20.7,0,0,1-2.293.694q-1.245.3-2.538.511t-2.5.342a5.684,5.684,0,0,0-.283-.97,9.2,9.2,0,0,0-.411-.959q1.139-.173,2.3-.406T27.117-17A15.106,15.106,0,0,0,28.95-17.625ZM27.943-9.243q.194.156.583.546t.839.844q.449.455.812.847t.514.569l-1.44,1.978q-.189-.383-.49-.888T28.108-6.4q-.352-.55-.682-1.042t-.582-.817Zm6.921-8.6h2.509v6.715H34.865Zm-4.111.967h11v1.531h-11Zm.375,2.238H41.274v1.465H31.129ZM30.1-12.459H42.18v1.58H30.1ZM33.67-6.312v.9h5.111v-.9Zm0,2.342v.9h5.111v-.9Zm0-4.659v.872h5.111v-.872Zm-2.263-1.547h9.753v8.656H31.406ZM36.818-.564,38.5-1.773q.686.394,1.429.85t1.423.889Q42.03.4,42.5.725L40.307,1.905q-.4-.32-.979-.746T38.094.276Q37.443-.181,36.818-.564ZM33.751-1.875,35.71-.582a13.935,13.935,0,0,1-1.5.981,18.733,18.733,0,0,1-1.792.9,18.167,18.167,0,0,1-1.791.68,9.8,9.8,0,0,0-.733-.8q-.452-.45-.819-.78a14.356,14.356,0,0,0,1.738-.62,17.854,17.854,0,0,0,1.666-.813A8.8,8.8,0,0,0,33.751-1.875Z" transform="translate(900 1303.781)" fill="#262626"/>
+      <g id="コンポーネント_341_5" data-name="コンポーネント 341 – 5" transform="translate(886 1245)">
+        <path id="多角形_12" data-name="多角形 12" d="M14,0,28,8.56H0Z" transform="translate(28 8.56) rotate(180)" fill="#b81c21"/>
+      </g>
+      <g id="グループ_10239" data-name="グループ 10239" transform="translate(-77 42)">
+        <g id="グループ_6181" data-name="グループ 6181" transform="translate(1000.876 1025.082)">
+          <g id="グループ_6177" data-name="グループ 6177" transform="translate(0 -985.911)">
+            <g id="グループ_5821" data-name="グループ 5821" transform="translate(0 1055.805)">
+              <g id="グループ_4891" data-name="グループ 4891" transform="translate(0 0)">
+                <path id="パス_14551" data-name="パス 14551" d="M15.341,0H2.542A2.566,2.566,0,0,0,.013,2.282,2.241,2.241,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0" transform="translate(0 0)" fill="#fff"/>
+                <path id="パス_14549" data-name="パス 14549" d="M15.341,0H2.542A2.548,2.548,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0m.825,25.528a.836.836,0,0,1-.825.825H2.542a.836.836,0,0,1-.825-.825V2.542a.836.836,0,0,1,.825-.825h1.58l.412,1.6h8.744l.412-1.6h1.649a.836.836,0,0,1,.825.825Z" transform="translate(0 0)" fill="#b81c21"/>
+              </g>
+              <path id="パス_14577" data-name="パス 14577" d="M15.716,54.271H9.522a.332.332,0,1,1,0-.664h6.194a.332.332,0,1,1,0,.664Z" transform="translate(-3.755 -29.005)" fill="#b81c21"/>
+            </g>
+            <g id="グループ_1227" data-name="グループ 1227" transform="translate(22.887 1055.805)">
+              <path id="パス_2101" data-name="パス 2101" d="M172.912,819.9v1.122a3.418,3.418,0,0,0,3.45,3.06h32.678a3.418,3.418,0,0,0,3.45-3.06V819.9H197.414l-1.359,1.867h-6.722l-1.359-1.867H172.912Z" transform="translate(-172.9 -796.012)" fill="#b81c21"/>
+              <path id="合体_5" data-name="合体 5" d="M31.946,22.423V2.387a.529.529,0,0,0-.532-.532H2.387a.529.529,0,0,0-.532.532V22.423H0V2.387A2.4,2.4,0,0,1,2.387,0H31.414A2.4,2.4,0,0,1,33.8,2.387V22.423Z" transform="translate(2.894 0)" fill="#b81c21"/>
+            </g>
+          </g>
+          <g id="グループ_6179" data-name="グループ 6179" transform="translate(0 -1018.981)">
+            <g id="グループ_5821-2" data-name="グループ 5821" transform="translate(0 1055.805)">
+              <g id="グループ_4891-2" data-name="グループ 4891" transform="translate(0 0)">
+                <path id="パス_14551-2" data-name="パス 14551" d="M15.341,0H2.542A2.566,2.566,0,0,0,.013,2.282,2.241,2.241,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0" transform="translate(0 0)" fill="#fff"/>
+                <path id="パス_14549-2" data-name="パス 14549" d="M15.341,0H2.542A2.548,2.548,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0m.825,25.528a.836.836,0,0,1-.825.825H2.542a.836.836,0,0,1-.825-.825V2.542a.836.836,0,0,1,.825-.825h1.58l.412,1.6h8.744l.412-1.6h1.649a.836.836,0,0,1,.825.825Z" transform="translate(0 0)" fill="#b81c21"/>
+              </g>
+              <path id="パス_14577-2" data-name="パス 14577" d="M15.716,54.271H9.522a.332.332,0,1,1,0-.664h6.194a.332.332,0,1,1,0,.664Z" transform="translate(-3.755 -29.005)" fill="#b81c21"/>
+            </g>
+            <g id="グループ_1227-2" data-name="グループ 1227" transform="translate(22.887 1055.805)">
+              <path id="パス_2101-2" data-name="パス 2101" d="M172.912,819.9v1.122a3.418,3.418,0,0,0,3.45,3.06h32.678a3.418,3.418,0,0,0,3.45-3.06V819.9H197.414l-1.359,1.867h-6.722l-1.359-1.867H172.912Z" transform="translate(-172.9 -796.012)" fill="#b81c21"/>
+              <path id="合体_5-2" data-name="合体 5" d="M31.946,22.423V2.387a.529.529,0,0,0-.532-.532H2.387a.529.529,0,0,0-.532.532V22.423H0V2.387A2.4,2.4,0,0,1,2.387,0H31.414A2.4,2.4,0,0,1,33.8,2.387V22.423Z" transform="translate(2.894 0)" fill="#b81c21"/>
+            </g>
+          </g>
+          <g id="グループ_6180" data-name="グループ 6180" transform="translate(0 -1052.06)">
+            <g id="グループ_5821-3" data-name="グループ 5821" transform="translate(0 1055.805)">
+              <g id="グループ_4891-3" data-name="グループ 4891" transform="translate(0 0)">
+                <path id="パス_14551-3" data-name="パス 14551" d="M15.341,0H2.542A2.566,2.566,0,0,0,.013,2.282,2.241,2.241,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0" transform="translate(0 0)" fill="#fff"/>
+                <path id="パス_14549-3" data-name="パス 14549" d="M15.341,0H2.542A2.548,2.548,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0m.825,25.528a.836.836,0,0,1-.825.825H2.542a.836.836,0,0,1-.825-.825V2.542a.836.836,0,0,1,.825-.825h1.58l.412,1.6h8.744l.412-1.6h1.649a.836.836,0,0,1,.825.825Z" transform="translate(0 0)" fill="#b81c21"/>
+              </g>
+              <path id="パス_14577-3" data-name="パス 14577" d="M15.716,54.271H9.522a.332.332,0,1,1,0-.664h6.194a.332.332,0,1,1,0,.664Z" transform="translate(-3.755 -29.005)" fill="#b81c21"/>
+            </g>
+            <g id="グループ_1227-3" data-name="グループ 1227" transform="translate(22.887 1055.805)">
+              <path id="パス_2101-3" data-name="パス 2101" d="M172.912,819.9v1.122a3.418,3.418,0,0,0,3.45,3.06h32.678a3.418,3.418,0,0,0,3.45-3.06V819.9H197.414l-1.359,1.867h-6.722l-1.359-1.867H172.912Z" transform="translate(-172.9 -796.012)" fill="#b81c21"/>
+              <path id="合体_5-3" data-name="合体 5" d="M31.946,22.423V2.387a.529.529,0,0,0-.532-.532H2.387a.529.529,0,0,0-.532.532V22.423H0V2.387A2.4,2.4,0,0,1,2.387,0H31.414A2.4,2.4,0,0,1,33.8,2.387V22.423Z" transform="translate(2.894 0)" fill="#b81c21"/>
+            </g>
+          </g>
+        </g>
+        <g id="グループ_6178" data-name="グループ 6178" transform="translate(889.94 1025.082)">
+          <ellipse id="楕円形_166" data-name="楕円形 166" cx="51" cy="30.5" rx="51" ry="30.5" transform="translate(0.06 36.918)" fill="#ecf6f8"/>
+          <g id="グループ_6176" data-name="グループ 6176" transform="translate(7.525 0)">
+            <g id="グループ_6175" data-name="グループ 6175" transform="translate(0 0)">
+              <g id="グループ_5931" data-name="グループ 5931" transform="translate(0 0)">
+                <path id="パス_15431" data-name="パス 15431" d="M422.3,93.961l24.226,13.9L462.11,98.9,437.87,85Z" transform="translate(-422.3 -85)" fill="#fff"/>
+                <path id="パス_15432" data-name="パス 15432" d="M434.5,99.945l22.454,12.868,13.812-7.93L448.3,92Z" transform="translate(-432.728 -90.983)" fill="#ececec"/>
+              </g>
+              <g id="グループ_5940" data-name="グループ 5940" transform="translate(24.226 13.943)">
+                <path id="パス_15433" data-name="パス 15433" d="M589.1,245.806l15.628-8.7V181L589.1,189.889Z" transform="translate(-589.1 -181)" fill="#cac4c4"/>
+                <g id="グループ_5939" data-name="グループ 5939" transform="translate(3.646 5.897)">
+                  <path id="パス_15434" data-name="パス 15434" d="M623.786,221.615l-2.062,1.176v3.558l2.062-1.191V221.6Zm-3.776,2.164-2.048,1.191v3.558l2.048-1.191Zm-5.81,3.355v3.544l2.048-1.176v-3.558Z" transform="translate(-614.2 -221.6)" fill="url(#linear-gradient)"/>
+                  <g id="グループ_5932" data-name="グループ 5932" transform="translate(0 0.015)">
+                    <path id="パス_15435" data-name="パス 15435" d="M615.885,254.855v-3.137l.378-.218v3.558l-2.062,1.191v-.421Z" transform="translate(-614.2 -247.172)" fill="url(#linear-gradient-2)"/>
+                    <path id="パス_15436" data-name="パス 15436" d="M641.785,239.941v-3.123l.363-.218v3.558l-2.048,1.176v-.421Z" transform="translate(-636.338 -234.436)" fill="url(#linear-gradient-3)"/>
+                    <path id="パス_15437" data-name="パス 15437" d="M667.685,225.041V221.9l.378-.2v3.544L666,226.435v-.421Z" transform="translate(-658.477 -221.7)" fill="url(#linear-gradient-4)"/>
+                  </g>
+                  <path id="パス_15438" data-name="パス 15438" d="M623.786,265.5l-2.062,1.191v3.558l2.062-1.191Zm-3.776,2.164-2.048,1.176V272.4l2.048-1.191Zm-5.81,3.355v3.558l2.048-1.191v-3.558Z" transform="translate(-614.2 -259.124)" fill="url(#linear-gradient-5)"/>
+                  <g id="グループ_5933" data-name="グループ 5933" transform="translate(0 6.376)">
+                    <path id="パス_15439" data-name="パス 15439" d="M615.885,298.74V295.6l.378-.2v3.544l-2.062,1.191v-.421Z" transform="translate(-614.2 -291.057)" fill="url(#linear-gradient-6)"/>
+                    <path id="パス_15440" data-name="パス 15440" d="M641.785,283.741v-3.123l.363-.218v3.558l-2.048,1.191v-.436Z" transform="translate(-636.338 -278.236)" fill="url(#linear-gradient-7)"/>
+                    <path id="パス_15441" data-name="パス 15441" d="M667.685,268.841V265.7l.378-.2v3.544L666,270.235v-.421Z" transform="translate(-658.477 -265.5)" fill="url(#linear-gradient-8)"/>
+                  </g>
+                  <path id="パス_15442" data-name="パス 15442" d="M623.786,309.215l-2.062,1.176v3.558l2.062-1.191v-3.544Zm-3.776,2.179-2.048,1.176v3.558l2.048-1.191Zm-5.81,3.341v3.558l2.048-1.191v-3.558Z" transform="translate(-614.2 -296.477)" fill="url(#linear-gradient-9)"/>
+                  <g id="グループ_5934" data-name="グループ 5934" transform="translate(0 12.738)">
+                    <path id="パス_15443" data-name="パス 15443" d="M615.885,342.541v-3.123l.378-.218v3.544l-2.062,1.191v-.421Z" transform="translate(-614.2 -334.857)" fill="url(#linear-gradient-10)"/>
+                    <path id="パス_15444" data-name="パス 15444" d="M641.785,327.641V324.5l.363-.2v3.544l-2.048,1.191V328.6Z" transform="translate(-636.338 -322.121)" fill="url(#linear-gradient-11)"/>
+                    <path id="パス_15445" data-name="パス 15445" d="M667.685,312.641V309.5l.378-.2v3.544L666,314.035v-.421Z" transform="translate(-658.477 -309.3)" fill="url(#linear-gradient-12)"/>
+                  </g>
+                  <path id="パス_15446" data-name="パス 15446" d="M623.786,353.1l-2.062,1.191v3.558l2.062-1.191Zm-3.776,2.179-2.048,1.176v3.558l2.048-1.191v-3.544Zm-5.81,3.341v3.558l2.048-1.191v-3.558L614.2,358.6Z" transform="translate(-614.2 -334.001)" fill="url(#linear-gradient-13)"/>
+                  <g id="グループ_5935" data-name="グループ 5935" transform="translate(0 19.099)">
+                    <path id="パス_15447" data-name="パス 15447" d="M615.885,386.341v-3.123l.378-.218v3.558l-2.062,1.176v-.421Z" transform="translate(-614.2 -378.657)" fill="url(#linear-gradient-14)"/>
+                    <path id="パス_15448" data-name="パス 15448" d="M641.785,371.426V368.3l.363-.2v3.544l-2.048,1.191v-.421Z" transform="translate(-636.338 -365.921)" fill="url(#linear-gradient-15)"/>
+                    <path id="パス_15449" data-name="パス 15449" d="M667.685,356.44v-3.123l.378-.218v3.558L666,357.835v-.407Z" transform="translate(-658.477 -353.1)" fill="url(#linear-gradient-16)"/>
+                  </g>
+                  <path id="パス_15450" data-name="パス 15450" d="M623.786,396.814l-2.062,1.176v3.558l2.062-1.191v-3.544Zm-3.776,2.164-2.048,1.191v3.558l2.048-1.191Zm-5.81,3.37v3.558l2.048-1.176v-3.558l-2.048,1.191Z" transform="translate(-614.2 -371.354)" fill="url(#linear-gradient-17)"/>
+                  <g id="グループ_5936" data-name="グループ 5936" transform="translate(0 25.461)">
+                    <path id="パス_15451" data-name="パス 15451" d="M615.885,430.14v-3.123l.378-.218v3.558l-2.062,1.176v-.421Z" transform="translate(-614.2 -422.457)" fill="url(#linear-gradient-18)"/>
+                    <path id="パス_15452" data-name="パス 15452" d="M641.785,415.155v-3.137l.363-.218v3.558l-2.048,1.191v-.421Z" transform="translate(-636.338 -409.636)" fill="url(#linear-gradient-19)"/>
+                    <path id="パス_15453" data-name="パス 15453" d="M667.685,400.241v-3.123l.378-.218v3.558L666,401.649v-.436Z" transform="translate(-658.477 -396.9)" fill="url(#linear-gradient-20)"/>
+                  </g>
+                  <path id="パス_15454" data-name="パス 15454" d="M623.786,440.7l-2.062,1.176v3.558l2.062-1.176Zm-3.776,2.179-2.048,1.191v3.558l2.048-1.191Zm-5.81,3.355v3.558l2.048-1.191v-3.558Z" transform="translate(-614.2 -408.878)" fill="url(#linear-gradient-21)"/>
+                  <g id="グループ_5937" data-name="グループ 5937" transform="translate(0 31.822)">
+                    <path id="パス_15455" data-name="パス 15455" d="M615.885,473.955v-3.137l.378-.218v3.558l-2.062,1.191v-.436Z" transform="translate(-614.2 -466.257)" fill="url(#linear-gradient-22)"/>
+                    <path id="パス_15456" data-name="パス 15456" d="M641.785,459.04v-3.123l.363-.218v3.558l-2.048,1.176v-.421Z" transform="translate(-636.338 -453.521)" fill="url(#linear-gradient-23)"/>
+                    <path id="パス_15457" data-name="パス 15457" d="M667.685,444.055v-3.137l.378-.218v3.558L666,445.435v-.407Z" transform="translate(-658.477 -440.7)" fill="url(#linear-gradient-24)"/>
+                  </g>
+                  <path id="パス_15458" data-name="パス 15458" d="M623.786,484.414l-2.062,1.176v3.558l2.062-1.191v-3.544Zm-3.776,2.179-2.048,1.176v3.558l2.048-1.191Zm-5.81,3.355v3.558l2.048-1.191v-3.558Z" transform="translate(-614.2 -446.231)" fill="url(#linear-gradient-25)"/>
+                  <g id="グループ_5938" data-name="グループ 5938" transform="translate(0 38.184)">
+                    <path id="パス_15459" data-name="パス 15459" d="M615.885,517.755v-3.137l.378-.218v3.558l-2.062,1.191v-.421Z" transform="translate(-614.2 -510.057)" fill="url(#linear-gradient-26)"/>
+                    <path id="パス_15460" data-name="パス 15460" d="M641.785,502.841v-3.123l.363-.218v3.544l-2.048,1.191v-.421Z" transform="translate(-636.338 -497.321)" fill="url(#linear-gradient-27)"/>
+                    <path id="パス_15461" data-name="パス 15461" d="M667.685,487.855v-3.137l.378-.218v3.558L666,489.249v-.436Z" transform="translate(-658.477 -484.5)" fill="url(#linear-gradient-28)"/>
+                  </g>
+                </g>
+              </g>
+              <path id="パス_15462" data-name="パス 15462" d="M422.3,202.418l24.226,13.914V160.4L422.3,146.5Z" transform="translate(-422.3 -137.568)" fill="#f7f1f1"/>
+              <path id="パス_15463" data-name="パス 15463" d="M589.1,549l15.628-8.714V539.6L589.1,548.3Z" transform="translate(-564.874 -473.574)" fill="#696e77"/>
+              <path id="パス_15464" data-name="パス 15464" d="M589.1,554.374l15.628-8.7V542L589.1,550.714Z" transform="translate(-564.874 -475.625)" fill="#9497a4"/>
+              <path id="パス_15465" data-name="パス 15465" d="M422.3,504.5l24.226,13.9v-.712L422.3,503.8Z" transform="translate(-422.3 -442.973)" fill="#9ea3ac"/>
+              <path id="パス_15466" data-name="パス 15466" d="M422.3,509.875l24.226,13.914V520.1L422.3,506.2Z" transform="translate(-422.3 -445.025)" fill="#bdc0cd"/>
+              <g id="グループ_5941" data-name="グループ 5941" transform="translate(7.48 19.52)">
+                <path id="パス_15467" data-name="パス 15467" d="M483.226,515.892v2.919l-9.426-5.229V512Z" transform="translate(-473.8 -469.503)" fill="#ebebeb" style="mix-blend-mode: multiply;isolation: isolate"/>
+                <path id="パス_15468" data-name="パス 15468" d="M473.8,267.645l7.756,4.4V230.1l-7.756-4.4Z" transform="translate(-473.8 -224.785)" fill="url(#linear-gradient-29)"/>
+                <path id="パス_15469" data-name="パス 15469" d="M473.8,259.523l7.756,4.415v-.523L473.8,259Z" transform="translate(-473.8 -253.248)" fill="url(#linear-gradient-30)"/>
+                <path id="パス_15470" data-name="パス 15470" d="M473.8,303.323l7.756,4.415v-.523L473.8,302.8Z" transform="translate(-473.8 -290.687)" fill="url(#linear-gradient-31)"/>
+                <path id="パス_15471" data-name="パス 15471" d="M473.8,347.123l7.756,4.415v-.523L473.8,346.6Z" transform="translate(-473.8 -328.125)" fill="url(#linear-gradient-32)"/>
+                <path id="パス_15472" data-name="パス 15472" d="M473.8,390.937l7.756,4.4v-.523L473.8,390.4Z" transform="translate(-473.8 -365.564)" fill="url(#linear-gradient-33)"/>
+                <path id="パス_15473" data-name="パス 15473" d="M473.8,434.737l7.756,4.4v-.523L473.8,434.2Z" transform="translate(-473.8 -403.002)" fill="url(#linear-gradient-34)"/>
+                <path id="パス_15474" data-name="パス 15474" d="M473.8,478.537l7.756,4.4v-.523L473.8,478Z" transform="translate(-473.8 -440.441)" fill="url(#linear-gradient-35)"/>
+                <path id="パス_15475" data-name="パス 15475" d="M527.2,292.49l1.67-.886-.015-42-1.656.944Z" transform="translate(-519.444 -245.214)" fill="#c2bcbc"/>
+                <path id="パス_15476" data-name="パス 15476" d="M481.556,224.73l1.656-.944-7.785-4.386-1.627.915Z" transform="translate(-473.8 -219.4)" fill="#e4e4e4"/>
+              </g>
+              <g id="グループ_5942" data-name="グループ 5942" transform="translate(18.446 24.183)">
+                <path id="パス_15477" data-name="パス 15477" d="M549.3,251.5v3.558l2.048,1.191v-3.558Z" transform="translate(-549.3 -251.5)" fill="url(#linear-gradient-36)"/>
+                <path id="パス_15478" data-name="パス 15478" d="M549.663,254.855v-3.137l-.363-.218v3.558l2.048,1.191v-.421Z" transform="translate(-549.3 -251.5)" fill="url(#linear-gradient-37)"/>
+                <path id="パス_15479" data-name="パス 15479" d="M549.3,295.4v3.544l2.048,1.191v-3.558Z" transform="translate(-549.3 -289.024)" fill="url(#linear-gradient-38)"/>
+                <path id="パス_15480" data-name="パス 15480" d="M549.663,298.74V295.6l-.363-.2v3.544l2.048,1.191v-.421Z" transform="translate(-549.3 -289.024)" fill="url(#linear-gradient-39)"/>
+                <path id="パス_15481" data-name="パス 15481" d="M549.3,339.2v3.544l2.048,1.191v-3.558Z" transform="translate(-549.3 -326.462)" fill="url(#linear-gradient-40)"/>
+                <path id="パス_15482" data-name="パス 15482" d="M549.663,342.541v-3.123l-.363-.218v3.544l2.048,1.191v-.421Z" transform="translate(-549.3 -326.462)" fill="url(#linear-gradient-41)"/>
+                <path id="パス_15483" data-name="パス 15483" d="M549.3,383v3.558l2.048,1.176v-3.558Z" transform="translate(-549.3 -363.901)" fill="url(#linear-gradient-42)"/>
+                <path id="パス_15484" data-name="パス 15484" d="M549.663,386.341v-3.123L549.3,383v3.558l2.048,1.176v-.421Z" transform="translate(-549.3 -363.901)" fill="url(#linear-gradient-43)"/>
+                <path id="パス_15485" data-name="パス 15485" d="M549.3,426.8v3.558l2.048,1.176v-3.544Z" transform="translate(-549.3 -401.339)" fill="url(#linear-gradient-44)"/>
+                <path id="パス_15486" data-name="パス 15486" d="M549.663,430.14v-3.123l-.363-.218v3.558l2.048,1.176v-.421Z" transform="translate(-549.3 -401.339)" fill="url(#linear-gradient-45)"/>
+                <path id="パス_15487" data-name="パス 15487" d="M549.3,470.6v3.558l2.048,1.191v-3.558Z" transform="translate(-549.3 -438.778)" fill="url(#linear-gradient-46)"/>
+                <path id="パス_15488" data-name="パス 15488" d="M549.663,473.955v-3.137l-.363-.218v3.558l2.048,1.191v-.436Z" transform="translate(-549.3 -438.778)" fill="url(#linear-gradient-47)"/>
+                <path id="パス_15489" data-name="パス 15489" d="M549.3,514.4v3.558l2.048,1.191v-3.558Z" transform="translate(-549.3 -476.216)" fill="url(#linear-gradient-48)"/>
+                <path id="パス_15490" data-name="パス 15490" d="M549.663,517.755v-3.137l-.363-.218v3.558l2.048,1.191v-.421Z" transform="translate(-549.3 -476.216)" fill="url(#linear-gradient-49)"/>
+              </g>
+              <g id="グループ_5943" data-name="グループ 5943" transform="translate(4.372 17.472)">
+                <path id="パス_15491" data-name="パス 15491" d="M452.4,205.3v3.558l2.048,1.191v-3.558Z" transform="translate(-452.4 -205.3)" fill="url(#linear-gradient-50)"/>
+                <path id="パス_15492" data-name="パス 15492" d="M452.778,208.655v-3.137l-.378-.218v3.558l2.048,1.191v-.421Z" transform="translate(-452.4 -205.3)" fill="url(#linear-gradient-51)"/>
+                <path id="パス_15493" data-name="パス 15493" d="M452.4,249.2v3.544l2.048,1.191v-3.558Z" transform="translate(-452.4 -242.824)" fill="url(#linear-gradient-52)"/>
+                <path id="パス_15494" data-name="パス 15494" d="M452.778,252.541V249.4l-.378-.2v3.544l2.048,1.191v-.421Z" transform="translate(-452.4 -242.824)" fill="url(#linear-gradient-53)"/>
+                <path id="パス_15495" data-name="パス 15495" d="M452.4,293v3.544l2.048,1.191v-3.544Z" transform="translate(-452.4 -280.262)" fill="url(#linear-gradient-54)"/>
+                <path id="パス_15496" data-name="パス 15496" d="M452.778,296.341V293.2l-.378-.2v3.544l2.048,1.191v-.421Z" transform="translate(-452.4 -280.262)" fill="url(#linear-gradient-55)"/>
+                <path id="パス_15497" data-name="パス 15497" d="M452.4,336.8v3.558l2.048,1.176v-3.544Z" transform="translate(-452.4 -317.701)" fill="url(#linear-gradient-56)"/>
+                <path id="パス_15498" data-name="パス 15498" d="M452.778,340.141v-3.123l-.378-.218v3.558l2.048,1.176v-.421Z" transform="translate(-452.4 -317.701)" fill="url(#linear-gradient-57)"/>
+                <path id="パス_15499" data-name="パス 15499" d="M452.4,380.6v3.558l2.048,1.176v-3.544Z" transform="translate(-452.4 -355.139)" fill="url(#linear-gradient-58)"/>
+                <path id="パス_15500" data-name="パス 15500" d="M452.778,383.941V380.8l-.378-.2v3.558l2.048,1.176v-.421Z" transform="translate(-452.4 -355.139)" fill="url(#linear-gradient-59)"/>
+                <path id="パス_15501" data-name="パス 15501" d="M452.4,424.4v3.558l2.048,1.176v-3.544Z" transform="translate(-452.4 -392.578)" fill="url(#linear-gradient-60)"/>
+                <path id="パス_15502" data-name="パス 15502" d="M452.778,427.741v-3.123l-.378-.218v3.558l2.048,1.176v-.421Z" transform="translate(-452.4 -392.578)" fill="url(#linear-gradient-61)"/>
+                <path id="パス_15503" data-name="パス 15503" d="M452.4,468.2v3.558l2.048,1.176v-3.544Z" transform="translate(-452.4 -430.016)" fill="url(#linear-gradient-62)"/>
+                <path id="パス_15504" data-name="パス 15504" d="M452.778,471.555v-3.137l-.378-.218v3.558l2.048,1.176v-.421Z" transform="translate(-452.4 -430.016)" fill="url(#linear-gradient-63)"/>
+              </g>
+              <g id="グループ_5946" data-name="グループ 5946" transform="translate(12.258 3.297)">
+                <g id="グループ_5944" data-name="グループ 5944" transform="translate(0 0)">
+                  <path id="パス_15505" data-name="パス 15505" d="M513.221,113.611l-6.521-3.747,3.747-2.164,6.521,3.762Z" transform="translate(-506.7 -107.7)" fill="#fff"/>
+                  <path id="パス_15506" data-name="パス 15506" d="M555.347,134.486,551.6,136.65v-.9l3.747-2.15Z" transform="translate(-545.079 -129.838)" fill="#787371"/>
+                  <path id="パス_15507" data-name="パス 15507" d="M513.221,127.248l-6.521-3.776V122.6l6.521,3.747Z" transform="translate(-506.7 -120.436)" fill="#d6ccc2"/>
+                </g>
+                <g id="グループ_5945" data-name="グループ 5945" transform="translate(1.83 0.552)">
+                  <path id="パス_15508" data-name="パス 15508" d="M523.512,115.175l-4.212-2.44,2.12-1.235,4.227,2.44Z" transform="translate(-519.3 -111.5)" fill="#fff"/>
+                  <path id="パス_15509" data-name="パス 15509" d="M550.435,129.07l-2.135,1.22v-.755l2.135-1.235Z" transform="translate(-544.088 -125.86)" fill="#787371"/>
+                  <path id="パス_15510" data-name="パス 15510" d="M523.512,123.2,519.3,120.77V120l4.212,2.44Z" transform="translate(-519.3 -118.765)" fill="#d6ccc2"/>
+                </g>
+              </g>
+              <g id="グループ_5947" data-name="グループ 5947" transform="translate(26.419 12.26)">
+                <path id="パス_15511" data-name="パス 15511" d="M609.6,169.961a4.939,4.939,0,0,0-4.444-.044c-1.206.7-1.191,1.845.058,2.571a4.969,4.969,0,0,0,4.459.029c1.206-.7,1.176-1.845-.058-2.571Z" transform="translate(-604.252 -169.41)" fill="#d6ccc2"/>
+                <path id="パス_15512" data-name="パス 15512" d="M609.6,169.961a4.939,4.939,0,0,0-4.444-.044c-1.206.7-1.191,1.845.058,2.571a4.969,4.969,0,0,0,4.459.029c1.206-.7,1.176-1.845-.058-2.571Zm-3.558-.247h2.745a.157.157,0,0,1,.16.174.145.145,0,0,1-.16.16h-2.745a.152.152,0,0,1-.16-.16A.164.164,0,0,1,606.039,169.714Zm-.93.537h4.677a.2.2,0,0,1,0,.407h-4.677a.2.2,0,0,1-.2-.2A.208.208,0,0,1,605.109,170.251Zm3.762,2.5h-2.745c-.1,0-.16-.1-.16-.232s.058-.218.16-.218h2.745c.087,0,.16.1.16.218S608.958,172.749,608.871,172.749Zm.944-.668h-4.677c-.116,0-.2-.116-.2-.276a.251.251,0,0,1,.2-.276h4.677c.116,0,.2.116.2.276S609.931,172.081,609.815,172.081Zm.363-.784h-5.5a.218.218,0,0,1,0-.436h5.5a.218.218,0,1,1,0,.436Z" transform="translate(-604.252 -169.41)" fill="#fff"/>
+                <path id="パス_15513" data-name="パス 15513" d="M610.5,181.387v.552a1.491,1.491,0,0,1-.915,1.22,5.21,5.21,0,0,1-4.459,0,1.485,1.485,0,0,1-.93-1.191V181.3a1.791,1.791,0,0,0,.93,1.336,5.21,5.21,0,0,0,4.459.015,1.508,1.508,0,0,0,.915-1.278Z" transform="translate(-604.2 -179.573)" fill="#787371"/>
+              </g>
+            </g>
+            <g id="グループ_6174" data-name="グループ 6174" transform="translate(40.648 31.384)">
+              <g id="グループ_6060" data-name="グループ 6060" transform="translate(0 0)">
+                <path id="パス_15931" data-name="パス 15931" d="M578.955,1169.332,558.4,1157.659l.018-20.959,20.537,11.655Z" transform="translate(-547.359 -1129.152)" fill="#f7f1f1"/>
+                <path id="パス_15932" data-name="パス 15932" d="M579.037,1112.9,558.5,1101.248l13.393-7.548,20.537,11.691Z" transform="translate(-547.441 -1093.7)" fill="#fff"/>
+                <path id="パス_15933" data-name="パス 15933" d="M589.469,1118.312,571.6,1108.2l11.164-6.3,17.9,10.128Z" transform="translate(-558.242 -1100.461)" fill="#ececec"/>
+                <path id="パス_15934" data-name="パス 15934" d="M516.055,1229.366,495.5,1217.693l.018-15.693,20.537,11.655Z" transform="translate(-495.5 -1182.99)" fill="#f7f1f1"/>
+                <path id="パス_15935" data-name="パス 15935" d="M516.137,1184.469,495.6,1172.814l11.006-6.214,20.572,11.691Z" transform="translate(-495.582 -1153.804)" fill="#ececec"/>
+                <path id="パス_15936" data-name="パス 15936" d="M516.137,1183.205l-18.22-10.233,10.005-5.635-1.317-.737-11.006,6.214,20.537,11.655,11.041-6.179-1.123-.65Z" transform="translate(-495.582 -1153.804)" fill="#fff"/>
+                <path id="パス_15937" data-name="パス 15937" d="M623.641,1167.813v5.283l-11.041,6.179.018,15.745,24.417-13.744V1160.3Z" transform="translate(-592.045 -1148.61)" fill="#cac4c4"/>
+                <path id="パス_15938" data-name="パス 15938" d="M506.018,1276.006l-3.318-1.878V1271.6l3.318,1.878Z" transform="translate(-501.436 -1240.373)" fill="url(#linear-gradient-64)"/>
+                <path id="パス_15939" data-name="パス 15939" d="M533.418,1292.588l-3.318-1.878.018-2.51,3.3,1.861Z" transform="translate(-524.027 -1254.059)" fill="url(#linear-gradient-65)"/>
+                <path id="パス_15940" data-name="パス 15940" d="M561,1308.806l-3.3-1.878V1304.4l3.3,1.878Z" transform="translate(-546.782 -1267.415)" fill="url(#linear-gradient-66)"/>
+                <path id="パス_15941" data-name="パス 15941" d="M587.718,1324.106l-3.318-1.878V1319.7l3.318,1.878Z" transform="translate(-568.795 -1280.03)" fill="url(#linear-gradient-67)"/>
+                <path id="パス_15942" data-name="パス 15942" d="M621.7,1320.176l3.318-1.948L625,1315.7l-3.3,1.948Z" transform="translate(-599.548 -1276.731)" fill="url(#linear-gradient-68)"/>
+                <path id="パス_15943" data-name="パス 15943" d="M654.1,1301.276l3.318-1.948V1296.8l-3.318,1.948Z" transform="translate(-626.26 -1261.149)" fill="url(#linear-gradient-69)"/>
+                <path id="パス_15944" data-name="パス 15944" d="M621.7,1271.874l3.318-1.948L625,1262.5l-3.3,1.948Z" transform="translate(-599.548 -1232.87)" fill="url(#linear-gradient-70)"/>
+                <path id="パス_15945" data-name="パス 15945" d="M654.1,1252.973l3.318-1.948V1243.6l-3.318,1.948Z" transform="translate(-626.26 -1217.288)" fill="url(#linear-gradient-71)"/>
+                <path id="パス_15946" data-name="パス 15946" d="M688.2,1281.976l3.318-1.948V1277.5l-3.318,1.948Z" transform="translate(-654.375 -1245.237)" fill="url(#linear-gradient-72)"/>
+                <path id="パス_15947" data-name="パス 15947" d="M722.4,1262.976l3.3-1.948V1258.5l-3.3,1.948Z" transform="translate(-682.571 -1229.572)" fill="url(#linear-gradient-73)"/>
+                <path id="パス_15948" data-name="パス 15948" d="M506.018,1225.223l-3.318-1.878V1215.2l3.318,1.878Z" transform="translate(-501.436 -1193.873)" fill="url(#linear-gradient-74)"/>
+                <path id="パス_15949" data-name="パス 15949" d="M533.418,1241.823l-3.318-1.878.018-8.145,3.3,1.878Z" transform="translate(-524.027 -1207.559)" fill="url(#linear-gradient-75)"/>
+                <path id="パス_15950" data-name="パス 15950" d="M561,1258.041l-3.3-1.9V1248l3.3,1.878Z" transform="translate(-546.782 -1220.915)" fill="url(#linear-gradient-76)"/>
+                <path id="パス_15951" data-name="パス 15951" d="M587.718,1273.323l-3.318-1.878V1263.3l3.318,1.878Z" transform="translate(-568.795 -1233.529)" fill="url(#linear-gradient-77)"/>
+                <path id="パス_15952" data-name="パス 15952" d="M688.4,1212.534l3.318-1.948L691.7,1199l-3.3,1.948Z" transform="translate(-654.54 -1180.516)" fill="url(#linear-gradient-78)"/>
+                <path id="パス_15953" data-name="パス 15953" d="M722.5,1193.534l3.318-1.948L725.8,1180l-3.3,1.948Z" transform="translate(-682.654 -1164.851)" fill="url(#linear-gradient-79)"/>
+              </g>
+            </g>
+            <g id="グループ_6004" data-name="グループ 6004" transform="translate(27.545 30.557)">
+              <g id="グループ_5949" data-name="グループ 5949" transform="translate(0 0)">
+                <path id="パス_15514" data-name="パス 15514" d="M122.385,530.4,106.6,539.56l15.182,8.768,15.785-9.16Z" transform="translate(-106.6 -530.4)" fill="#fff"/>
+                <path id="パス_15515" data-name="パス 15515" d="M133.564,537.8,119.6,545.909l13.362,7.717,13.964-8.109Z" transform="translate(-117.779 -536.763)" fill="#ececec"/>
+              </g>
+              <path id="パス_15516" data-name="パス 15516" d="M214.9,602.032v41.094l15.785-9.132V592.9Z" transform="translate(-199.732 -584.146)" fill="#cac4c4"/>
+              <path id="パス_15517" data-name="パス 15517" d="M214.9,848.417l15.785-9.132V832.8L214.9,841.932Z" transform="translate(-199.732 -790.446)" fill="#dfd9d9"/>
+              <path id="パス_15518" data-name="パス 15518" d="M106.6,636.608l15.168,8.754V604.268L106.6,595.5Z" transform="translate(-106.6 -586.382)" fill="#f7f1f1"/>
+              <path id="パス_15519" data-name="パス 15519" d="M214.9,855.7l15.785-9.132V840.1L214.9,849.232Z" transform="translate(-199.732 -796.723)" fill="#9497a4"/>
+              <path id="パス_15520" data-name="パス 15520" d="M106.6,841.971l15.168,8.768v-6.485L106.6,835.5Z" transform="translate(-106.6 -792.768)" fill="#eae4e4"/>
+              <path id="パス_15521" data-name="パス 15521" d="M106.6,849.185l15.168,8.754v-6.471L106.6,842.7Z" transform="translate(-106.6 -798.959)" fill="#bdc0cd"/>
+              <g id="グループ_5955" data-name="グループ 5955" transform="translate(17.367 22.171)">
+                <g id="グループ_5950" data-name="グループ 5950" transform="translate(0 5.981)">
+                  <path id="パス_15522" data-name="パス 15522" d="M230.6,732.761v3.712l2.1-1.261V731.5l-2.1,1.275Z" transform="translate(-230.6 -731.486)" fill="url(#linear-gradient-80)"/>
+                  <path id="パス_15523" data-name="パス 15523" d="M230.6,756.251l2.1-1.232V754.5l-2.1,1.232Z" transform="translate(-230.6 -751.265)" fill="url(#linear-gradient-81)"/>
+                  <path id="パス_15524" data-name="パス 15524" d="M242.928,735.364l.378-.224-.014-3.74-.392.21Z" transform="translate(-241.177 -731.4)" fill="url(#linear-gradient-82)"/>
+                </g>
+                <g id="グループ_5951" data-name="グループ 5951" transform="translate(2.563 4.496)">
+                  <path id="パス_15525" data-name="パス 15525" d="M248.9,722.06v3.712l2.1-1.261V720.8Z" transform="translate(-248.9 -720.8)" fill="url(#linear-gradient-83)"/>
+                  <path id="パス_15526" data-name="パス 15526" d="M248.9,745.537l2.115-1.233v-.5l-2.115,1.232Z" transform="translate(-248.9 -740.579)" fill="url(#linear-gradient-84)"/>
+                  <path id="パス_15527" data-name="パス 15527" d="M261.228,724.75l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -720.8)" fill="url(#linear-gradient-85)"/>
+                </g>
+                <g id="グループ_5952" data-name="グループ 5952" transform="translate(5.196 2.941)">
+                  <path id="パス_15528" data-name="パス 15528" d="M267.7,711.06v3.711l2.1-1.26V709.8Z" transform="translate(-267.7 -709.786)" fill="url(#linear-gradient-86)"/>
+                  <path id="パス_15529" data-name="パス 15529" d="M267.7,734.637l2.073-1.219V732.9l-2.073,1.232Z" transform="translate(-267.7 -729.651)" fill="url(#linear-gradient-87)"/>
+                  <path id="パス_15530" data-name="パス 15530" d="M280.2,713.678l.378-.238V709.7l-.378.224Z" transform="translate(-278.449 -709.7)" fill="url(#linear-gradient-88)"/>
+                </g>
+                <g id="グループ_5953" data-name="グループ 5953" transform="translate(7.787 1.415)">
+                  <path id="パス_15531" data-name="パス 15531" d="M286.2,700.261v3.712l2.1-1.261V699Z" transform="translate(-286.2 -698.972)" fill="url(#linear-gradient-89)"/>
+                  <path id="パス_15532" data-name="パス 15532" d="M286.2,723.579l2.143-1.233-.042-.546-2.1,1.261Z" transform="translate(-286.2 -718.579)" fill="url(#linear-gradient-90)"/>
+                  <path id="パス_15533" data-name="パス 15533" d="M298.7,702.778l.392-.224V698.8l-.392.224Z" transform="translate(-296.949 -698.8)" fill="url(#linear-gradient-91)"/>
+                </g>
+                <g id="グループ_5954" data-name="グループ 5954" transform="translate(10.322 0)">
+                  <path id="パス_15534" data-name="パス 15534" d="M304.3,690.161v3.712l2.1-1.26V688.9l-2.1,1.274Z" transform="translate(-304.3 -688.872)" fill="url(#linear-gradient-92)"/>
+                  <path id="パス_15535" data-name="パス 15535" d="M304.3,713.479l2.129-1.246-.028-.532-2.1,1.261Z" transform="translate(-304.3 -708.479)" fill="url(#linear-gradient-93)"/>
+                  <path id="パス_15536" data-name="パス 15536" d="M316.8,692.678l.378-.224V688.7l-.378.224Z" transform="translate(-315.049 -688.7)" fill="url(#linear-gradient-94)"/>
+                </g>
+              </g>
+              <g id="グループ_5961" data-name="グループ 5961" transform="translate(17.367 35.631)">
+                <g id="グループ_5956" data-name="グループ 5956" transform="translate(0 5.967)">
+                  <path id="パス_15537" data-name="パス 15537" d="M230.6,828.861v3.712l2.1-1.26V827.6Z" transform="translate(-230.6 -827.572)" fill="url(#linear-gradient-95)"/>
+                  <path id="パス_15538" data-name="パス 15538" d="M230.6,852.337l2.1-1.219V850.6l-2.1,1.233Z" transform="translate(-230.6 -847.351)" fill="url(#linear-gradient-96)"/>
+                  <path id="パス_15539" data-name="パス 15539" d="M242.928,831.378l.378-.224-.014-3.754-.392.224Z" transform="translate(-241.177 -827.4)" fill="url(#linear-gradient-97)"/>
+                </g>
+                <g id="グループ_5957" data-name="グループ 5957" transform="translate(2.563 4.496)">
+                  <path id="パス_15540" data-name="パス 15540" d="M248.9,818.161v3.712l2.1-1.261V816.9Z" transform="translate(-248.9 -816.9)" fill="url(#linear-gradient-98)"/>
+                  <path id="パス_15541" data-name="パス 15541" d="M248.9,841.551l2.115-1.232V839.8l-2.115,1.247Z" transform="translate(-248.9 -836.593)" fill="url(#linear-gradient-99)"/>
+                  <path id="パス_15542" data-name="パス 15542" d="M261.228,820.85l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -816.9)" fill="url(#linear-gradient-100)"/>
+                </g>
+                <g id="グループ_5958" data-name="グループ 5958" transform="translate(5.196 2.941)">
+                  <path id="パス_15543" data-name="パス 15543" d="M267.7,807.161v3.712l2.1-1.261V805.9Z" transform="translate(-267.7 -805.886)" fill="url(#linear-gradient-101)"/>
+                  <path id="パス_15544" data-name="パス 15544" d="M267.7,830.737l2.073-1.219V829l-2.073,1.219Z" transform="translate(-267.7 -825.751)" fill="url(#linear-gradient-87)"/>
+                  <path id="パス_15545" data-name="パス 15545" d="M280.2,809.764l.378-.224V805.8l-.378.224Z" transform="translate(-278.449 -805.8)" fill="url(#linear-gradient-103)"/>
+                </g>
+                <g id="グループ_5959" data-name="グループ 5959" transform="translate(7.787 1.415)">
+                  <path id="パス_15546" data-name="パス 15546" d="M286.2,796.361v3.712l2.1-1.261V795.1Z" transform="translate(-286.2 -795.072)" fill="url(#linear-gradient-104)"/>
+                  <path id="パス_15547" data-name="パス 15547" d="M286.2,819.679l2.143-1.233-.042-.546-2.1,1.261Z" transform="translate(-286.2 -814.679)" fill="url(#linear-gradient-90)"/>
+                  <path id="パス_15548" data-name="パス 15548" d="M298.7,798.878l.392-.224V794.9l-.392.224Z" transform="translate(-296.949 -794.9)" fill="url(#linear-gradient-91)"/>
+                </g>
+                <g id="グループ_5960" data-name="グループ 5960" transform="translate(10.322 0)">
+                  <path id="パス_15549" data-name="パス 15549" d="M304.3,786.26v3.712l2.1-1.26V785Z" transform="translate(-304.3 -784.972)" fill="url(#linear-gradient-107)"/>
+                  <path id="パス_15550" data-name="パス 15550" d="M304.3,809.579l2.129-1.247-.028-.532-2.1,1.261Z" transform="translate(-304.3 -804.579)" fill="url(#linear-gradient-108)"/>
+                  <path id="パス_15551" data-name="パス 15551" d="M316.8,788.778l.378-.224V784.8l-.378.224Z" transform="translate(-315.049 -784.8)" fill="url(#linear-gradient-109)"/>
+                </g>
+              </g>
+              <g id="グループ_5967" data-name="グループ 5967" transform="translate(17.367 28.768)">
+                <g id="グループ_5962" data-name="グループ 5962" transform="translate(0 5.981)">
+                  <path id="パス_15552" data-name="パス 15552" d="M230.6,779.861v3.712l2.1-1.26V778.6l-2.1,1.275Z" transform="translate(-230.6 -778.586)" fill="url(#linear-gradient-110)"/>
+                  <path id="パス_15553" data-name="パス 15553" d="M230.6,803.337l2.1-1.218V801.6l-2.1,1.233Z" transform="translate(-230.6 -798.365)" fill="url(#linear-gradient-111)"/>
+                  <path id="パス_15554" data-name="パス 15554" d="M242.928,782.464l.378-.224-.014-3.74-.392.21Z" transform="translate(-241.177 -778.5)" fill="url(#linear-gradient-82)"/>
+                </g>
+                <g id="グループ_5963" data-name="グループ 5963" transform="translate(2.563 4.496)">
+                  <path id="パス_15555" data-name="パス 15555" d="M248.9,769.161v3.712l2.1-1.261V767.9Z" transform="translate(-248.9 -767.9)" fill="url(#linear-gradient-113)"/>
+                  <path id="パス_15556" data-name="パス 15556" d="M248.9,792.565l2.115-1.247V790.8l-2.115,1.247Z" transform="translate(-248.9 -787.593)" fill="url(#linear-gradient-114)"/>
+                  <path id="パス_15557" data-name="パス 15557" d="M261.228,771.85l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -767.9)" fill="url(#linear-gradient-115)"/>
+                </g>
+                <g id="グループ_5964" data-name="グループ 5964" transform="translate(5.196 2.941)">
+                  <path id="パス_15558" data-name="パス 15558" d="M267.7,758.16v3.712l2.1-1.261V756.9Z" transform="translate(-267.7 -756.886)" fill="url(#linear-gradient-116)"/>
+                  <path id="パス_15559" data-name="パス 15559" d="M267.7,781.737l2.073-1.218V780l-2.073,1.219Z" transform="translate(-267.7 -776.751)" fill="url(#linear-gradient-117)"/>
+                  <path id="パス_15560" data-name="パス 15560" d="M280.2,760.764l.378-.224V756.8l-.378.224Z" transform="translate(-278.449 -756.8)" fill="url(#linear-gradient-118)"/>
+                </g>
+                <g id="グループ_5965" data-name="グループ 5965" transform="translate(7.787 1.415)">
+                  <path id="パス_15561" data-name="パス 15561" d="M286.2,747.36v3.712l2.1-1.26V746.1Z" transform="translate(-286.2 -746.072)" fill="url(#linear-gradient-119)"/>
+                  <path id="パス_15562" data-name="パス 15562" d="M286.2,770.679l2.143-1.233-.042-.546-2.1,1.261Z" transform="translate(-286.2 -765.679)" fill="url(#linear-gradient-90)"/>
+                  <path id="パス_15563" data-name="パス 15563" d="M298.7,749.878l.392-.224V745.9l-.392.224Z" transform="translate(-296.949 -745.9)" fill="url(#linear-gradient-121)"/>
+                </g>
+                <g id="グループ_5966" data-name="グループ 5966" transform="translate(10.322 0)">
+                  <path id="パス_15564" data-name="パス 15564" d="M304.3,737.26v3.712l2.1-1.26V736l-2.1,1.275Z" transform="translate(-304.3 -735.972)" fill="url(#linear-gradient-122)"/>
+                  <path id="パス_15565" data-name="パス 15565" d="M304.3,760.579l2.129-1.247-.028-.532-2.1,1.261Z" transform="translate(-304.3 -755.579)" fill="url(#linear-gradient-93)"/>
+                  <path id="パス_15566" data-name="パス 15566" d="M316.8,739.778l.378-.224V735.8l-.378.224Z" transform="translate(-315.049 -735.8)" fill="url(#linear-gradient-124)"/>
+                </g>
+              </g>
+              <g id="グループ_5973" data-name="グループ 5973" transform="translate(1.162 22.312)">
+                <g id="グループ_5968" data-name="グループ 5968" transform="translate(10.336 5.967)">
+                  <path id="パス_15567" data-name="パス 15567" d="M188.9,732.4v3.712l2.115,1.26v-3.711Z" transform="translate(-188.872 -732.386)" fill="url(#linear-gradient-125)"/>
+                  <path id="パス_15568" data-name="パス 15568" d="M191.1,757.237,189,756v-.5l2.1,1.219Z" transform="translate(-188.958 -752.251)" fill="url(#linear-gradient-126)"/>
+                  <path id="パス_15569" data-name="パス 15569" d="M189.092,736.278l-.392-.238.014-3.74.392.224Z" transform="translate(-188.7 -732.3)" fill="url(#linear-gradient-127)"/>
+                </g>
+                <g id="グループ_5969" data-name="グループ 5969" transform="translate(7.773 4.468)">
+                  <path id="パス_15570" data-name="パス 15570" d="M170.6,721.614v3.712l2.115,1.261v-3.712L170.6,721.6Z" transform="translate(-170.572 -721.6)" fill="url(#linear-gradient-128)"/>
+                  <path id="パス_15571" data-name="パス 15571" d="M172.629,746.451l-2.129-1.233V744.7l2.129,1.232Z" transform="translate(-170.486 -741.465)" fill="url(#linear-gradient-129)"/>
+                  <path id="パス_15572" data-name="パス 15572" d="M170.778,725.664l-.378-.224.028-3.74.392.224Z" transform="translate(-170.4 -721.686)" fill="url(#linear-gradient-130)"/>
+                </g>
+                <g id="グループ_5970" data-name="グループ 5970" transform="translate(5.14 2.941)">
+                  <path id="パス_15573" data-name="パス 15573" d="M151.8,710.714v3.711l2.1,1.261v-3.712l-2.1-1.275Z" transform="translate(-151.772 -710.7)" fill="url(#linear-gradient-131)"/>
+                  <path id="パス_15574" data-name="パス 15574" d="M154,735.637l-2.1-1.219V733.9l2.1,1.219Z" transform="translate(-151.858 -730.651)" fill="url(#linear-gradient-132)"/>
+                  <path id="パス_15575" data-name="パス 15575" d="M151.992,714.664l-.392-.224V710.7l.392.224Z" transform="translate(-151.6 -710.7)" fill="url(#linear-gradient-133)"/>
+                </g>
+                <g id="グループ_5971" data-name="グループ 5971" transform="translate(2.535 1.415)">
+                  <path id="パス_15576" data-name="パス 15576" d="M133.3,700v3.712l2.115,1.26V701.26Z" transform="translate(-133.258 -699.972)" fill="url(#linear-gradient-134)"/>
+                  <path id="パス_15577" data-name="パス 15577" d="M135.157,724.565,133,723.332l.042-.532,2.115,1.261Z" transform="translate(-133 -719.579)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15578" data-name="パス 15578" d="M133.392,703.778l-.392-.224V699.8l.392.21Z" transform="translate(-133 -699.8)" fill="url(#linear-gradient-136)"/>
+                </g>
+                <g id="グループ_5972" data-name="グループ 5972" transform="translate(0 0)">
+                  <path id="パス_15579" data-name="パス 15579" d="M115.2,689.8v3.712l2.1,1.26v-3.711Z" transform="translate(-115.158 -689.786)" fill="url(#linear-gradient-137)"/>
+                  <path id="パス_15580" data-name="パス 15580" d="M117.143,714.465,115,713.218l.028-.518,2.115,1.261Z" transform="translate(-114.986 -709.479)" fill="url(#linear-gradient-138)"/>
+                  <path id="パス_15581" data-name="パス 15581" d="M115.292,693.678l-.392-.224V689.7l.392.224Z" transform="translate(-114.9 -689.7)" fill="url(#linear-gradient-139)"/>
+                </g>
+              </g>
+              <g id="グループ_5979" data-name="グループ 5979" transform="translate(17.367 15.645)">
+                <g id="グループ_5974" data-name="グループ 5974" transform="translate(0 5.967)">
+                  <path id="パス_15582" data-name="パス 15582" d="M230.6,686.161v3.712l2.1-1.26V684.9Z" transform="translate(-230.6 -684.872)" fill="url(#linear-gradient-140)"/>
+                  <path id="パス_15583" data-name="パス 15583" d="M230.6,709.637l2.1-1.219V707.9l-2.1,1.233Z" transform="translate(-230.6 -704.651)" fill="url(#linear-gradient-141)"/>
+                  <path id="パス_15584" data-name="パス 15584" d="M242.928,688.678l.378-.224-.014-3.754-.392.224Z" transform="translate(-241.177 -684.7)" fill="url(#linear-gradient-142)"/>
+                </g>
+                <g id="グループ_5975" data-name="グループ 5975" transform="translate(2.563 4.496)">
+                  <path id="パス_15585" data-name="パス 15585" d="M248.9,675.46v3.712l2.1-1.26V674.2l-2.1,1.274Z" transform="translate(-248.9 -674.2)" fill="url(#linear-gradient-143)"/>
+                  <path id="パス_15586" data-name="パス 15586" d="M248.9,698.937l2.115-1.232v-.5l-2.115,1.218Z" transform="translate(-248.9 -693.979)" fill="url(#linear-gradient-144)"/>
+                  <path id="パス_15587" data-name="パス 15587" d="M261.228,678.15l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -674.2)" fill="url(#linear-gradient-145)"/>
+                </g>
+                <g id="グループ_5976" data-name="グループ 5976" transform="translate(5.196 2.941)">
+                  <path id="パス_15588" data-name="パス 15588" d="M267.7,664.461v3.712l2.1-1.261V663.2Z" transform="translate(-267.7 -663.186)" fill="url(#linear-gradient-146)"/>
+                  <path id="パス_15589" data-name="パス 15589" d="M267.7,688.037l2.073-1.219V686.3l-2.073,1.219Z" transform="translate(-267.7 -683.051)" fill="url(#linear-gradient-87)"/>
+                  <path id="パス_15590" data-name="パス 15590" d="M280.2,667.078l.378-.238V663.1l-.378.224Z" transform="translate(-278.449 -663.1)" fill="url(#linear-gradient-148)"/>
+                </g>
+                <g id="グループ_5977" data-name="グループ 5977" transform="translate(7.787 1.415)">
+                  <path id="パス_15591" data-name="パス 15591" d="M286.2,653.66v3.712l2.1-1.26V652.4Z" transform="translate(-286.2 -652.372)" fill="url(#linear-gradient-149)"/>
+                  <path id="パス_15592" data-name="パス 15592" d="M286.2,676.979l2.143-1.233-.042-.546-2.1,1.26Z" transform="translate(-286.2 -671.979)" fill="url(#linear-gradient-150)"/>
+                  <path id="パス_15593" data-name="パス 15593" d="M298.7,656.178l.392-.224V652.2l-.392.224Z" transform="translate(-296.949 -652.2)" fill="url(#linear-gradient-91)"/>
+                </g>
+                <g id="グループ_5978" data-name="グループ 5978" transform="translate(10.322 0)">
+                  <path id="パス_15594" data-name="パス 15594" d="M304.3,643.561v3.712l2.1-1.261V642.3Z" transform="translate(-304.3 -642.272)" fill="url(#linear-gradient-152)"/>
+                  <path id="パス_15595" data-name="パス 15595" d="M304.3,666.879l2.129-1.247-.028-.532-2.1,1.26Z" transform="translate(-304.3 -661.879)" fill="url(#linear-gradient-153)"/>
+                  <path id="パス_15596" data-name="パス 15596" d="M316.8,646.078l.378-.224V642.1l-.378.224Z" transform="translate(-315.049 -642.1)" fill="url(#linear-gradient-109)"/>
+                </g>
+              </g>
+              <g id="グループ_5985" data-name="グループ 5985" transform="translate(1.162 15.785)">
+                <g id="グループ_5980" data-name="グループ 5980" transform="translate(10.336 5.967)">
+                  <path id="パス_15597" data-name="パス 15597" d="M188.9,685.8v3.712l2.115,1.26v-3.7Z" transform="translate(-188.872 -685.786)" fill="url(#linear-gradient-155)"/>
+                  <path id="パス_15598" data-name="パス 15598" d="M191.1,710.637,189,709.4v-.5l2.1,1.219Z" transform="translate(-188.958 -705.651)" fill="url(#linear-gradient-156)"/>
+                  <path id="パス_15599" data-name="パス 15599" d="M189.092,689.678l-.392-.238.014-3.74.392.224Z" transform="translate(-188.7 -685.7)" fill="url(#linear-gradient-157)"/>
+                </g>
+                <g id="グループ_5981" data-name="グループ 5981" transform="translate(7.773 4.482)">
+                  <path id="パス_15600" data-name="パス 15600" d="M170.6,675.1v3.712l2.115,1.26V676.36Z" transform="translate(-170.572 -675.1)" fill="url(#linear-gradient-158)"/>
+                  <path id="パス_15601" data-name="パス 15601" d="M172.629,699.851l-2.129-1.233V698.1l2.129,1.233Z" transform="translate(-170.486 -694.879)" fill="url(#linear-gradient-129)"/>
+                  <path id="パス_15602" data-name="パス 15602" d="M170.778,679.05l-.378-.224.028-3.726.392.224Z" transform="translate(-170.4 -675.1)" fill="url(#linear-gradient-160)"/>
+                </g>
+                <g id="グループ_5982" data-name="グループ 5982" transform="translate(5.14 2.941)">
+                  <path id="パス_15603" data-name="パス 15603" d="M151.8,664.2v3.712l2.1,1.26v-3.712Z" transform="translate(-151.772 -664.186)" fill="url(#linear-gradient-161)"/>
+                  <path id="パス_15604" data-name="パス 15604" d="M154,689.023l-2.1-1.219v-.5l2.1,1.219Z" transform="translate(-151.858 -684.051)" fill="url(#linear-gradient-162)"/>
+                  <path id="パス_15605" data-name="パス 15605" d="M151.992,668.064l-.392-.224V664.1l.392.21Z" transform="translate(-151.6 -664.1)" fill="url(#linear-gradient-163)"/>
+                </g>
+                <g id="グループ_5983" data-name="グループ 5983" transform="translate(2.535 1.415)">
+                  <path id="パス_15606" data-name="パス 15606" d="M133.3,653.3v3.712l2.115,1.261V654.56Z" transform="translate(-133.258 -653.286)" fill="url(#linear-gradient-164)"/>
+                  <path id="パス_15607" data-name="パス 15607" d="M135.157,677.965,133,676.732l.042-.532,2.115,1.26Z" transform="translate(-133 -672.979)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15608" data-name="パス 15608" d="M133.392,657.178l-.392-.224V653.2l.392.21Z" transform="translate(-133 -653.2)" fill="url(#linear-gradient-166)"/>
+                </g>
+                <g id="グループ_5984" data-name="グループ 5984" transform="translate(0 0)">
+                  <path id="パス_15609" data-name="パス 15609" d="M115.2,643.2v3.712l2.1,1.261V644.46Z" transform="translate(-115.158 -643.186)" fill="url(#linear-gradient-167)"/>
+                  <path id="パス_15610" data-name="パス 15610" d="M117.143,667.865,115,666.632l.028-.532,2.115,1.26Z" transform="translate(-114.986 -662.879)" fill="url(#linear-gradient-168)"/>
+                  <path id="パス_15611" data-name="パス 15611" d="M115.292,647.078l-.392-.224V643.1l.392.21Z" transform="translate(-114.9 -643.1)" fill="url(#linear-gradient-169)"/>
+                </g>
+              </g>
+              <g id="グループ_5991" data-name="グループ 5991" transform="translate(1.162 35.771)">
+                <g id="グループ_5986" data-name="グループ 5986" transform="translate(10.336 5.967)">
+                  <path id="パス_15612" data-name="パス 15612" d="M188.9,828.5v3.712l2.115,1.261v-3.712Z" transform="translate(-188.872 -828.486)" fill="url(#linear-gradient-170)"/>
+                  <path id="パス_15613" data-name="パス 15613" d="M191.1,853.251l-2.1-1.233V851.5l2.1,1.233Z" transform="translate(-188.958 -848.265)" fill="url(#linear-gradient-171)"/>
+                  <path id="パス_15614" data-name="パス 15614" d="M189.092,832.364l-.392-.224.014-3.74.392.224Z" transform="translate(-188.7 -828.4)" fill="url(#linear-gradient-172)"/>
+                </g>
+                <g id="グループ_5987" data-name="グループ 5987" transform="translate(7.773 4.482)">
+                  <path id="パス_15615" data-name="パス 15615" d="M170.6,817.8v3.712l2.115,1.261v-3.712Z" transform="translate(-170.572 -817.8)" fill="url(#linear-gradient-173)"/>
+                  <path id="パス_15616" data-name="パス 15616" d="M172.629,842.551l-2.129-1.232V840.8l2.129,1.233Z" transform="translate(-170.486 -837.579)" fill="url(#linear-gradient-174)"/>
+                  <path id="パス_15617" data-name="パス 15617" d="M170.778,821.75l-.378-.224.028-3.726.392.224Z" transform="translate(-170.4 -817.8)" fill="url(#linear-gradient-175)"/>
+                </g>
+                <g id="グループ_5988" data-name="グループ 5988" transform="translate(5.14 2.927)">
+                  <path id="パス_15618" data-name="パス 15618" d="M151.8,806.9v3.712l2.1,1.261v-3.712Z" transform="translate(-151.772 -806.872)" fill="url(#linear-gradient-176)"/>
+                  <path id="パス_15619" data-name="パス 15619" d="M154,831.723l-2.1-1.218V830l2.1,1.219Z" transform="translate(-151.858 -826.737)" fill="url(#linear-gradient-162)"/>
+                  <path id="パス_15620" data-name="パス 15620" d="M151.992,810.678l-.392-.224V806.7l.392.224Z" transform="translate(-151.6 -806.7)" fill="url(#linear-gradient-178)"/>
+                </g>
+                <g id="グループ_5989" data-name="グループ 5989" transform="translate(2.535 1.415)">
+                  <path id="パス_15621" data-name="パス 15621" d="M133.3,796v3.712l2.115,1.261V797.26Z" transform="translate(-133.258 -795.986)" fill="url(#linear-gradient-179)"/>
+                  <path id="パス_15622" data-name="パス 15622" d="M135.157,820.665,133,819.432l.042-.532,2.115,1.246Z" transform="translate(-133 -815.679)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15623" data-name="パス 15623" d="M133.392,799.878l-.392-.224V795.9l.392.21Z" transform="translate(-133 -795.9)" fill="url(#linear-gradient-181)"/>
+                </g>
+                <g id="グループ_5990" data-name="グループ 5990" transform="translate(0 0)">
+                  <path id="パス_15624" data-name="パス 15624" d="M115.2,785.9v3.712l2.1,1.26v-3.712Z" transform="translate(-115.158 -785.886)" fill="url(#linear-gradient-182)"/>
+                  <path id="パス_15625" data-name="パス 15625" d="M117.143,810.479,115,809.232l.028-.532,2.115,1.261Z" transform="translate(-114.986 -805.493)" fill="url(#linear-gradient-183)"/>
+                  <path id="パス_15626" data-name="パス 15626" d="M115.292,789.778l-.392-.238V785.8l.392.21Z" transform="translate(-114.9 -785.8)" fill="url(#linear-gradient-184)"/>
+                </g>
+              </g>
+              <g id="グループ_5997" data-name="グループ 5997" transform="translate(1.162 28.908)">
+                <g id="グループ_5992" data-name="グループ 5992" transform="translate(10.336 5.967)">
+                  <path id="パス_15627" data-name="パス 15627" d="M188.9,779.5v3.712l2.115,1.261v-3.712Z" transform="translate(-188.872 -779.486)" fill="url(#linear-gradient-185)"/>
+                  <path id="パス_15628" data-name="パス 15628" d="M191.1,804.337,189,803.1v-.5l2.1,1.219Z" transform="translate(-188.958 -799.351)" fill="url(#linear-gradient-126)"/>
+                  <path id="パス_15629" data-name="パス 15629" d="M189.092,783.364l-.392-.224.014-3.74.392.224Z" transform="translate(-188.7 -779.4)" fill="url(#linear-gradient-187)"/>
+                </g>
+                <g id="グループ_5993" data-name="グループ 5993" transform="translate(7.773 4.482)">
+                  <path id="パス_15630" data-name="パス 15630" d="M170.6,768.8v3.712l2.115,1.26v-3.711Z" transform="translate(-170.572 -768.8)" fill="url(#linear-gradient-188)"/>
+                  <path id="パス_15631" data-name="パス 15631" d="M172.629,793.551,170.5,792.3v-.5l2.129,1.233Z" transform="translate(-170.486 -788.579)" fill="url(#linear-gradient-129)"/>
+                  <path id="パス_15632" data-name="パス 15632" d="M170.778,772.764l-.378-.238.028-3.726.392.224Z" transform="translate(-170.4 -768.8)" fill="url(#linear-gradient-130)"/>
+                </g>
+                <g id="グループ_5994" data-name="グループ 5994" transform="translate(5.14 2.941)">
+                  <path id="パス_15633" data-name="パス 15633" d="M151.8,757.9v3.712l2.1,1.261v-3.712Z" transform="translate(-151.772 -757.886)" fill="url(#linear-gradient-191)"/>
+                  <path id="パス_15634" data-name="パス 15634" d="M154,782.723l-2.1-1.219V781l2.1,1.219Z" transform="translate(-151.858 -777.751)" fill="url(#linear-gradient-192)"/>
+                  <path id="パス_15635" data-name="パス 15635" d="M151.992,761.764l-.392-.224V757.8l.392.21Z" transform="translate(-151.6 -757.8)" fill="url(#linear-gradient-193)"/>
+                </g>
+                <g id="グループ_5995" data-name="グループ 5995" transform="translate(2.535 1.415)">
+                  <path id="パス_15636" data-name="パス 15636" d="M133.3,747v3.712l2.115,1.26v-3.711Z" transform="translate(-133.258 -746.986)" fill="url(#linear-gradient-194)"/>
+                  <path id="パス_15637" data-name="パス 15637" d="M135.157,771.665,133,770.432l.042-.532,2.115,1.261Z" transform="translate(-133 -766.679)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15638" data-name="パス 15638" d="M133.392,750.878l-.392-.224V746.9l.392.224Z" transform="translate(-133 -746.9)" fill="url(#linear-gradient-136)"/>
+                </g>
+                <g id="グループ_5996" data-name="グループ 5996" transform="translate(0 0)">
+                  <path id="パス_15639" data-name="パス 15639" d="M115.2,736.814v3.712l2.1,1.26v-3.712l-2.1-1.275Z" transform="translate(-115.158 -736.8)" fill="url(#linear-gradient-197)"/>
+                  <path id="パス_15640" data-name="パス 15640" d="M117.143,761.565,115,760.332l.028-.532,2.115,1.26Z" transform="translate(-114.986 -756.579)" fill="url(#linear-gradient-168)"/>
+                  <path id="パス_15641" data-name="パス 15641" d="M115.292,740.778l-.392-.224V736.8l.392.224Z" transform="translate(-114.9 -736.8)" fill="url(#linear-gradient-139)"/>
+                </g>
+              </g>
+              <g id="グループ_6000" data-name="グループ 6000" transform="translate(15.491 3.838)">
+                <g id="グループ_5998" data-name="グループ 5998" transform="translate(0 0)">
+                  <path id="パス_15642" data-name="パス 15642" d="M221.556,561.764l-4.356-2.521,2.507-1.443,4.356,2.521Z" transform="translate(-217.2 -557.8)" fill="#fff"/>
+                  <path id="パス_15643" data-name="パス 15643" d="M250.807,576.388l-2.507,1.443v-.588l2.507-1.443Z" transform="translate(-243.944 -573.279)" fill="#787371"/>
+                  <path id="パス_15644" data-name="パス 15644" d="M221.556,571.209,217.2,568.7v-.6l4.356,2.521Z" transform="translate(-217.2 -566.657)" fill="#d6ccc2"/>
+                </g>
+                <g id="グループ_5999" data-name="グループ 5999" transform="translate(1.219 0.378)">
+                  <path id="パス_15645" data-name="パス 15645" d="M228.729,562.951l-2.829-1.625,1.429-.826,2.815,1.625Z" transform="translate(-225.9 -560.5)" fill="#fff"/>
+                  <path id="パス_15646" data-name="パス 15646" d="M247.515,572.618l-1.415.812v-.5l1.415-.826Z" transform="translate(-243.271 -570.475)" fill="#787371"/>
+                  <path id="パス_15647" data-name="パス 15647" d="M228.729,568.529,225.9,566.9v-.5l2.829,1.625Z" transform="translate(-225.9 -565.574)" fill="#d6ccc2"/>
+                </g>
+              </g>
+              <g id="グループ_6003" data-name="グループ 6003" transform="translate(8.614 8.474)">
+                <g id="グループ_6001" data-name="グループ 6001" transform="translate(0 0)">
+                  <path id="パス_15648" data-name="パス 15648" d="M172.456,594.864l-4.356-2.521,2.493-1.443,4.356,2.507Z" transform="translate(-168.1 -590.9)" fill="#fff"/>
+                  <path id="パス_15649" data-name="パス 15649" d="M201.693,609.4l-2.493,1.443v-.588l2.493-1.457Z" transform="translate(-194.844 -606.293)" fill="#787371"/>
+                  <path id="パス_15650" data-name="パス 15650" d="M172.456,604.309l-4.356-2.521V601.2l4.356,2.521Z" transform="translate(-168.1 -599.757)" fill="#d6ccc2"/>
+                </g>
+                <g id="グループ_6002" data-name="グループ 6002" transform="translate(1.219 0.364)">
+                  <path id="パス_15651" data-name="パス 15651" d="M179.615,595.951l-2.815-1.625,1.429-.826,2.815,1.639Z" transform="translate(-176.8 -593.5)" fill="#fff"/>
+                  <path id="パス_15652" data-name="パス 15652" d="M198.329,605.7l-1.429.826v-.518l1.429-.812Z" transform="translate(-194.085 -603.561)" fill="#787371"/>
+                  <path id="パス_15653" data-name="パス 15653" d="M179.615,601.543l-2.815-1.625V599.4l2.815,1.625Z" transform="translate(-176.8 -598.574)" fill="#d6ccc2"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="グループ_10413" data-name="グループ 10413">
+      <g id="コンポーネント_377_3" data-name="コンポーネント 377 – 3" transform="translate(375 986)">
+        <g transform="matrix(1, 0, 0, 1, -16, -15)" filter="url(#パス_15132-2)">
+          <path id="パス_15132-4" data-name="パス 15132" d="M0,0H330V365H0Z" transform="translate(16 15)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="グループ_10408" data-name="グループ 10408">
+        <rect id="長方形_1194-2" data-name="長方形 1194" width="84" height="28" rx="14" transform="translate(498 972)" fill="#2a3351"/>
+        <path id="パス_22479" data-name="パス 22479" d="M-25.246.179a5.1,5.1,0,0,1-1.887-.362A4.962,4.962,0,0,1-28.757-1.22l1.106-1.322a4.2,4.2,0,0,0,1.162.768,3.128,3.128,0,0,0,1.284.292,1.834,1.834,0,0,0,1.141-.3.962.962,0,0,0,.386-.8.876.876,0,0,0-.185-.583,1.6,1.6,0,0,0-.509-.384q-.324-.164-.754-.342l-1.281-.548a4.4,4.4,0,0,1-.933-.536,2.683,2.683,0,0,1-.735-.838,2.4,2.4,0,0,1-.287-1.2,2.467,2.467,0,0,1,.427-1.419,2.959,2.959,0,0,1,1.179-1A3.873,3.873,0,0,1-25.034-9.8a4.332,4.332,0,0,1,1.641.321,4.027,4.027,0,0,1,1.379.918l-.968,1.207a3.889,3.889,0,0,0-.955-.588,2.8,2.8,0,0,0-1.1-.207,1.676,1.676,0,0,0-1,.268.863.863,0,0,0-.37.739.8.8,0,0,0,.207.565,1.737,1.737,0,0,0,.546.382q.339.159.745.325l1.26.518a3.942,3.942,0,0,1,1.018.585,2.448,2.448,0,0,1,.674.843,2.7,2.7,0,0,1,.239,1.189,2.65,2.65,0,0,1-.42,1.448,3,3,0,0,1-1.21,1.063A4.154,4.154,0,0,1-25.246.179Zm7.271,0a2.512,2.512,0,0,1-1.389-.343,1.95,1.95,0,0,1-.766-.954,3.9,3.9,0,0,1-.238-1.422V-5.773h-1.021V-7.192l1.133-.085.214-1.972h1.579v1.972h1.8v1.5h-1.8v3.227a1.393,1.393,0,0,0,.256.922.917.917,0,0,0,.737.3,1.549,1.549,0,0,0,.381-.05,2.3,2.3,0,0,0,.338-.11l.318,1.394Q-16.721,0-17.1.091A3.9,3.9,0,0,1-17.975.179Zm4.208,0A2.205,2.205,0,0,1-14.9-.1a1.968,1.968,0,0,1-.752-.772,2.278,2.278,0,0,1-.268-1.11,2.032,2.032,0,0,1,1-1.806,7.657,7.657,0,0,1,3.19-.882,1.842,1.842,0,0,0-.133-.639.935.935,0,0,0-.386-.446,1.372,1.372,0,0,0-.719-.163,2.7,2.7,0,0,0-1,.195,7.15,7.15,0,0,0-1,.5l-.68-1.269a7.584,7.584,0,0,1,.916-.481,6.1,6.1,0,0,1,1.015-.344,4.612,4.612,0,0,1,1.1-.131,3.018,3.018,0,0,1,1.546.363,2.268,2.268,0,0,1,.934,1.074A4.371,4.371,0,0,1-9.819-4.25V0h-1.556l-.136-.778h-.059A4.833,4.833,0,0,1-12.59-.1,2.6,2.6,0,0,1-13.767.179Zm.627-1.494A1.485,1.485,0,0,0-12.4-1.5a3.192,3.192,0,0,0,.673-.525V-3.489a6.217,6.217,0,0,0-1.406.3,1.75,1.75,0,0,0-.742.462.911.911,0,0,0-.22.6.714.714,0,0,0,.267.621A1.148,1.148,0,0,0-13.14-1.315ZM-7.873,0V-7.277h1.556l.149.96h.036a5.09,5.09,0,0,1,1.046-.806,2.579,2.579,0,0,1,1.32-.334,1.941,1.941,0,0,1,1.712.77,3.709,3.709,0,0,1,.537,2.147V0H-3.424V-4.3A2.085,2.085,0,0,0-3.67-5.484a.91.91,0,0,0-.786-.336,1.425,1.425,0,0,0-.773.206,4.463,4.463,0,0,0-.735.608V0ZM3.019.179A2.753,2.753,0,0,1,1.437-.276,2.919,2.919,0,0,1,.4-1.586,5.2,5.2,0,0,1,.033-3.639,4.417,4.417,0,0,1,.47-5.678,3.382,3.382,0,0,1,1.609-6.994,2.646,2.646,0,0,1,3.09-7.456a2.289,2.289,0,0,1,1.034.211,3.624,3.624,0,0,1,.818.576L4.874-7.814v-2.559H6.781V0H5.225L5.079-.758H5.033a3.676,3.676,0,0,1-.92.668A2.353,2.353,0,0,1,3.019.179ZM3.5-1.4a1.556,1.556,0,0,0,.725-.17,2.024,2.024,0,0,0,.645-.577v-3.2A1.96,1.96,0,0,0,4.2-5.768a2.041,2.041,0,0,0-.694-.123,1.226,1.226,0,0,0-.746.257,1.778,1.778,0,0,0-.556.75A3.119,3.119,0,0,0,2-3.66,3.83,3.83,0,0,0,2.175-2.4a1.534,1.534,0,0,0,.518.755A1.333,1.333,0,0,0,3.5-1.4ZM10.615.179A2.205,2.205,0,0,1,9.487-.1a1.968,1.968,0,0,1-.752-.772,2.278,2.278,0,0,1-.268-1.11,2.032,2.032,0,0,1,1-1.806,7.657,7.657,0,0,1,3.19-.882,1.842,1.842,0,0,0-.133-.639.935.935,0,0,0-.386-.446,1.372,1.372,0,0,0-.719-.163,2.7,2.7,0,0,0-1,.195,7.15,7.15,0,0,0-1,.5L8.734-6.5a7.584,7.584,0,0,1,.916-.481,6.1,6.1,0,0,1,1.015-.344,4.612,4.612,0,0,1,1.1-.131,3.018,3.018,0,0,1,1.546.363,2.268,2.268,0,0,1,.934,1.074,4.371,4.371,0,0,1,.315,1.769V0H13.007l-.136-.778h-.059A4.833,4.833,0,0,1,11.793-.1,2.6,2.6,0,0,1,10.615.179Zm.627-1.494a1.485,1.485,0,0,0,.74-.186,3.192,3.192,0,0,0,.673-.525V-3.489a6.217,6.217,0,0,0-1.406.3,1.75,1.75,0,0,0-.742.462.911.911,0,0,0-.22.6.714.714,0,0,0,.267.621A1.148,1.148,0,0,0,11.243-1.315ZM16.51,0V-7.277h1.556l.149,1.287h.036A3.136,3.136,0,0,1,19.2-7.081a1.967,1.967,0,0,1,1.12-.375,2.426,2.426,0,0,1,.5.041,1.788,1.788,0,0,1,.35.112l-.32,1.646q-.2-.055-.367-.086a2.269,2.269,0,0,0-.406-.031,1.557,1.557,0,0,0-.879.323,2.372,2.372,0,0,0-.776,1.114V0Zm8.011.179A2.753,2.753,0,0,1,22.94-.276,2.919,2.919,0,0,1,21.9-1.586a5.2,5.2,0,0,1-.366-2.053,4.417,4.417,0,0,1,.438-2.039,3.382,3.382,0,0,1,1.138-1.315,2.646,2.646,0,0,1,1.482-.462,2.289,2.289,0,0,1,1.034.211,3.624,3.624,0,0,1,.818.576l-.069-1.145v-2.559h1.908V0H26.727l-.146-.758h-.046a3.676,3.676,0,0,1-.92.668A2.353,2.353,0,0,1,24.521.179ZM25.006-1.4a1.556,1.556,0,0,0,.725-.17,2.024,2.024,0,0,0,.645-.577v-3.2a1.96,1.96,0,0,0-.669-.427,2.041,2.041,0,0,0-.694-.123,1.226,1.226,0,0,0-.746.257,1.778,1.778,0,0,0-.556.75A3.12,3.12,0,0,0,23.5-3.66,3.83,3.83,0,0,0,23.677-2.4a1.534,1.534,0,0,0,.518.755A1.333,1.333,0,0,0,25.006-1.4Z" transform="translate(540 991)" fill="#fff"/>
+      </g>
+      <g id="コンポーネント_341_4" data-name="コンポーネント 341 – 4" transform="translate(526 1245)">
+        <path id="多角形_12-2" data-name="多角形 12" d="M14,0,28,8.56H0Z" transform="translate(28 8.56) rotate(180)" fill="#b81c21"/>
+      </g>
+      <g id="グループ_10410" data-name="グループ 10410">
+        <path id="パス_22481" data-name="パス 22481" d="M-66.1.358A9.7,9.7,0,0,1-68.817.009a7.779,7.779,0,0,1-2.12-.958,7.986,7.986,0,0,1-1.6-1.369l1.794-2.42a9.455,9.455,0,0,0,1.927,1.4,4.792,4.792,0,0,0,2.355.582,4.584,4.584,0,0,0,1.733-.3,2.545,2.545,0,0,0,1.147-.874,2.315,2.315,0,0,0,.41-1.381,2.693,2.693,0,0,0-.453-1.574,2.923,2.923,0,0,0-1.6-1.01,11.459,11.459,0,0,0-3.24-.356V-11a8.46,8.46,0,0,0,2.789-.366,2.911,2.911,0,0,0,1.448-.991,2.421,2.421,0,0,0,.437-1.424,2.193,2.193,0,0,0-.675-1.715,2.727,2.727,0,0,0-1.9-.61,3.988,3.988,0,0,0-1.905.466,8.253,8.253,0,0,0-1.73,1.264l-1.957-2.354a11.627,11.627,0,0,1,2.661-1.725,7.256,7.256,0,0,1,3.093-.653,8.436,8.436,0,0,1,3.268.588,4.87,4.87,0,0,1,2.191,1.715,4.668,4.668,0,0,1,.782,2.728,4.033,4.033,0,0,1-.834,2.579,5.582,5.582,0,0,1-2.363,1.673V-9.7A6.139,6.139,0,0,1-61.2-8.79a4.508,4.508,0,0,1,1.375,1.544,4.48,4.48,0,0,1,.5,2.172,4.7,4.7,0,0,1-.931,2.943,5.859,5.859,0,0,1-2.47,1.852A8.764,8.764,0,0,1-66.1.358Zm15.9,0A5.5,5.5,0,0,1-53.648-.77a7.174,7.174,0,0,1-2.276-3.311,15.579,15.579,0,0,1-.807-5.367,15.266,15.266,0,0,1,.807-5.331,6.939,6.939,0,0,1,2.276-3.238A5.625,5.625,0,0,1-50.2-19.108a5.581,5.581,0,0,1,3.439,1.092A6.953,6.953,0,0,1-44.5-14.778a15.319,15.319,0,0,1,.8,5.331,15.633,15.633,0,0,1-.8,5.367A7.19,7.19,0,0,1-46.759-.77,5.461,5.461,0,0,1-50.2.358Zm0-2.988a2.116,2.116,0,0,0,1.492-.616,4.3,4.3,0,0,0,1.024-2.106,17.76,17.76,0,0,0,.371-4.1,17.306,17.306,0,0,0-.371-4.066,4.015,4.015,0,0,0-1.024-2.034,2.186,2.186,0,0,0-1.492-.58,2.2,2.2,0,0,0-1.483.58,4.033,4.033,0,0,0-1.047,2.034,16.74,16.74,0,0,0-.384,4.066,17.179,17.179,0,0,0,.384,4.1,4.32,4.32,0,0,0,1.047,2.106A2.128,2.128,0,0,0-50.2-2.629ZM-34.868.358A5.5,5.5,0,0,1-38.318-.77a7.174,7.174,0,0,1-2.276-3.311A15.579,15.579,0,0,1-41.4-9.447a15.266,15.266,0,0,1,.807-5.331,6.939,6.939,0,0,1,2.276-3.238,5.625,5.625,0,0,1,3.449-1.092,5.581,5.581,0,0,1,3.439,1.092,6.953,6.953,0,0,1,2.263,3.238,15.319,15.319,0,0,1,.8,5.331,15.633,15.633,0,0,1-.8,5.367A7.19,7.19,0,0,1-31.429-.77,5.461,5.461,0,0,1-34.868.358Zm0-2.988a2.116,2.116,0,0,0,1.492-.616,4.3,4.3,0,0,0,1.024-2.106,17.76,17.76,0,0,0,.371-4.1,17.306,17.306,0,0,0-.371-4.066,4.015,4.015,0,0,0-1.024-2.034,2.186,2.186,0,0,0-1.492-.58,2.2,2.2,0,0,0-1.483.58A4.033,4.033,0,0,0-37.4-13.513a16.74,16.74,0,0,0-.384,4.066,17.179,17.179,0,0,0,.384,4.1,4.32,4.32,0,0,0,1.047,2.106A2.128,2.128,0,0,0-34.868-2.629Zm17.844-4.586A3.438,3.438,0,0,1-18.6-7.564a7.267,7.267,0,0,1-1.262-.809,13.169,13.169,0,0,0-1.118-.809,2.093,2.093,0,0,0-1.148-.349,1.823,1.823,0,0,0-1.158.441,4.207,4.207,0,0,0-1.008,1.278l-2.009-1.5a7.1,7.1,0,0,1,2.1-2.27,4.023,4.023,0,0,1,2.132-.673,3.4,3.4,0,0,1,1.586.352,8.02,8.02,0,0,1,1.249.8q.57.446,1.115.8a2.081,2.081,0,0,0,1.148.352,1.849,1.849,0,0,0,1.158-.43,4.018,4.018,0,0,0,1.008-1.288L-12.8-10.14a6.933,6.933,0,0,1-2.078,2.255A4.05,4.05,0,0,1-17.024-7.215ZM-9.76,0V-3.109H-5.6V-14.751h-3.5v-2.379A16.361,16.361,0,0,0-6.6-17.8a11.328,11.328,0,0,0,1.973-.948H-1.79V-3.109H1.82V0ZM11.124.358A5.5,5.5,0,0,1,7.675-.77,7.174,7.174,0,0,1,5.4-4.081a15.579,15.579,0,0,1-.807-5.367A15.266,15.266,0,0,1,5.4-14.778a6.939,6.939,0,0,1,2.276-3.238,5.625,5.625,0,0,1,3.449-1.092,5.581,5.581,0,0,1,3.439,1.092,6.953,6.953,0,0,1,2.263,3.238,15.319,15.319,0,0,1,.8,5.331,15.633,15.633,0,0,1-.8,5.367A7.19,7.19,0,0,1,14.563-.77,5.461,5.461,0,0,1,11.124.358Zm0-2.988a2.116,2.116,0,0,0,1.492-.616,4.3,4.3,0,0,0,1.024-2.106,17.76,17.76,0,0,0,.371-4.1,17.306,17.306,0,0,0-.371-4.066,4.015,4.015,0,0,0-1.024-2.034,2.186,2.186,0,0,0-1.492-.58,2.2,2.2,0,0,0-1.483.58,4.033,4.033,0,0,0-1.047,2.034A16.74,16.74,0,0,0,8.21-9.447a17.179,17.179,0,0,0,.384,4.1A4.32,4.32,0,0,0,9.641-3.245,2.128,2.128,0,0,0,11.124-2.629Zm9.835,8.182-.8-2.081a5.6,5.6,0,0,0,2.337-1.549,3.117,3.117,0,0,0,.8-2.115l-.126-2.716L24.51-.651a1.9,1.9,0,0,1-.679.418,2.4,2.4,0,0,1-.8.132,2.558,2.558,0,0,1-1.656-.59,2.03,2.03,0,0,1-.728-1.672,2.046,2.046,0,0,1,.731-1.645,2.628,2.628,0,0,1,1.755-.618,2.331,2.331,0,0,1,2.028,1A4.733,4.733,0,0,1,25.868-.86a6.311,6.311,0,0,1-1.274,3.952A7.412,7.412,0,0,1,20.959,5.553ZM34.894.358A5.5,5.5,0,0,1,31.445-.77a7.174,7.174,0,0,1-2.276-3.311,15.579,15.579,0,0,1-.807-5.367,15.266,15.266,0,0,1,.807-5.331,6.939,6.939,0,0,1,2.276-3.238,5.625,5.625,0,0,1,3.449-1.092,5.581,5.581,0,0,1,3.439,1.092A6.953,6.953,0,0,1,40.6-14.778a15.319,15.319,0,0,1,.8,5.331,15.633,15.633,0,0,1-.8,5.367A7.19,7.19,0,0,1,38.334-.77,5.461,5.461,0,0,1,34.894.358Zm0-2.988a2.116,2.116,0,0,0,1.492-.616,4.3,4.3,0,0,0,1.024-2.106,17.76,17.76,0,0,0,.371-4.1,17.306,17.306,0,0,0-.371-4.066,4.015,4.015,0,0,0-1.024-2.034,2.186,2.186,0,0,0-1.492-.58,2.2,2.2,0,0,0-1.483.58,4.033,4.033,0,0,0-1.047,2.034,16.74,16.74,0,0,0-.384,4.066,17.179,17.179,0,0,0,.384,4.1,4.32,4.32,0,0,0,1.047,2.106A2.128,2.128,0,0,0,34.894-2.629ZM50.225.358A5.5,5.5,0,0,1,46.776-.77,7.174,7.174,0,0,1,44.5-4.081a15.579,15.579,0,0,1-.807-5.367,15.266,15.266,0,0,1,.807-5.331,6.939,6.939,0,0,1,2.276-3.238,5.625,5.625,0,0,1,3.449-1.092,5.581,5.581,0,0,1,3.439,1.092,6.953,6.953,0,0,1,2.263,3.238,15.319,15.319,0,0,1,.8,5.331,15.633,15.633,0,0,1-.8,5.367A7.19,7.19,0,0,1,53.664-.77,5.461,5.461,0,0,1,50.225.358Zm0-2.988a2.116,2.116,0,0,0,1.492-.616,4.3,4.3,0,0,0,1.024-2.106,17.76,17.76,0,0,0,.371-4.1,17.306,17.306,0,0,0-.371-4.066,4.015,4.015,0,0,0-1.024-2.034,2.186,2.186,0,0,0-1.492-.58,2.2,2.2,0,0,0-1.483.58A4.033,4.033,0,0,0,47.7-13.513a16.74,16.74,0,0,0-.384,4.066,17.179,17.179,0,0,0,.384,4.1,4.32,4.32,0,0,0,1.047,2.106A2.128,2.128,0,0,0,50.225-2.629ZM65.556.358A5.5,5.5,0,0,1,62.106-.77,7.174,7.174,0,0,1,59.83-4.081a15.579,15.579,0,0,1-.807-5.367,15.266,15.266,0,0,1,.807-5.331,6.939,6.939,0,0,1,2.276-3.238,5.625,5.625,0,0,1,3.449-1.092A5.581,5.581,0,0,1,69-18.016a6.953,6.953,0,0,1,2.263,3.238,15.319,15.319,0,0,1,.8,5.331,15.633,15.633,0,0,1-.8,5.367A7.19,7.19,0,0,1,69-.77,5.461,5.461,0,0,1,65.556.358Zm0-2.988a2.116,2.116,0,0,0,1.492-.616,4.3,4.3,0,0,0,1.024-2.106,17.76,17.76,0,0,0,.371-4.1,17.306,17.306,0,0,0-.371-4.066,4.015,4.015,0,0,0-1.024-2.034,2.186,2.186,0,0,0-1.492-.58,2.2,2.2,0,0,0-1.483.58,4.033,4.033,0,0,0-1.047,2.034,16.74,16.74,0,0,0-.384,4.066,17.179,17.179,0,0,0,.384,4.1,4.32,4.32,0,0,0,1.047,2.106A2.128,2.128,0,0,0,65.556-2.629Z" transform="translate(547 1048)" fill="#b81c21"/>
+        <path id="パス_22482" data-name="パス 22482" d="M1.112-10.546l.734-1.138q.471.107,1.023.283t1.076.364a8.233,8.233,0,0,1,.868.359l-.758,1.27q-.325-.174-.835-.386T2.153-10.2Q1.595-10.4,1.112-10.546ZM.492-8.175q.775-.148,1.853-.4t2.186-.5L4.688-7.75q-.914.282-1.845.547l-1.718.487ZM6.7-10.962h5.375v1.185H5.76Zm4.98,0h.24l.251-.05,1.105.282q-.275.573-.629,1.155a7.107,7.107,0,0,1-.694.973l-1.306-.393a7.107,7.107,0,0,0,.574-.837,5.717,5.717,0,0,0,.459-.938Zm-3.548.5h1.5a6.066,6.066,0,0,1-.337,1.357,3.22,3.22,0,0,1-.687,1.077,3.884,3.884,0,0,1-1.221.82,9.278,9.278,0,0,1-1.952.587,3.208,3.208,0,0,0-.325-.621,3.922,3.922,0,0,0-.437-.574,8.751,8.751,0,0,0,1.653-.394,3.208,3.208,0,0,0,1-.555,2.047,2.047,0,0,0,.544-.742A3.792,3.792,0,0,0,8.131-10.463Zm1.417.355a2.868,2.868,0,0,0,.29.755,2.1,2.1,0,0,0,.619.665,3.976,3.976,0,0,0,1.174.533,11.634,11.634,0,0,0,1.946.37,4.048,4.048,0,0,0-.473.662,4.77,4.77,0,0,0-.361.723,8.7,8.7,0,0,1-2.136-.586A4.278,4.278,0,0,1,9.3-7.84a3.5,3.5,0,0,1-.72-1.03A6.73,6.73,0,0,1,8.2-9.975ZM6.653-11.9l1.479.242a11.045,11.045,0,0,1-.954,1.593A7.377,7.377,0,0,1,5.835-8.65,3.151,3.151,0,0,0,5.244-9.1a4.305,4.305,0,0,0-.673-.347A5.837,5.837,0,0,0,5.858-10.63,6.165,6.165,0,0,0,6.653-11.9ZM4.019-4.271v.6h6.089v-.6Zm0,1.547v.612h6.089v-.612Zm0-3.095v.592h6.089v-.592ZM2.4-6.824h9.4v5.709H2.4ZM7.789-.379l1.4-.8q.743.265,1.523.568t1.484.6q.7.3,1.2.545l-1.961.756q-.392-.235-.976-.522T9.191.182Q8.506-.12,7.789-.379Zm-3.1-.851,1.535.7A10.662,10.662,0,0,1,4.9.184Q4.143.533,3.346.817T1.83,1.306Q1.685,1.133,1.465.9T1.007.438A4.879,4.879,0,0,0,.582.071q.744-.135,1.507-.336T3.53-.713A7.9,7.9,0,0,0,4.686-1.23ZM18.8-5.272h7.719v1.291H18.8Zm-.3,2.351h7.624v1.283H18.5ZM17.4-.406h9.864V.986H17.4Zm4.039-5.9h1.651V.449H21.444ZM18.853-6.37l1.495.349A9.261,9.261,0,0,1,19.5-4.249a8.065,8.065,0,0,1-1.091,1.432,3.942,3.942,0,0,0-.389-.279q-.238-.153-.493-.3t-.443-.228A5.587,5.587,0,0,0,18.131-4.86,6.717,6.717,0,0,0,18.853-6.37ZM16.478-7.964h10.9v1.447h-10.9Zm-1.044-2.9H26.668v1.422H15.434Zm4.76-1.036h1.687v1.868H20.194ZM15.55-7.964h1.61v2.286q0,.735-.061,1.63a17.114,17.114,0,0,1-.229,1.833,11.784,11.784,0,0,1-.479,1.827,6.65,6.65,0,0,1-.811,1.608,3.735,3.735,0,0,0-.37-.368q-.243-.217-.5-.413a2.948,2.948,0,0,0-.43-.287,5.749,5.749,0,0,0,.684-1.4,9.824,9.824,0,0,0,.381-1.54,13.653,13.653,0,0,0,.164-1.528q.037-.746.037-1.376Zm2.021-1.4,1.521-.4a6.886,6.886,0,0,1,.432.867,4.014,4.014,0,0,1,.263.833l-1.626.443a4.3,4.3,0,0,0-.212-.836A7.14,7.14,0,0,0,17.571-9.36ZM23.038-9.9l1.921.4q-.314.532-.614,1.031t-.541.854L22.42-8.022q.117-.28.235-.609t.222-.661Q22.981-9.624,23.038-9.9Zm5.375,5.308H35.5v1.356H28.413Zm.164-4.942H35.45V-8.21H28.577Zm2.36,3.943,1.556.327q-.349.72-.751,1.5T30.95-2.273q-.39.716-.73,1.284l-1.47-.447q.338-.54.728-1.255t.774-1.477Q30.635-4.93,30.937-5.59ZM32.92-3.652l1.545.137a7,7,0,0,1-.577,1.892A4.223,4.223,0,0,1,32.864-.279a5.475,5.475,0,0,1-1.55.925,12.342,12.342,0,0,1-2.166.626A2.976,2.976,0,0,0,28.88.527a3.449,3.449,0,0,0-.409-.646,8.67,8.67,0,0,0,2.3-.57,3.3,3.3,0,0,0,1.415-1.106A4.693,4.693,0,0,0,32.92-3.652Zm.988-8.074,1.419.563q-.343.468-.668.924t-.6.779L32.98-9.943q.24-.367.506-.874A8.842,8.842,0,0,0,33.908-11.726Zm-2.665-.181h1.542V-5.4H31.243Zm-2.324.744,1.208-.5a6.973,6.973,0,0,1,.518.888,4.306,4.306,0,0,1,.33.854l-1.284.564a4.07,4.07,0,0,0-.292-.873A8.141,8.141,0,0,0,28.919-11.163Zm2.368,2.288,1.086.66a7.389,7.389,0,0,1-.88,1.116,10.771,10.771,0,0,1-1.142,1.049,9.328,9.328,0,0,1-1.2.82,7.375,7.375,0,0,0-.383-.637,3.412,3.412,0,0,0-.476-.59,6.63,6.63,0,0,0,1.14-.618,8.087,8.087,0,0,0,1.065-.85A4.767,4.767,0,0,0,31.287-8.875Zm1.359.407q.193.09.54.288l.746.427q.4.23.726.427t.47.3L34.24-5.863q-.193-.187-.5-.449t-.658-.543q-.351-.281-.674-.536T31.851-7.8Zm3.772-.894h5.147V-7.81H36.418Zm.153-2.545,1.7.245A26.814,26.814,0,0,1,37.7-8.873a17.3,17.3,0,0,1-.846,2.494,9.586,9.586,0,0,1-1.148,2.007,3.238,3.238,0,0,0-.371-.384q-.245-.222-.507-.444t-.45-.359A7.238,7.238,0,0,0,35.4-7.288a14.166,14.166,0,0,0,.722-2.183A21.213,21.213,0,0,0,36.571-11.907Zm2.542,3.5,1.72.157a20.659,20.659,0,0,1-.938,4.215A9.762,9.762,0,0,1,38.139-.9a9,9,0,0,1-2.891,2.2A4.448,4.448,0,0,0,35,.813Q34.827.52,34.634.233a3.477,3.477,0,0,0-.358-.46,7.348,7.348,0,0,0,2.583-1.822,7.7,7.7,0,0,0,1.517-2.7A16.959,16.959,0,0,0,39.113-8.408Zm-1.741.289A19.854,19.854,0,0,0,38.187-4.8a9.977,9.977,0,0,0,1.4,2.726A6.244,6.244,0,0,0,41.74-.227a4.433,4.433,0,0,0-.414.42Q41.1.452,40.9.728a5.078,5.078,0,0,0-.331.507A7.38,7.38,0,0,1,38.24-.937a11.655,11.655,0,0,1-1.481-3.09,27.655,27.655,0,0,1-.911-3.847Zm-7.389,6.7.9-1.143q.821.311,1.643.718t1.527.836a11.522,11.522,0,0,1,1.182.81L34.066.994a9.289,9.289,0,0,0-1.1-.83q-.659-.435-1.429-.849A17.08,17.08,0,0,0,29.984-1.424Z" transform="translate(430 1046)" fill="#262626"/>
+        <path id="パス_22483" data-name="パス 22483" d="M-19.64-11.321q-.025.209-.05.463t-.039.528q-.011.274-.022.743t-.016,1.03q-.005.561-.005,1.11v1q0,.583.033,1.3t.079,1.454q.046.733.079,1.374t.033,1.054a1.968,1.968,0,0,1-.3,1.077,2.083,2.083,0,0,1-.915.763A3.644,3.644,0,0,1-22.3.86,4.384,4.384,0,0,1-24.847.244a1.993,1.993,0,0,1-.866-1.722A2,2,0,0,1-25.3-2.733a2.712,2.712,0,0,1,1.19-.846,5.012,5.012,0,0,1,1.846-.307,9.048,9.048,0,0,1,2.151.244,9.752,9.752,0,0,1,1.83.634,11.081,11.081,0,0,1,1.473.821q.642.431,1.085.791L-16.736.169A13.468,13.468,0,0,0-17.86-.769a9.5,9.5,0,0,0-1.354-.845,8.076,8.076,0,0,0-1.553-.605,6.434,6.434,0,0,0-1.724-.227,2.118,2.118,0,0,0-1.135.252.726.726,0,0,0-.4.614.684.684,0,0,0,.165.454,1.029,1.029,0,0,0,.49.3,2.694,2.694,0,0,0,.806.1A2.239,2.239,0,0,0-21.9-.809a.786.786,0,0,0,.433-.312,1.094,1.094,0,0,0,.154-.622q0-.315-.026-.891T-21.4-3.9q-.026-.691-.053-1.366t-.026-1.183q0-.5.005-1.062t.005-1.1q0-.543.005-1t.005-.749q0-.19-.018-.477a2.833,2.833,0,0,0-.065-.48Zm-5.806,1.31q.373.056.837.112t.946.1q.483.049.916.07t.756.021q1.432,0,2.846-.09t2.943-.341l-.011,1.606q-.712.095-1.653.179t-2,.135q-1.058.051-2.113.051-.441,0-1.074-.037t-1.266-.1q-.634-.061-1.1-.114Zm-.078,3.024q.34.056.8.11t.947.082q.485.028.915.049t.709.021q1.3,0,2.356-.053t1.981-.14q.923-.087,1.777-.2l-.011,1.649q-.722.087-1.405.146t-1.388.1q-.7.038-1.516.054t-1.815.016q-.4,0-1.01-.023t-1.228-.065q-.622-.042-1.092-.1ZM-13.03-9.6q.414-.014.795-.035t.58-.035l1.07-.1q.635-.059,1.423-.128t1.685-.144q.9-.075,1.863-.159.725-.059,1.451-.108t1.376-.088q.651-.039,1.139-.053l.011,1.8q-.376,0-.867.011t-.975.048a5.155,5.155,0,0,0-.864.128,3.441,3.441,0,0,0-1.17.565,4.445,4.445,0,0,0-.943.942A4.5,4.5,0,0,0-7.08-5.785,3.706,3.706,0,0,0-7.3-4.534a2.884,2.884,0,0,0,.24,1.214,2.6,2.6,0,0,0,.67.894,3.79,3.79,0,0,0,1,.614,6.083,6.083,0,0,0,1.237.371,9.963,9.963,0,0,0,1.377.163L-3.433.643A8.618,8.618,0,0,1-5.147.364,7.147,7.147,0,0,1-6.705-.254a5.164,5.164,0,0,1-1.269-.96,4.225,4.225,0,0,1-.854-1.3A4.2,4.2,0,0,1-9.136-4.16a5.176,5.176,0,0,1,.322-1.858,5.887,5.887,0,0,1,.8-1.478,4.938,4.938,0,0,1,.954-.983L-8-8.373q-.552.061-1.192.135t-1.3.162q-.655.087-1.265.189t-1.1.208Zm9.392,2.322q.176.243.382.586t.4.688q.2.345.332.63L-3.579-4.9q-.265-.579-.513-1.029a9.262,9.262,0,0,0-.578-.911Zm1.564-.641q.179.243.4.575t.428.672q.209.34.355.613l-1.047.5q-.29-.568-.549-1t-.6-.9Z" transform="translate(650 1046)" fill="#262626"/>
+      </g>
+      <g id="グループ_10238" data-name="グループ 10238" transform="translate(-437 42)">
+        <g id="グループ_6181-2" data-name="グループ 6181" transform="translate(1000.876 1025.082)">
+          <g id="グループ_6177-2" data-name="グループ 6177" transform="translate(0 -985.911)">
+            <g id="グループ_5821-4" data-name="グループ 5821" transform="translate(0 1055.805)">
+              <g id="グループ_4891-4" data-name="グループ 4891" transform="translate(0 0)">
+                <path id="パス_14551-4" data-name="パス 14551" d="M15.341,0H2.542A2.566,2.566,0,0,0,.013,2.282,2.241,2.241,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0" transform="translate(0 0)" fill="#fff"/>
+                <path id="パス_14549-4" data-name="パス 14549" d="M15.341,0H2.542A2.548,2.548,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0m.825,25.528a.836.836,0,0,1-.825.825H2.542a.836.836,0,0,1-.825-.825V2.542a.836.836,0,0,1,.825-.825h1.58l.412,1.6h8.744l.412-1.6h1.649a.836.836,0,0,1,.825.825Z" transform="translate(0 0)" fill="#b81c21"/>
+              </g>
+              <path id="パス_14577-4" data-name="パス 14577" d="M15.716,54.271H9.522a.332.332,0,1,1,0-.664h6.194a.332.332,0,1,1,0,.664Z" transform="translate(-3.755 -29.005)" fill="#b81c21"/>
+            </g>
+            <g id="グループ_1227-4" data-name="グループ 1227" transform="translate(22.887 1055.805)">
+              <path id="パス_2101-4" data-name="パス 2101" d="M172.912,819.9v1.122a3.418,3.418,0,0,0,3.45,3.06h32.678a3.418,3.418,0,0,0,3.45-3.06V819.9H197.414l-1.359,1.867h-6.722l-1.359-1.867H172.912Z" transform="translate(-172.9 -796.012)" fill="#b81c21"/>
+              <path id="合体_5-4" data-name="合体 5" d="M31.946,22.423V2.387a.529.529,0,0,0-.532-.532H2.387a.529.529,0,0,0-.532.532V22.423H0V2.387A2.4,2.4,0,0,1,2.387,0H31.414A2.4,2.4,0,0,1,33.8,2.387V22.423Z" transform="translate(2.894 0)" fill="#b81c21"/>
+            </g>
+          </g>
+          <g id="グループ_6179-2" data-name="グループ 6179" transform="translate(0 -1018.981)">
+            <g id="グループ_5821-5" data-name="グループ 5821" transform="translate(0 1055.805)">
+              <g id="グループ_4891-5" data-name="グループ 4891" transform="translate(0 0)">
+                <path id="パス_14551-5" data-name="パス 14551" d="M15.341,0H2.542A2.566,2.566,0,0,0,.013,2.282,2.241,2.241,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0" transform="translate(0 0)" fill="#fff"/>
+                <path id="パス_14549-5" data-name="パス 14549" d="M15.341,0H2.542A2.548,2.548,0,0,0,0,2.542V25.528A2.548,2.548,0,0,0,2.542,28.07h12.8a2.548,2.548,0,0,0,2.542-2.542V2.542A2.548,2.548,0,0,0,15.341,0m.825,25.528a.836.836,0,0,1-.825.825H2.542a.836.836,0,0,1-.825-.825V2.542a.836.836,0,0,1,.825-.825h1.58l.412,1.6h8.744l.412-1.6h1.649a.836.836,0,0,1,.825.825Z" transform="translate(0 0)" fill="#b81c21"/>
+              </g>
+              <path id="パス_14577-5" data-name="パス 14577" d="M15.716,54.271H9.522a.332.332,0,1,1,0-.664h6.194a.332.332,0,1,1,0,.664Z" transform="translate(-3.755 -29.005)" fill="#b81c21"/>
+            </g>
+            <g id="グループ_1227-5" data-name="グループ 1227" transform="translate(22.887 1055.805)">
+              <path id="パス_2101-5" data-name="パス 2101" d="M172.912,819.9v1.122a3.418,3.418,0,0,0,3.45,3.06h32.678a3.418,3.418,0,0,0,3.45-3.06V819.9H197.414l-1.359,1.867h-6.722l-1.359-1.867H172.912Z" transform="translate(-172.9 -796.012)" fill="#b81c21"/>
+              <path id="合体_5-5" data-name="合体 5" d="M31.946,22.423V2.387a.529.529,0,0,0-.532-.532H2.387a.529.529,0,0,0-.532.532V22.423H0V2.387A2.4,2.4,0,0,1,2.387,0H31.414A2.4,2.4,0,0,1,33.8,2.387V22.423Z" transform="translate(2.894 0)" fill="#b81c21"/>
+            </g>
+          </g>
+        </g>
+        <g id="グループ_6178-2" data-name="グループ 6178" transform="translate(889.94 1025.082)">
+          <ellipse id="楕円形_166-2" data-name="楕円形 166" cx="51" cy="30.5" rx="51" ry="30.5" transform="translate(0.06 36.918)" fill="#ecf6f8"/>
+          <g id="グループ_6176-2" data-name="グループ 6176" transform="translate(7.525 0)">
+            <g id="グループ_6174-2" data-name="グループ 6174" transform="translate(40.648 31.384)">
+              <g id="グループ_6060-2" data-name="グループ 6060" transform="translate(0 0)">
+                <path id="パス_15931-2" data-name="パス 15931" d="M578.955,1169.332,558.4,1157.659l.018-20.959,20.537,11.655Z" transform="translate(-547.359 -1129.152)" fill="#f7f1f1"/>
+                <path id="パス_15932-2" data-name="パス 15932" d="M579.037,1112.9,558.5,1101.248l13.393-7.548,20.537,11.691Z" transform="translate(-547.441 -1093.7)" fill="#fff"/>
+                <path id="パス_15933-2" data-name="パス 15933" d="M589.469,1118.312,571.6,1108.2l11.164-6.3,17.9,10.128Z" transform="translate(-558.242 -1100.461)" fill="#ececec"/>
+                <path id="パス_15934-2" data-name="パス 15934" d="M516.055,1229.366,495.5,1217.693l.018-15.693,20.537,11.655Z" transform="translate(-495.5 -1182.99)" fill="#f7f1f1"/>
+                <path id="パス_15935-2" data-name="パス 15935" d="M516.137,1184.469,495.6,1172.814l11.006-6.214,20.572,11.691Z" transform="translate(-495.582 -1153.804)" fill="#ececec"/>
+                <path id="パス_15936-2" data-name="パス 15936" d="M516.137,1183.205l-18.22-10.233,10.005-5.635-1.317-.737-11.006,6.214,20.537,11.655,11.041-6.179-1.123-.65Z" transform="translate(-495.582 -1153.804)" fill="#fff"/>
+                <path id="パス_15937-2" data-name="パス 15937" d="M623.641,1167.813v5.283l-11.041,6.179.018,15.745,24.417-13.744V1160.3Z" transform="translate(-592.045 -1148.61)" fill="#cac4c4"/>
+                <path id="パス_15938-2" data-name="パス 15938" d="M506.018,1276.006l-3.318-1.878V1271.6l3.318,1.878Z" transform="translate(-501.436 -1240.373)" fill="url(#linear-gradient-64)"/>
+                <path id="パス_15939-2" data-name="パス 15939" d="M533.418,1292.588l-3.318-1.878.018-2.51,3.3,1.861Z" transform="translate(-524.027 -1254.059)" fill="url(#linear-gradient-65)"/>
+                <path id="パス_15940-2" data-name="パス 15940" d="M561,1308.806l-3.3-1.878V1304.4l3.3,1.878Z" transform="translate(-546.782 -1267.415)" fill="url(#linear-gradient-66)"/>
+                <path id="パス_15941-2" data-name="パス 15941" d="M587.718,1324.106l-3.318-1.878V1319.7l3.318,1.878Z" transform="translate(-568.795 -1280.03)" fill="url(#linear-gradient-67)"/>
+                <path id="パス_15942-2" data-name="パス 15942" d="M621.7,1320.176l3.318-1.948L625,1315.7l-3.3,1.948Z" transform="translate(-599.548 -1276.731)" fill="url(#linear-gradient-68)"/>
+                <path id="パス_15943-2" data-name="パス 15943" d="M654.1,1301.276l3.318-1.948V1296.8l-3.318,1.948Z" transform="translate(-626.26 -1261.149)" fill="url(#linear-gradient-69)"/>
+                <path id="パス_15944-2" data-name="パス 15944" d="M621.7,1271.874l3.318-1.948L625,1262.5l-3.3,1.948Z" transform="translate(-599.548 -1232.87)" fill="url(#linear-gradient-70)"/>
+                <path id="パス_15945-2" data-name="パス 15945" d="M654.1,1252.973l3.318-1.948V1243.6l-3.318,1.948Z" transform="translate(-626.26 -1217.288)" fill="url(#linear-gradient-71)"/>
+                <path id="パス_15946-2" data-name="パス 15946" d="M688.2,1281.976l3.318-1.948V1277.5l-3.318,1.948Z" transform="translate(-654.375 -1245.237)" fill="url(#linear-gradient-72)"/>
+                <path id="パス_15947-2" data-name="パス 15947" d="M722.4,1262.976l3.3-1.948V1258.5l-3.3,1.948Z" transform="translate(-682.571 -1229.572)" fill="url(#linear-gradient-73)"/>
+                <path id="パス_15948-2" data-name="パス 15948" d="M506.018,1225.223l-3.318-1.878V1215.2l3.318,1.878Z" transform="translate(-501.436 -1193.873)" fill="url(#linear-gradient-74)"/>
+                <path id="パス_15949-2" data-name="パス 15949" d="M533.418,1241.823l-3.318-1.878.018-8.145,3.3,1.878Z" transform="translate(-524.027 -1207.559)" fill="url(#linear-gradient-75)"/>
+                <path id="パス_15950-2" data-name="パス 15950" d="M561,1258.041l-3.3-1.9V1248l3.3,1.878Z" transform="translate(-546.782 -1220.915)" fill="url(#linear-gradient-76)"/>
+                <path id="パス_15951-2" data-name="パス 15951" d="M587.718,1273.323l-3.318-1.878V1263.3l3.318,1.878Z" transform="translate(-568.795 -1233.529)" fill="url(#linear-gradient-77)"/>
+                <path id="パス_15952-2" data-name="パス 15952" d="M688.4,1212.534l3.318-1.948L691.7,1199l-3.3,1.948Z" transform="translate(-654.54 -1180.516)" fill="url(#linear-gradient-78)"/>
+                <path id="パス_15953-2" data-name="パス 15953" d="M722.5,1193.534l3.318-1.948L725.8,1180l-3.3,1.948Z" transform="translate(-682.654 -1164.851)" fill="url(#linear-gradient-79)"/>
+              </g>
+            </g>
+            <g id="グループ_6004-2" data-name="グループ 6004" transform="translate(27.545 30.557)">
+              <g id="グループ_5949-2" data-name="グループ 5949" transform="translate(0 0)">
+                <path id="パス_15514-2" data-name="パス 15514" d="M122.385,530.4,106.6,539.56l15.182,8.768,15.785-9.16Z" transform="translate(-106.6 -530.4)" fill="#fff"/>
+                <path id="パス_15515-2" data-name="パス 15515" d="M133.564,537.8,119.6,545.909l13.362,7.717,13.964-8.109Z" transform="translate(-117.779 -536.763)" fill="#ececec"/>
+              </g>
+              <path id="パス_15516-2" data-name="パス 15516" d="M214.9,602.032v41.094l15.785-9.132V592.9Z" transform="translate(-199.732 -584.146)" fill="#cac4c4"/>
+              <path id="パス_15517-2" data-name="パス 15517" d="M214.9,848.417l15.785-9.132V832.8L214.9,841.932Z" transform="translate(-199.732 -790.446)" fill="#dfd9d9"/>
+              <path id="パス_15518-2" data-name="パス 15518" d="M106.6,636.608l15.168,8.754V604.268L106.6,595.5Z" transform="translate(-106.6 -586.382)" fill="#f7f1f1"/>
+              <path id="パス_15519-2" data-name="パス 15519" d="M214.9,855.7l15.785-9.132V840.1L214.9,849.232Z" transform="translate(-199.732 -796.723)" fill="#9497a4"/>
+              <path id="パス_15520-2" data-name="パス 15520" d="M106.6,841.971l15.168,8.768v-6.485L106.6,835.5Z" transform="translate(-106.6 -792.768)" fill="#eae4e4"/>
+              <path id="パス_15521-2" data-name="パス 15521" d="M106.6,849.185l15.168,8.754v-6.471L106.6,842.7Z" transform="translate(-106.6 -798.959)" fill="#bdc0cd"/>
+              <g id="グループ_5955-2" data-name="グループ 5955" transform="translate(17.367 22.171)">
+                <g id="グループ_5950-2" data-name="グループ 5950" transform="translate(0 5.981)">
+                  <path id="パス_15522-2" data-name="パス 15522" d="M230.6,732.761v3.712l2.1-1.261V731.5l-2.1,1.275Z" transform="translate(-230.6 -731.486)" fill="url(#linear-gradient-80)"/>
+                  <path id="パス_15523-2" data-name="パス 15523" d="M230.6,756.251l2.1-1.232V754.5l-2.1,1.232Z" transform="translate(-230.6 -751.265)" fill="url(#linear-gradient-81)"/>
+                  <path id="パス_15524-2" data-name="パス 15524" d="M242.928,735.364l.378-.224-.014-3.74-.392.21Z" transform="translate(-241.177 -731.4)" fill="url(#linear-gradient-82)"/>
+                </g>
+                <g id="グループ_5951-2" data-name="グループ 5951" transform="translate(2.563 4.496)">
+                  <path id="パス_15525-2" data-name="パス 15525" d="M248.9,722.06v3.712l2.1-1.261V720.8Z" transform="translate(-248.9 -720.8)" fill="url(#linear-gradient-83)"/>
+                  <path id="パス_15526-2" data-name="パス 15526" d="M248.9,745.537l2.115-1.233v-.5l-2.115,1.232Z" transform="translate(-248.9 -740.579)" fill="url(#linear-gradient-84)"/>
+                  <path id="パス_15527-2" data-name="パス 15527" d="M261.228,724.75l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -720.8)" fill="url(#linear-gradient-85)"/>
+                </g>
+                <g id="グループ_5952-2" data-name="グループ 5952" transform="translate(5.196 2.941)">
+                  <path id="パス_15528-2" data-name="パス 15528" d="M267.7,711.06v3.711l2.1-1.26V709.8Z" transform="translate(-267.7 -709.786)" fill="url(#linear-gradient-86)"/>
+                  <path id="パス_15529-2" data-name="パス 15529" d="M267.7,734.637l2.073-1.219V732.9l-2.073,1.232Z" transform="translate(-267.7 -729.651)" fill="url(#linear-gradient-87)"/>
+                  <path id="パス_15530-2" data-name="パス 15530" d="M280.2,713.678l.378-.238V709.7l-.378.224Z" transform="translate(-278.449 -709.7)" fill="url(#linear-gradient-88)"/>
+                </g>
+                <g id="グループ_5953-2" data-name="グループ 5953" transform="translate(7.787 1.415)">
+                  <path id="パス_15531-2" data-name="パス 15531" d="M286.2,700.261v3.712l2.1-1.261V699Z" transform="translate(-286.2 -698.972)" fill="url(#linear-gradient-89)"/>
+                  <path id="パス_15532-2" data-name="パス 15532" d="M286.2,723.579l2.143-1.233-.042-.546-2.1,1.261Z" transform="translate(-286.2 -718.579)" fill="url(#linear-gradient-90)"/>
+                  <path id="パス_15533-2" data-name="パス 15533" d="M298.7,702.778l.392-.224V698.8l-.392.224Z" transform="translate(-296.949 -698.8)" fill="url(#linear-gradient-91)"/>
+                </g>
+                <g id="グループ_5954-2" data-name="グループ 5954" transform="translate(10.322 0)">
+                  <path id="パス_15534-2" data-name="パス 15534" d="M304.3,690.161v3.712l2.1-1.26V688.9l-2.1,1.274Z" transform="translate(-304.3 -688.872)" fill="url(#linear-gradient-92)"/>
+                  <path id="パス_15535-2" data-name="パス 15535" d="M304.3,713.479l2.129-1.246-.028-.532-2.1,1.261Z" transform="translate(-304.3 -708.479)" fill="url(#linear-gradient-93)"/>
+                  <path id="パス_15536-2" data-name="パス 15536" d="M316.8,692.678l.378-.224V688.7l-.378.224Z" transform="translate(-315.049 -688.7)" fill="url(#linear-gradient-94)"/>
+                </g>
+              </g>
+              <g id="グループ_5961-2" data-name="グループ 5961" transform="translate(17.367 35.631)">
+                <g id="グループ_5956-2" data-name="グループ 5956" transform="translate(0 5.967)">
+                  <path id="パス_15537-2" data-name="パス 15537" d="M230.6,828.861v3.712l2.1-1.26V827.6Z" transform="translate(-230.6 -827.572)" fill="url(#linear-gradient-95)"/>
+                  <path id="パス_15538-2" data-name="パス 15538" d="M230.6,852.337l2.1-1.219V850.6l-2.1,1.233Z" transform="translate(-230.6 -847.351)" fill="url(#linear-gradient-96)"/>
+                  <path id="パス_15539-2" data-name="パス 15539" d="M242.928,831.378l.378-.224-.014-3.754-.392.224Z" transform="translate(-241.177 -827.4)" fill="url(#linear-gradient-97)"/>
+                </g>
+                <g id="グループ_5957-2" data-name="グループ 5957" transform="translate(2.563 4.496)">
+                  <path id="パス_15540-2" data-name="パス 15540" d="M248.9,818.161v3.712l2.1-1.261V816.9Z" transform="translate(-248.9 -816.9)" fill="url(#linear-gradient-98)"/>
+                  <path id="パス_15541-2" data-name="パス 15541" d="M248.9,841.551l2.115-1.232V839.8l-2.115,1.247Z" transform="translate(-248.9 -836.593)" fill="url(#linear-gradient-99)"/>
+                  <path id="パス_15542-2" data-name="パス 15542" d="M261.228,820.85l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -816.9)" fill="url(#linear-gradient-100)"/>
+                </g>
+                <g id="グループ_5958-2" data-name="グループ 5958" transform="translate(5.196 2.941)">
+                  <path id="パス_15543-2" data-name="パス 15543" d="M267.7,807.161v3.712l2.1-1.261V805.9Z" transform="translate(-267.7 -805.886)" fill="url(#linear-gradient-101)"/>
+                  <path id="パス_15544-2" data-name="パス 15544" d="M267.7,830.737l2.073-1.219V829l-2.073,1.219Z" transform="translate(-267.7 -825.751)" fill="url(#linear-gradient-87)"/>
+                  <path id="パス_15545-2" data-name="パス 15545" d="M280.2,809.764l.378-.224V805.8l-.378.224Z" transform="translate(-278.449 -805.8)" fill="url(#linear-gradient-103)"/>
+                </g>
+                <g id="グループ_5959-2" data-name="グループ 5959" transform="translate(7.787 1.415)">
+                  <path id="パス_15546-2" data-name="パス 15546" d="M286.2,796.361v3.712l2.1-1.261V795.1Z" transform="translate(-286.2 -795.072)" fill="url(#linear-gradient-104)"/>
+                  <path id="パス_15547-2" data-name="パス 15547" d="M286.2,819.679l2.143-1.233-.042-.546-2.1,1.261Z" transform="translate(-286.2 -814.679)" fill="url(#linear-gradient-90)"/>
+                  <path id="パス_15548-2" data-name="パス 15548" d="M298.7,798.878l.392-.224V794.9l-.392.224Z" transform="translate(-296.949 -794.9)" fill="url(#linear-gradient-91)"/>
+                </g>
+                <g id="グループ_5960-2" data-name="グループ 5960" transform="translate(10.322 0)">
+                  <path id="パス_15549-2" data-name="パス 15549" d="M304.3,786.26v3.712l2.1-1.26V785Z" transform="translate(-304.3 -784.972)" fill="url(#linear-gradient-107)"/>
+                  <path id="パス_15550-2" data-name="パス 15550" d="M304.3,809.579l2.129-1.247-.028-.532-2.1,1.261Z" transform="translate(-304.3 -804.579)" fill="url(#linear-gradient-108)"/>
+                  <path id="パス_15551-2" data-name="パス 15551" d="M316.8,788.778l.378-.224V784.8l-.378.224Z" transform="translate(-315.049 -784.8)" fill="url(#linear-gradient-109)"/>
+                </g>
+              </g>
+              <g id="グループ_5967-2" data-name="グループ 5967" transform="translate(17.367 28.768)">
+                <g id="グループ_5962-2" data-name="グループ 5962" transform="translate(0 5.981)">
+                  <path id="パス_15552-2" data-name="パス 15552" d="M230.6,779.861v3.712l2.1-1.26V778.6l-2.1,1.275Z" transform="translate(-230.6 -778.586)" fill="url(#linear-gradient-110)"/>
+                  <path id="パス_15553-2" data-name="パス 15553" d="M230.6,803.337l2.1-1.218V801.6l-2.1,1.233Z" transform="translate(-230.6 -798.365)" fill="url(#linear-gradient-111)"/>
+                  <path id="パス_15554-2" data-name="パス 15554" d="M242.928,782.464l.378-.224-.014-3.74-.392.21Z" transform="translate(-241.177 -778.5)" fill="url(#linear-gradient-82)"/>
+                </g>
+                <g id="グループ_5963-2" data-name="グループ 5963" transform="translate(2.563 4.496)">
+                  <path id="パス_15555-2" data-name="パス 15555" d="M248.9,769.161v3.712l2.1-1.261V767.9Z" transform="translate(-248.9 -767.9)" fill="url(#linear-gradient-113)"/>
+                  <path id="パス_15556-2" data-name="パス 15556" d="M248.9,792.565l2.115-1.247V790.8l-2.115,1.247Z" transform="translate(-248.9 -787.593)" fill="url(#linear-gradient-114)"/>
+                  <path id="パス_15557-2" data-name="パス 15557" d="M261.228,771.85l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -767.9)" fill="url(#linear-gradient-115)"/>
+                </g>
+                <g id="グループ_5964-2" data-name="グループ 5964" transform="translate(5.196 2.941)">
+                  <path id="パス_15558-2" data-name="パス 15558" d="M267.7,758.16v3.712l2.1-1.261V756.9Z" transform="translate(-267.7 -756.886)" fill="url(#linear-gradient-116)"/>
+                  <path id="パス_15559-2" data-name="パス 15559" d="M267.7,781.737l2.073-1.218V780l-2.073,1.219Z" transform="translate(-267.7 -776.751)" fill="url(#linear-gradient-117)"/>
+                  <path id="パス_15560-2" data-name="パス 15560" d="M280.2,760.764l.378-.224V756.8l-.378.224Z" transform="translate(-278.449 -756.8)" fill="url(#linear-gradient-118)"/>
+                </g>
+                <g id="グループ_5965-2" data-name="グループ 5965" transform="translate(7.787 1.415)">
+                  <path id="パス_15561-2" data-name="パス 15561" d="M286.2,747.36v3.712l2.1-1.26V746.1Z" transform="translate(-286.2 -746.072)" fill="url(#linear-gradient-119)"/>
+                  <path id="パス_15562-2" data-name="パス 15562" d="M286.2,770.679l2.143-1.233-.042-.546-2.1,1.261Z" transform="translate(-286.2 -765.679)" fill="url(#linear-gradient-90)"/>
+                  <path id="パス_15563-2" data-name="パス 15563" d="M298.7,749.878l.392-.224V745.9l-.392.224Z" transform="translate(-296.949 -745.9)" fill="url(#linear-gradient-121)"/>
+                </g>
+                <g id="グループ_5966-2" data-name="グループ 5966" transform="translate(10.322 0)">
+                  <path id="パス_15564-2" data-name="パス 15564" d="M304.3,737.26v3.712l2.1-1.26V736l-2.1,1.275Z" transform="translate(-304.3 -735.972)" fill="url(#linear-gradient-122)"/>
+                  <path id="パス_15565-2" data-name="パス 15565" d="M304.3,760.579l2.129-1.247-.028-.532-2.1,1.261Z" transform="translate(-304.3 -755.579)" fill="url(#linear-gradient-93)"/>
+                  <path id="パス_15566-2" data-name="パス 15566" d="M316.8,739.778l.378-.224V735.8l-.378.224Z" transform="translate(-315.049 -735.8)" fill="url(#linear-gradient-124)"/>
+                </g>
+              </g>
+              <g id="グループ_5973-2" data-name="グループ 5973" transform="translate(1.162 22.312)">
+                <g id="グループ_5968-2" data-name="グループ 5968" transform="translate(10.336 5.967)">
+                  <path id="パス_15567-2" data-name="パス 15567" d="M188.9,732.4v3.712l2.115,1.26v-3.711Z" transform="translate(-188.872 -732.386)" fill="url(#linear-gradient-125)"/>
+                  <path id="パス_15568-2" data-name="パス 15568" d="M191.1,757.237,189,756v-.5l2.1,1.219Z" transform="translate(-188.958 -752.251)" fill="url(#linear-gradient-126)"/>
+                  <path id="パス_15569-2" data-name="パス 15569" d="M189.092,736.278l-.392-.238.014-3.74.392.224Z" transform="translate(-188.7 -732.3)" fill="url(#linear-gradient-127)"/>
+                </g>
+                <g id="グループ_5969-2" data-name="グループ 5969" transform="translate(7.773 4.468)">
+                  <path id="パス_15570-2" data-name="パス 15570" d="M170.6,721.614v3.712l2.115,1.261v-3.712L170.6,721.6Z" transform="translate(-170.572 -721.6)" fill="url(#linear-gradient-128)"/>
+                  <path id="パス_15571-2" data-name="パス 15571" d="M172.629,746.451l-2.129-1.233V744.7l2.129,1.232Z" transform="translate(-170.486 -741.465)" fill="url(#linear-gradient-129)"/>
+                  <path id="パス_15572-2" data-name="パス 15572" d="M170.778,725.664l-.378-.224.028-3.74.392.224Z" transform="translate(-170.4 -721.686)" fill="url(#linear-gradient-130)"/>
+                </g>
+                <g id="グループ_5970-2" data-name="グループ 5970" transform="translate(5.14 2.941)">
+                  <path id="パス_15573-2" data-name="パス 15573" d="M151.8,710.714v3.711l2.1,1.261v-3.712l-2.1-1.275Z" transform="translate(-151.772 -710.7)" fill="url(#linear-gradient-131)"/>
+                  <path id="パス_15574-2" data-name="パス 15574" d="M154,735.637l-2.1-1.219V733.9l2.1,1.219Z" transform="translate(-151.858 -730.651)" fill="url(#linear-gradient-132)"/>
+                  <path id="パス_15575-2" data-name="パス 15575" d="M151.992,714.664l-.392-.224V710.7l.392.224Z" transform="translate(-151.6 -710.7)" fill="url(#linear-gradient-133)"/>
+                </g>
+                <g id="グループ_5971-2" data-name="グループ 5971" transform="translate(2.535 1.415)">
+                  <path id="パス_15576-2" data-name="パス 15576" d="M133.3,700v3.712l2.115,1.26V701.26Z" transform="translate(-133.258 -699.972)" fill="url(#linear-gradient-134)"/>
+                  <path id="パス_15577-2" data-name="パス 15577" d="M135.157,724.565,133,723.332l.042-.532,2.115,1.261Z" transform="translate(-133 -719.579)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15578-2" data-name="パス 15578" d="M133.392,703.778l-.392-.224V699.8l.392.21Z" transform="translate(-133 -699.8)" fill="url(#linear-gradient-136)"/>
+                </g>
+                <g id="グループ_5972-2" data-name="グループ 5972" transform="translate(0 0)">
+                  <path id="パス_15579-2" data-name="パス 15579" d="M115.2,689.8v3.712l2.1,1.26v-3.711Z" transform="translate(-115.158 -689.786)" fill="url(#linear-gradient-137)"/>
+                  <path id="パス_15580-2" data-name="パス 15580" d="M117.143,714.465,115,713.218l.028-.518,2.115,1.261Z" transform="translate(-114.986 -709.479)" fill="url(#linear-gradient-138)"/>
+                  <path id="パス_15581-2" data-name="パス 15581" d="M115.292,693.678l-.392-.224V689.7l.392.224Z" transform="translate(-114.9 -689.7)" fill="url(#linear-gradient-139)"/>
+                </g>
+              </g>
+              <g id="グループ_5979-2" data-name="グループ 5979" transform="translate(17.367 15.645)">
+                <g id="グループ_5974-2" data-name="グループ 5974" transform="translate(0 5.967)">
+                  <path id="パス_15582-2" data-name="パス 15582" d="M230.6,686.161v3.712l2.1-1.26V684.9Z" transform="translate(-230.6 -684.872)" fill="url(#linear-gradient-140)"/>
+                  <path id="パス_15583-2" data-name="パス 15583" d="M230.6,709.637l2.1-1.219V707.9l-2.1,1.233Z" transform="translate(-230.6 -704.651)" fill="url(#linear-gradient-141)"/>
+                  <path id="パス_15584-2" data-name="パス 15584" d="M242.928,688.678l.378-.224-.014-3.754-.392.224Z" transform="translate(-241.177 -684.7)" fill="url(#linear-gradient-142)"/>
+                </g>
+                <g id="グループ_5975-2" data-name="グループ 5975" transform="translate(2.563 4.496)">
+                  <path id="パス_15585-2" data-name="パス 15585" d="M248.9,675.46v3.712l2.1-1.26V674.2l-2.1,1.274Z" transform="translate(-248.9 -674.2)" fill="url(#linear-gradient-143)"/>
+                  <path id="パス_15586-2" data-name="パス 15586" d="M248.9,698.937l2.115-1.232v-.5l-2.115,1.218Z" transform="translate(-248.9 -693.979)" fill="url(#linear-gradient-144)"/>
+                  <path id="パス_15587-2" data-name="パス 15587" d="M261.228,678.15l.378-.224-.028-3.726-.378.21Z" transform="translate(-259.477 -674.2)" fill="url(#linear-gradient-145)"/>
+                </g>
+                <g id="グループ_5976-2" data-name="グループ 5976" transform="translate(5.196 2.941)">
+                  <path id="パス_15588-2" data-name="パス 15588" d="M267.7,664.461v3.712l2.1-1.261V663.2Z" transform="translate(-267.7 -663.186)" fill="url(#linear-gradient-146)"/>
+                  <path id="パス_15589-2" data-name="パス 15589" d="M267.7,688.037l2.073-1.219V686.3l-2.073,1.219Z" transform="translate(-267.7 -683.051)" fill="url(#linear-gradient-87)"/>
+                  <path id="パス_15590-2" data-name="パス 15590" d="M280.2,667.078l.378-.238V663.1l-.378.224Z" transform="translate(-278.449 -663.1)" fill="url(#linear-gradient-148)"/>
+                </g>
+                <g id="グループ_5977-2" data-name="グループ 5977" transform="translate(7.787 1.415)">
+                  <path id="パス_15591-2" data-name="パス 15591" d="M286.2,653.66v3.712l2.1-1.26V652.4Z" transform="translate(-286.2 -652.372)" fill="url(#linear-gradient-149)"/>
+                  <path id="パス_15592-2" data-name="パス 15592" d="M286.2,676.979l2.143-1.233-.042-.546-2.1,1.26Z" transform="translate(-286.2 -671.979)" fill="url(#linear-gradient-150)"/>
+                  <path id="パス_15593-2" data-name="パス 15593" d="M298.7,656.178l.392-.224V652.2l-.392.224Z" transform="translate(-296.949 -652.2)" fill="url(#linear-gradient-91)"/>
+                </g>
+                <g id="グループ_5978-2" data-name="グループ 5978" transform="translate(10.322 0)">
+                  <path id="パス_15594-2" data-name="パス 15594" d="M304.3,643.561v3.712l2.1-1.261V642.3Z" transform="translate(-304.3 -642.272)" fill="url(#linear-gradient-152)"/>
+                  <path id="パス_15595-2" data-name="パス 15595" d="M304.3,666.879l2.129-1.247-.028-.532-2.1,1.26Z" transform="translate(-304.3 -661.879)" fill="url(#linear-gradient-153)"/>
+                  <path id="パス_15596-2" data-name="パス 15596" d="M316.8,646.078l.378-.224V642.1l-.378.224Z" transform="translate(-315.049 -642.1)" fill="url(#linear-gradient-109)"/>
+                </g>
+              </g>
+              <g id="グループ_5985-2" data-name="グループ 5985" transform="translate(1.162 15.785)">
+                <g id="グループ_5980-2" data-name="グループ 5980" transform="translate(10.336 5.967)">
+                  <path id="パス_15597-2" data-name="パス 15597" d="M188.9,685.8v3.712l2.115,1.26v-3.7Z" transform="translate(-188.872 -685.786)" fill="url(#linear-gradient-155)"/>
+                  <path id="パス_15598-2" data-name="パス 15598" d="M191.1,710.637,189,709.4v-.5l2.1,1.219Z" transform="translate(-188.958 -705.651)" fill="url(#linear-gradient-156)"/>
+                  <path id="パス_15599-2" data-name="パス 15599" d="M189.092,689.678l-.392-.238.014-3.74.392.224Z" transform="translate(-188.7 -685.7)" fill="url(#linear-gradient-157)"/>
+                </g>
+                <g id="グループ_5981-2" data-name="グループ 5981" transform="translate(7.773 4.482)">
+                  <path id="パス_15600-2" data-name="パス 15600" d="M170.6,675.1v3.712l2.115,1.26V676.36Z" transform="translate(-170.572 -675.1)" fill="url(#linear-gradient-158)"/>
+                  <path id="パス_15601-2" data-name="パス 15601" d="M172.629,699.851l-2.129-1.233V698.1l2.129,1.233Z" transform="translate(-170.486 -694.879)" fill="url(#linear-gradient-129)"/>
+                  <path id="パス_15602-2" data-name="パス 15602" d="M170.778,679.05l-.378-.224.028-3.726.392.224Z" transform="translate(-170.4 -675.1)" fill="url(#linear-gradient-160)"/>
+                </g>
+                <g id="グループ_5982-2" data-name="グループ 5982" transform="translate(5.14 2.941)">
+                  <path id="パス_15603-2" data-name="パス 15603" d="M151.8,664.2v3.712l2.1,1.26v-3.712Z" transform="translate(-151.772 -664.186)" fill="url(#linear-gradient-161)"/>
+                  <path id="パス_15604-2" data-name="パス 15604" d="M154,689.023l-2.1-1.219v-.5l2.1,1.219Z" transform="translate(-151.858 -684.051)" fill="url(#linear-gradient-162)"/>
+                  <path id="パス_15605-2" data-name="パス 15605" d="M151.992,668.064l-.392-.224V664.1l.392.21Z" transform="translate(-151.6 -664.1)" fill="url(#linear-gradient-163)"/>
+                </g>
+                <g id="グループ_5983-2" data-name="グループ 5983" transform="translate(2.535 1.415)">
+                  <path id="パス_15606-2" data-name="パス 15606" d="M133.3,653.3v3.712l2.115,1.261V654.56Z" transform="translate(-133.258 -653.286)" fill="url(#linear-gradient-164)"/>
+                  <path id="パス_15607-2" data-name="パス 15607" d="M135.157,677.965,133,676.732l.042-.532,2.115,1.26Z" transform="translate(-133 -672.979)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15608-2" data-name="パス 15608" d="M133.392,657.178l-.392-.224V653.2l.392.21Z" transform="translate(-133 -653.2)" fill="url(#linear-gradient-166)"/>
+                </g>
+                <g id="グループ_5984-2" data-name="グループ 5984" transform="translate(0 0)">
+                  <path id="パス_15609-2" data-name="パス 15609" d="M115.2,643.2v3.712l2.1,1.261V644.46Z" transform="translate(-115.158 -643.186)" fill="url(#linear-gradient-167)"/>
+                  <path id="パス_15610-2" data-name="パス 15610" d="M117.143,667.865,115,666.632l.028-.532,2.115,1.26Z" transform="translate(-114.986 -662.879)" fill="url(#linear-gradient-168)"/>
+                  <path id="パス_15611-2" data-name="パス 15611" d="M115.292,647.078l-.392-.224V643.1l.392.21Z" transform="translate(-114.9 -643.1)" fill="url(#linear-gradient-169)"/>
+                </g>
+              </g>
+              <g id="グループ_5991-2" data-name="グループ 5991" transform="translate(1.162 35.771)">
+                <g id="グループ_5986-2" data-name="グループ 5986" transform="translate(10.336 5.967)">
+                  <path id="パス_15612-2" data-name="パス 15612" d="M188.9,828.5v3.712l2.115,1.261v-3.712Z" transform="translate(-188.872 -828.486)" fill="url(#linear-gradient-170)"/>
+                  <path id="パス_15613-2" data-name="パス 15613" d="M191.1,853.251l-2.1-1.233V851.5l2.1,1.233Z" transform="translate(-188.958 -848.265)" fill="url(#linear-gradient-171)"/>
+                  <path id="パス_15614-2" data-name="パス 15614" d="M189.092,832.364l-.392-.224.014-3.74.392.224Z" transform="translate(-188.7 -828.4)" fill="url(#linear-gradient-172)"/>
+                </g>
+                <g id="グループ_5987-2" data-name="グループ 5987" transform="translate(7.773 4.482)">
+                  <path id="パス_15615-2" data-name="パス 15615" d="M170.6,817.8v3.712l2.115,1.261v-3.712Z" transform="translate(-170.572 -817.8)" fill="url(#linear-gradient-173)"/>
+                  <path id="パス_15616-2" data-name="パス 15616" d="M172.629,842.551l-2.129-1.232V840.8l2.129,1.233Z" transform="translate(-170.486 -837.579)" fill="url(#linear-gradient-174)"/>
+                  <path id="パス_15617-2" data-name="パス 15617" d="M170.778,821.75l-.378-.224.028-3.726.392.224Z" transform="translate(-170.4 -817.8)" fill="url(#linear-gradient-175)"/>
+                </g>
+                <g id="グループ_5988-2" data-name="グループ 5988" transform="translate(5.14 2.927)">
+                  <path id="パス_15618-2" data-name="パス 15618" d="M151.8,806.9v3.712l2.1,1.261v-3.712Z" transform="translate(-151.772 -806.872)" fill="url(#linear-gradient-176)"/>
+                  <path id="パス_15619-2" data-name="パス 15619" d="M154,831.723l-2.1-1.218V830l2.1,1.219Z" transform="translate(-151.858 -826.737)" fill="url(#linear-gradient-162)"/>
+                  <path id="パス_15620-2" data-name="パス 15620" d="M151.992,810.678l-.392-.224V806.7l.392.224Z" transform="translate(-151.6 -806.7)" fill="url(#linear-gradient-178)"/>
+                </g>
+                <g id="グループ_5989-2" data-name="グループ 5989" transform="translate(2.535 1.415)">
+                  <path id="パス_15621-2" data-name="パス 15621" d="M133.3,796v3.712l2.115,1.261V797.26Z" transform="translate(-133.258 -795.986)" fill="url(#linear-gradient-179)"/>
+                  <path id="パス_15622-2" data-name="パス 15622" d="M135.157,820.665,133,819.432l.042-.532,2.115,1.246Z" transform="translate(-133 -815.679)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15623-2" data-name="パス 15623" d="M133.392,799.878l-.392-.224V795.9l.392.21Z" transform="translate(-133 -795.9)" fill="url(#linear-gradient-181)"/>
+                </g>
+                <g id="グループ_5990-2" data-name="グループ 5990" transform="translate(0 0)">
+                  <path id="パス_15624-2" data-name="パス 15624" d="M115.2,785.9v3.712l2.1,1.26v-3.712Z" transform="translate(-115.158 -785.886)" fill="url(#linear-gradient-182)"/>
+                  <path id="パス_15625-2" data-name="パス 15625" d="M117.143,810.479,115,809.232l.028-.532,2.115,1.261Z" transform="translate(-114.986 -805.493)" fill="url(#linear-gradient-183)"/>
+                  <path id="パス_15626-2" data-name="パス 15626" d="M115.292,789.778l-.392-.238V785.8l.392.21Z" transform="translate(-114.9 -785.8)" fill="url(#linear-gradient-184)"/>
+                </g>
+              </g>
+              <g id="グループ_5997-2" data-name="グループ 5997" transform="translate(1.162 28.908)">
+                <g id="グループ_5992-2" data-name="グループ 5992" transform="translate(10.336 5.967)">
+                  <path id="パス_15627-2" data-name="パス 15627" d="M188.9,779.5v3.712l2.115,1.261v-3.712Z" transform="translate(-188.872 -779.486)" fill="url(#linear-gradient-185)"/>
+                  <path id="パス_15628-2" data-name="パス 15628" d="M191.1,804.337,189,803.1v-.5l2.1,1.219Z" transform="translate(-188.958 -799.351)" fill="url(#linear-gradient-126)"/>
+                  <path id="パス_15629-2" data-name="パス 15629" d="M189.092,783.364l-.392-.224.014-3.74.392.224Z" transform="translate(-188.7 -779.4)" fill="url(#linear-gradient-187)"/>
+                </g>
+                <g id="グループ_5993-2" data-name="グループ 5993" transform="translate(7.773 4.482)">
+                  <path id="パス_15630-2" data-name="パス 15630" d="M170.6,768.8v3.712l2.115,1.26v-3.711Z" transform="translate(-170.572 -768.8)" fill="url(#linear-gradient-188)"/>
+                  <path id="パス_15631-2" data-name="パス 15631" d="M172.629,793.551,170.5,792.3v-.5l2.129,1.233Z" transform="translate(-170.486 -788.579)" fill="url(#linear-gradient-129)"/>
+                  <path id="パス_15632-2" data-name="パス 15632" d="M170.778,772.764l-.378-.238.028-3.726.392.224Z" transform="translate(-170.4 -768.8)" fill="url(#linear-gradient-130)"/>
+                </g>
+                <g id="グループ_5994-2" data-name="グループ 5994" transform="translate(5.14 2.941)">
+                  <path id="パス_15633-2" data-name="パス 15633" d="M151.8,757.9v3.712l2.1,1.261v-3.712Z" transform="translate(-151.772 -757.886)" fill="url(#linear-gradient-191)"/>
+                  <path id="パス_15634-2" data-name="パス 15634" d="M154,782.723l-2.1-1.219V781l2.1,1.219Z" transform="translate(-151.858 -777.751)" fill="url(#linear-gradient-192)"/>
+                  <path id="パス_15635-2" data-name="パス 15635" d="M151.992,761.764l-.392-.224V757.8l.392.21Z" transform="translate(-151.6 -757.8)" fill="url(#linear-gradient-193)"/>
+                </g>
+                <g id="グループ_5995-2" data-name="グループ 5995" transform="translate(2.535 1.415)">
+                  <path id="パス_15636-2" data-name="パス 15636" d="M133.3,747v3.712l2.115,1.26v-3.711Z" transform="translate(-133.258 -746.986)" fill="url(#linear-gradient-194)"/>
+                  <path id="パス_15637-2" data-name="パス 15637" d="M135.157,771.665,133,770.432l.042-.532,2.115,1.261Z" transform="translate(-133 -766.679)" fill="url(#linear-gradient-135)"/>
+                  <path id="パス_15638-2" data-name="パス 15638" d="M133.392,750.878l-.392-.224V746.9l.392.224Z" transform="translate(-133 -746.9)" fill="url(#linear-gradient-136)"/>
+                </g>
+                <g id="グループ_5996-2" data-name="グループ 5996" transform="translate(0 0)">
+                  <path id="パス_15639-2" data-name="パス 15639" d="M115.2,736.814v3.712l2.1,1.26v-3.712l-2.1-1.275Z" transform="translate(-115.158 -736.8)" fill="url(#linear-gradient-197)"/>
+                  <path id="パス_15640-2" data-name="パス 15640" d="M117.143,761.565,115,760.332l.028-.532,2.115,1.26Z" transform="translate(-114.986 -756.579)" fill="url(#linear-gradient-168)"/>
+                  <path id="パス_15641-2" data-name="パス 15641" d="M115.292,740.778l-.392-.224V736.8l.392.224Z" transform="translate(-114.9 -736.8)" fill="url(#linear-gradient-139)"/>
+                </g>
+              </g>
+              <g id="グループ_6000-2" data-name="グループ 6000" transform="translate(15.491 3.838)">
+                <g id="グループ_5998-2" data-name="グループ 5998" transform="translate(0 0)">
+                  <path id="パス_15642-2" data-name="パス 15642" d="M221.556,561.764l-4.356-2.521,2.507-1.443,4.356,2.521Z" transform="translate(-217.2 -557.8)" fill="#fff"/>
+                  <path id="パス_15643-2" data-name="パス 15643" d="M250.807,576.388l-2.507,1.443v-.588l2.507-1.443Z" transform="translate(-243.944 -573.279)" fill="#787371"/>
+                  <path id="パス_15644-2" data-name="パス 15644" d="M221.556,571.209,217.2,568.7v-.6l4.356,2.521Z" transform="translate(-217.2 -566.657)" fill="#d6ccc2"/>
+                </g>
+                <g id="グループ_5999-2" data-name="グループ 5999" transform="translate(1.219 0.378)">
+                  <path id="パス_15645-2" data-name="パス 15645" d="M228.729,562.951l-2.829-1.625,1.429-.826,2.815,1.625Z" transform="translate(-225.9 -560.5)" fill="#fff"/>
+                  <path id="パス_15646-2" data-name="パス 15646" d="M247.515,572.618l-1.415.812v-.5l1.415-.826Z" transform="translate(-243.271 -570.475)" fill="#787371"/>
+                  <path id="パス_15647-2" data-name="パス 15647" d="M228.729,568.529,225.9,566.9v-.5l2.829,1.625Z" transform="translate(-225.9 -565.574)" fill="#d6ccc2"/>
+                </g>
+              </g>
+              <g id="グループ_6003-2" data-name="グループ 6003" transform="translate(8.614 8.474)">
+                <g id="グループ_6001-2" data-name="グループ 6001" transform="translate(0 0)">
+                  <path id="パス_15648-2" data-name="パス 15648" d="M172.456,594.864l-4.356-2.521,2.493-1.443,4.356,2.507Z" transform="translate(-168.1 -590.9)" fill="#fff"/>
+                  <path id="パス_15649-2" data-name="パス 15649" d="M201.693,609.4l-2.493,1.443v-.588l2.493-1.457Z" transform="translate(-194.844 -606.293)" fill="#787371"/>
+                  <path id="パス_15650-2" data-name="パス 15650" d="M172.456,604.309l-4.356-2.521V601.2l4.356,2.521Z" transform="translate(-168.1 -599.757)" fill="#d6ccc2"/>
+                </g>
+                <g id="グループ_6002-2" data-name="グループ 6002" transform="translate(1.219 0.364)">
+                  <path id="パス_15651-2" data-name="パス 15651" d="M179.615,595.951l-2.815-1.625,1.429-.826,2.815,1.639Z" transform="translate(-176.8 -593.5)" fill="#fff"/>
+                  <path id="パス_15652-2" data-name="パス 15652" d="M198.329,605.7l-1.429.826v-.518l1.429-.812Z" transform="translate(-194.085 -603.561)" fill="#787371"/>
+                  <path id="パス_15653-2" data-name="パス 15653" d="M179.615,601.543l-2.815-1.625V599.4l2.815,1.625Z" transform="translate(-176.8 -598.574)" fill="#d6ccc2"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g id="グループ_10411" data-name="グループ 10411">
+        <path id="パス_22485" data-name="パス 22485" d="M1.279-12.577H13.832v1.9H3.207v12.1H1.279Zm11.632,0h1.94V-.819A3.12,3.12,0,0,1,14.66.392a1.355,1.355,0,0,1-.7.682,3.442,3.442,0,0,1-1.235.3q-.743.058-1.819.058A3.854,3.854,0,0,0,10.754.8Q10.639.452,10.5.108a4.816,4.816,0,0,0-.288-.6q.465.028.933.035t.837,0l.517,0a.473.473,0,0,0,.318-.092.391.391,0,0,0,.094-.3ZM2.325-6.63H13.851v1.9H2.325Zm4.667-4.913H8.907v5.861H6.992Z" transform="translate(640.5 1313.781)" fill="#262626"/>
+        <path id="パス_22486" data-name="パス 22486" d="M-47.209,0V-2.116Q-44.8-4.425-43-6.286A23.093,23.093,0,0,0-40.206-9.68a5.356,5.356,0,0,0,.992-2.874,3.6,3.6,0,0,0-.315-1.579,2.256,2.256,0,0,0-.936-1,3.027,3.027,0,0,0-1.514-.352,3.142,3.142,0,0,0-1.845.585,10,10,0,0,0-1.542,1.337l-2.029-2a10.117,10.117,0,0,1,2.645-2.091,6.9,6.9,0,0,1,3.255-.718,6.4,6.4,0,0,1,3.054.7,5.053,5.053,0,0,1,2.04,1.961,5.818,5.818,0,0,1,.731,2.967,6.7,6.7,0,0,1-.869,3.18,18.953,18.953,0,0,1-2.286,3.287q-1.417,1.667-3.075,3.4.706-.089,1.546-.156t1.487-.067h4.057V0Zm22.088,0V-10.886q0-.809.057-1.94t.088-1.94h-.106q-.344.72-.716,1.444t-.767,1.475l-2.868,4.541H-19.5v2.828H-33.012V-7l6.893-11.029h4.427V0Zm13.688.345A7.657,7.657,0,0,1-14.6-.283a5.383,5.383,0,0,1-2.206-1.745,4.264,4.264,0,0,1-.81-2.57,4.21,4.21,0,0,1,.443-1.976,5.342,5.342,0,0,1,1.16-1.5,7.578,7.578,0,0,1,1.562-1.094v-.1A7.234,7.234,0,0,1-16.2-11.056a4.216,4.216,0,0,1-.7-2.429,4.6,4.6,0,0,1,.727-2.6,4.781,4.781,0,0,1,1.983-1.692,6.637,6.637,0,0,1,2.877-.6,6.209,6.209,0,0,1,2.84.61,4.52,4.52,0,0,1,1.87,1.713,4.885,4.885,0,0,1,.667,2.578,3.98,3.98,0,0,1-.347,1.654,5.136,5.136,0,0,1-.893,1.367A7.239,7.239,0,0,1-8.322-9.43v.12A8.684,8.684,0,0,1-6.764-8.2a4.843,4.843,0,0,1,1.133,1.51A4.76,4.76,0,0,1-5.208-4.6a4.31,4.31,0,0,1-.779,2.512A5.3,5.3,0,0,1-8.166-.307,7.667,7.667,0,0,1-11.433.345Zm1.169-10.654a5.505,5.505,0,0,0,.984-1.418,3.547,3.547,0,0,0,.335-1.512,2.9,2.9,0,0,0-.291-1.323,2.125,2.125,0,0,0-.839-.9,2.57,2.57,0,0,0-1.319-.32A2.328,2.328,0,0,0-13-15.194a2.17,2.17,0,0,0-.656,1.709A2.135,2.135,0,0,0-13.2-12.1a4,4,0,0,0,1.216.974A17.912,17.912,0,0,0-10.263-10.309Zm-1.091,8.054a3.3,3.3,0,0,0,1.41-.286,2.213,2.213,0,0,0,.961-.843,2.489,2.489,0,0,0,.349-1.348A2.1,2.1,0,0,0-8.943-5.9a2.982,2.982,0,0,0-.863-.851,8.936,8.936,0,0,0-1.3-.709q-.746-.337-1.641-.7a4.813,4.813,0,0,0-1.227,1.378,3.4,3.4,0,0,0-.479,1.771,2.553,2.553,0,0,0,.412,1.447A2.752,2.752,0,0,0-12.92-2.6,3.551,3.551,0,0,0-11.354-2.255Zm9.4,7.595-.773-2A5.388,5.388,0,0,0-.486,1.849,3,3,0,0,0,.282-.184L.16-2.8l1.3,2.17a1.824,1.824,0,0,1-.653.4A2.306,2.306,0,0,1,.035-.1,2.46,2.46,0,0,1-1.558-.666a1.952,1.952,0,0,1-.7-1.608,1.967,1.967,0,0,1,.7-1.582A2.527,2.527,0,0,1,.132-4.449a2.241,2.241,0,0,1,1.95.963,4.551,4.551,0,0,1,.679,2.66,6.069,6.069,0,0,1-1.225,3.8A7.127,7.127,0,0,1-1.959,5.339ZM11.441.345A5.291,5.291,0,0,1,8.124-.74,6.9,6.9,0,0,1,5.935-3.924a14.979,14.979,0,0,1-.776-5.16,14.679,14.679,0,0,1,.776-5.126,6.672,6.672,0,0,1,2.189-3.114,5.408,5.408,0,0,1,3.317-1.05,5.366,5.366,0,0,1,3.307,1.05,6.686,6.686,0,0,1,2.176,3.114A14.73,14.73,0,0,1,17.7-9.084a15.031,15.031,0,0,1-.773,5.16A6.914,6.914,0,0,1,14.748-.74,5.251,5.251,0,0,1,11.441.345Zm0-2.873a2.034,2.034,0,0,0,1.435-.592,4.137,4.137,0,0,0,.985-2.025,17.077,17.077,0,0,0,.356-3.938,16.64,16.64,0,0,0-.356-3.909,3.861,3.861,0,0,0-.985-1.956,2.1,2.1,0,0,0-1.435-.557,2.114,2.114,0,0,0-1.426.557,3.878,3.878,0,0,0-1.007,1.956,16.1,16.1,0,0,0-.369,3.909,16.518,16.518,0,0,0,.369,3.938A4.154,4.154,0,0,0,10.015-3.12,2.046,2.046,0,0,0,11.441-2.528ZM26.182.345A5.291,5.291,0,0,1,22.865-.74a6.9,6.9,0,0,1-2.189-3.184,14.979,14.979,0,0,1-.776-5.16,14.679,14.679,0,0,1,.776-5.126,6.672,6.672,0,0,1,2.189-3.114,5.408,5.408,0,0,1,3.317-1.05,5.366,5.366,0,0,1,3.307,1.05,6.686,6.686,0,0,1,2.176,3.114,14.73,14.73,0,0,1,.773,5.126,15.031,15.031,0,0,1-.773,5.16A6.914,6.914,0,0,1,29.489-.74,5.251,5.251,0,0,1,26.182.345Zm0-2.873a2.034,2.034,0,0,0,1.435-.592A4.138,4.138,0,0,0,28.6-5.146a17.077,17.077,0,0,0,.356-3.938,16.64,16.64,0,0,0-.356-3.909,3.861,3.861,0,0,0-.985-1.956,2.1,2.1,0,0,0-1.435-.557,2.114,2.114,0,0,0-1.426.557,3.878,3.878,0,0,0-1.007,1.956,16.1,16.1,0,0,0-.369,3.909,16.518,16.518,0,0,0,.369,3.938A4.154,4.154,0,0,0,24.756-3.12,2.046,2.046,0,0,0,26.182-2.528ZM40.923.345A5.291,5.291,0,0,1,37.606-.74a6.9,6.9,0,0,1-2.189-3.184,14.979,14.979,0,0,1-.776-5.16,14.679,14.679,0,0,1,.776-5.126,6.672,6.672,0,0,1,2.189-3.114,5.408,5.408,0,0,1,3.317-1.05,5.366,5.366,0,0,1,3.307,1.05,6.686,6.686,0,0,1,2.176,3.114,14.73,14.73,0,0,1,.773,5.126,15.031,15.031,0,0,1-.773,5.16A6.914,6.914,0,0,1,44.23-.74,5.251,5.251,0,0,1,40.923.345Zm0-2.873a2.034,2.034,0,0,0,1.435-.592,4.137,4.137,0,0,0,.985-2.025A17.077,17.077,0,0,0,43.7-9.084a16.64,16.64,0,0,0-.356-3.909,3.861,3.861,0,0,0-.985-1.956,2.1,2.1,0,0,0-1.435-.557,2.114,2.114,0,0,0-1.426.557,3.878,3.878,0,0,0-1.007,1.956,16.1,16.1,0,0,0-.369,3.909,16.518,16.518,0,0,0,.369,3.938A4.154,4.154,0,0,0,39.5-3.12,2.046,2.046,0,0,0,40.923-2.528Z" transform="translate(589.5 1315.781)" fill="#262626"/>
+        <path id="パス_22487" data-name="パス 22487" d="M9.024-6.894a2.949,2.949,0,0,1-1.417-.341,7.4,7.4,0,0,1-1.189-.793,12.707,12.707,0,0,0-1.074-.793,1.957,1.957,0,0,0-1.088-.341,1.788,1.788,0,0,0-1.093.383A3.641,3.641,0,0,0,2.2-7.53L.973-8.39a5.324,5.324,0,0,1,1.612-1.851,3.154,3.154,0,0,1,1.734-.575,2.893,2.893,0,0,1,1.422.349,8.119,8.119,0,0,1,1.177.788q.545.44,1.067.789a1.928,1.928,0,0,0,1.088.349,1.8,1.8,0,0,0,1.093-.379,3.573,3.573,0,0,0,.963-1.255l1.227.9A5.26,5.26,0,0,1,10.76-7.462,3.161,3.161,0,0,1,9.024-6.894Z" transform="translate(526.5 1316.781)" fill="#262626"/>
+        <path id="パス_22488" data-name="パス 22488" d="M1.279-12.577H13.832v1.9H3.207v12.1H1.279Zm11.632,0h1.94V-.819A3.12,3.12,0,0,1,14.66.392a1.355,1.355,0,0,1-.7.682,3.442,3.442,0,0,1-1.235.3q-.743.058-1.819.058A3.854,3.854,0,0,0,10.754.8Q10.639.452,10.5.108a4.816,4.816,0,0,0-.288-.6q.465.028.933.035t.837,0l.517,0a.473.473,0,0,0,.318-.092.391.391,0,0,0,.094-.3ZM2.325-6.63H13.851v1.9H2.325Zm4.667-4.913H8.907v5.861H6.992Z" transform="translate(508.5 1313.781)" fill="#262626"/>
+        <path id="パス_22489" data-name="パス 22489" d="M-33.994.345A9.219,9.219,0,0,1-36.612,0a7.891,7.891,0,0,1-2.052-.92,10.3,10.3,0,0,1-1.6-1.263l1.706-2.333a8.688,8.688,0,0,0,1.139.933,5.652,5.652,0,0,0,1.351.679,4.76,4.76,0,0,0,1.577.257,3.724,3.724,0,0,0,1.7-.371,2.778,2.778,0,0,0,1.155-1.075,3.278,3.278,0,0,0,.42-1.71,3.035,3.035,0,0,0-.862-2.317,3.14,3.14,0,0,0-2.248-.814,3.733,3.733,0,0,0-1.395.23,8.652,8.652,0,0,0-1.384.755l-1.686-1.094.514-8.988h9.895v3.087h-6.73l-.346,3.925a5.838,5.838,0,0,1,1.068-.376,4.938,4.938,0,0,1,1.154-.126,6.767,6.767,0,0,1,2.859.6A4.7,4.7,0,0,1-28.3-9.079a5.93,5.93,0,0,1,.771,3.17,6.089,6.089,0,0,1-.91,3.379A5.967,5.967,0,0,1-30.82-.389,7,7,0,0,1-33.994.345Zm15.191,0a7.657,7.657,0,0,1-3.172-.628,5.382,5.382,0,0,1-2.206-1.745,4.264,4.264,0,0,1-.81-2.57,4.21,4.21,0,0,1,.443-1.976,5.342,5.342,0,0,1,1.16-1.5,7.578,7.578,0,0,1,1.562-1.094v-.1a7.234,7.234,0,0,1-1.747-1.791,4.216,4.216,0,0,1-.7-2.429,4.6,4.6,0,0,1,.727-2.6,4.781,4.781,0,0,1,1.983-1.692,6.637,6.637,0,0,1,2.877-.6,6.209,6.209,0,0,1,2.84.61,4.52,4.52,0,0,1,1.87,1.713,4.885,4.885,0,0,1,.667,2.578,3.98,3.98,0,0,1-.347,1.654,5.136,5.136,0,0,1-.893,1.367A7.239,7.239,0,0,1-15.692-9.43v.12A8.684,8.684,0,0,1-14.135-8.2,4.843,4.843,0,0,1-13-6.689,4.76,4.76,0,0,1-12.578-4.6a4.31,4.31,0,0,1-.779,2.512A5.3,5.3,0,0,1-15.536-.307,7.667,7.667,0,0,1-18.8.345Zm1.169-10.654a5.505,5.505,0,0,0,.984-1.418,3.547,3.547,0,0,0,.335-1.512,2.9,2.9,0,0,0-.291-1.323,2.125,2.125,0,0,0-.839-.9,2.57,2.57,0,0,0-1.319-.32,2.328,2.328,0,0,0-1.607.585,2.17,2.17,0,0,0-.656,1.709,2.135,2.135,0,0,0,.452,1.389,4,4,0,0,0,1.216.974A17.912,17.912,0,0,0-17.634-10.309Zm-1.091,8.054a3.3,3.3,0,0,0,1.41-.286,2.213,2.213,0,0,0,.961-.843A2.489,2.489,0,0,0-16-4.732,2.1,2.1,0,0,0-16.314-5.9a2.982,2.982,0,0,0-.863-.851,8.936,8.936,0,0,0-1.3-.709q-.746-.337-1.641-.7a4.813,4.813,0,0,0-1.227,1.378,3.4,3.4,0,0,0-.479,1.771,2.553,2.553,0,0,0,.412,1.447,2.752,2.752,0,0,0,1.121.963A3.551,3.551,0,0,0-18.725-2.255Zm9.4,7.595-.773-2A5.388,5.388,0,0,0-7.856,1.849,3,3,0,0,0-7.089-.184L-7.21-2.8l1.3,2.17a1.824,1.824,0,0,1-.653.4A2.306,2.306,0,0,1-7.336-.1,2.46,2.46,0,0,1-8.929-.666a1.952,1.952,0,0,1-.7-1.608,1.967,1.967,0,0,1,.7-1.582,2.527,2.527,0,0,1,1.687-.594,2.241,2.241,0,0,1,1.95.963,4.551,4.551,0,0,1,.679,2.66,6.069,6.069,0,0,1-1.225,3.8A7.127,7.127,0,0,1-9.33,5.339ZM4.07.345A5.291,5.291,0,0,1,.753-.74,6.9,6.9,0,0,1-1.435-3.924a14.979,14.979,0,0,1-.776-5.16,14.679,14.679,0,0,1,.776-5.126A6.672,6.672,0,0,1,.753-17.323a5.408,5.408,0,0,1,3.317-1.05,5.366,5.366,0,0,1,3.307,1.05A6.686,6.686,0,0,1,9.553-14.21a14.73,14.73,0,0,1,.773,5.126,15.031,15.031,0,0,1-.773,5.16A6.914,6.914,0,0,1,7.377-.74,5.251,5.251,0,0,1,4.07.345Zm0-2.873A2.034,2.034,0,0,0,5.505-3.12,4.137,4.137,0,0,0,6.49-5.146a17.077,17.077,0,0,0,.356-3.938,16.64,16.64,0,0,0-.356-3.909,3.861,3.861,0,0,0-.985-1.956,2.1,2.1,0,0,0-1.435-.557,2.114,2.114,0,0,0-1.426.557,3.878,3.878,0,0,0-1.007,1.956,16.1,16.1,0,0,0-.369,3.909,16.518,16.518,0,0,0,.369,3.938A4.154,4.154,0,0,0,2.645-3.12,2.046,2.046,0,0,0,4.07-2.528ZM18.811.345A5.291,5.291,0,0,1,15.494-.74a6.9,6.9,0,0,1-2.189-3.184,14.979,14.979,0,0,1-.776-5.16,14.679,14.679,0,0,1,.776-5.126,6.672,6.672,0,0,1,2.189-3.114,5.408,5.408,0,0,1,3.317-1.05,5.366,5.366,0,0,1,3.307,1.05,6.686,6.686,0,0,1,2.176,3.114,14.73,14.73,0,0,1,.773,5.126,15.031,15.031,0,0,1-.773,5.16A6.914,6.914,0,0,1,22.118-.74,5.251,5.251,0,0,1,18.811.345Zm0-2.873a2.034,2.034,0,0,0,1.435-.592,4.138,4.138,0,0,0,.985-2.025,17.077,17.077,0,0,0,.356-3.938,16.64,16.64,0,0,0-.356-3.909,3.861,3.861,0,0,0-.985-1.956,2.1,2.1,0,0,0-1.435-.557,2.114,2.114,0,0,0-1.426.557,3.878,3.878,0,0,0-1.007,1.956,16.1,16.1,0,0,0-.369,3.909,16.518,16.518,0,0,0,.369,3.938A4.154,4.154,0,0,0,17.386-3.12,2.046,2.046,0,0,0,18.811-2.528ZM33.552.345A5.291,5.291,0,0,1,30.236-.74a6.9,6.9,0,0,1-2.189-3.184,14.979,14.979,0,0,1-.776-5.16,14.679,14.679,0,0,1,.776-5.126,6.672,6.672,0,0,1,2.189-3.114,5.408,5.408,0,0,1,3.317-1.05,5.366,5.366,0,0,1,3.307,1.05,6.686,6.686,0,0,1,2.176,3.114,14.73,14.73,0,0,1,.773,5.126,15.031,15.031,0,0,1-.773,5.16A6.914,6.914,0,0,1,36.859-.74,5.251,5.251,0,0,1,33.552.345Zm0-2.873a2.034,2.034,0,0,0,1.435-.592,4.137,4.137,0,0,0,.985-2.025,17.077,17.077,0,0,0,.356-3.938,16.64,16.64,0,0,0-.356-3.909,3.861,3.861,0,0,0-.985-1.956,2.1,2.1,0,0,0-1.435-.557,2.114,2.114,0,0,0-1.426.557,3.878,3.878,0,0,0-1.007,1.956,16.1,16.1,0,0,0-.369,3.909,16.518,16.518,0,0,0,.369,3.938A4.154,4.154,0,0,0,32.127-3.12,2.046,2.046,0,0,0,33.552-2.528Z" transform="translate(464.5 1315.781)" fill="#262626"/>
+        <path id="パス_22490" data-name="パス 22490" d="M87,.5H0v-1H87Z" transform="translate(566 1279.5)" fill="#262626"/>
+        <path id="パス_22491" data-name="パス 22491" d="M-10.22-11.234h6.99v1.64h-6.99Zm.008,3.347h7.049v1.6h-7.049Zm-.078,3.313h7.03v1.629h-7.03Zm-1.089-6.66h1.727V-6.6q0,.91-.1,1.963A13.675,13.675,0,0,1-10.135-2.5a8.486,8.486,0,0,1-.828,2.045A6.257,6.257,0,0,1-12.4,1.259a3.845,3.845,0,0,0-.361-.418Q-13,.6-13.255.38A3.762,3.762,0,0,0-13.7.045a5.669,5.669,0,0,0,1.264-1.5,6.9,6.9,0,0,0,.694-1.7,10.166,10.166,0,0,0,.3-1.765q.068-.882.068-1.687Zm7.365,0h1.785V-.882a2.657,2.657,0,0,1-.2,1.159A1.326,1.326,0,0,1-3.12.9a3.838,3.838,0,0,1-1.261.272q-.757.052-1.854.052A3.665,3.665,0,0,0-6.4.645Q-6.515.323-6.654,0a4,4,0,0,0-.279-.546q.5.025,1.01.036t.911.009l.564,0A.5.5,0,0,0-4.111-.6a.409.409,0,0,0,.1-.307ZM2.407-8.307H5.181V-7.18H2.407Zm.456-3.545H4.43v2.19H2.863ZM2.144-3.438H5.918V.418H2.144V-.865H4.486V-2.158H2.144ZM.606-10.729h6.12v2.27h-1.4v-.968H1.951v.968H.606Zm.781,7.291H2.8V1H1.387ZM4.908-8.307h.267l.248-.061.954.435a8.411,8.411,0,0,1-1.255,2.36,8.959,8.959,0,0,1-1.83,1.8,10.453,10.453,0,0,1-2.2,1.238,5.146,5.146,0,0,0-.383-.627,4.131,4.131,0,0,0-.473-.58,8.344,8.344,0,0,0,1.981-1A7.889,7.889,0,0,0,3.863-6.236,5.875,5.875,0,0,0,4.908-8.075ZM2.824-9.293l1.367.349A8.168,8.168,0,0,1,2.945-6.925,9.024,9.024,0,0,1,1.3-5.375,2.831,2.831,0,0,0,1-5.7q-.2-.185-.4-.373A3.387,3.387,0,0,0,.24-6.362,6.8,6.8,0,0,0,1.758-7.64,6.017,6.017,0,0,0,2.824-9.293ZM1.57-6.083l.881-1.005,1.133.747q.615.407,1.23.826t1.16.812q.545.393.92.705L5.941-2.82q-.35-.324-.879-.734T3.93-4.409q-.6-.444-1.213-.878T1.57-6.083Zm5.19-5.262h6.582v1.433H6.761ZM8.692-5.694v.862h2.773v-.862Zm0,2.033v.871h2.773v-.871Zm0-4.054v.859h2.773v-.859ZM7.183-8.962h5.871v7.419H7.183ZM9.22-10.577l1.835.215q-.206.636-.438,1.254T10.2-8.043L8.8-8.3q.087-.33.165-.729t.148-.8Q9.186-10.244,9.22-10.577ZM8.343-1.5,9.69-.636a7.519,7.519,0,0,1-.864.709A9.9,9.9,0,0,1,7.77.731a10.351,10.351,0,0,1-1.07.5A6.419,6.419,0,0,0,6.2.7Q5.894.391,5.627.171A7.942,7.942,0,0,0,6.654-.292a8.827,8.827,0,0,0,.968-.6A5.149,5.149,0,0,0,8.343-1.5ZM10.3-.65l1.22-.773q.383.263.815.589t.825.652a7.879,7.879,0,0,1,.648.592l-1.3.856a6.153,6.153,0,0,0-.6-.6q-.376-.338-.8-.688T10.3-.65Z" transform="translate(539 1284)" fill="#262626"/>
+        <path id="パス_22492" data-name="パス 22492" d="M87,.5H0v-1H87Z" transform="translate(425 1279.5)" fill="#262626"/>
+      </g>
+    </g>
+    <g id="グループ_10241" data-name="グループ 10241" transform="translate(49.359 -141)">
+      <rect id="長方形_1624" data-name="長方形 1624" width="722" height="48" rx="5" transform="translate(309.64 1321)" fill="#e38e6f"/>
+      <path id="パス_22484" data-name="パス 22484" d="M-68.346-9.941h8.636v2h-8.636Zm9.51-3.164h2.094V-2.994h-2.094Zm-6.066-.411h2.112v15.1H-64.9Zm10.329-1.437h2.141V-1.028A3.767,3.767,0,0,1-52.65.426a1.528,1.528,0,0,1-.777.766,4.6,4.6,0,0,1-1.462.336q-.9.081-2.142.077A5.1,5.1,0,0,0-57.2.89q-.122-.4-.273-.812a4.958,4.958,0,0,0-.317-.7q.89.032,1.674.039t1.06,0a.571.571,0,0,0,.367-.1.446.446,0,0,0,.115-.351Zm-6.713-.268,1.535,1.65a22.219,22.219,0,0,1-2.516.812q-1.383.364-2.833.628t-2.822.458a4.225,4.225,0,0,0-.255-.866,6.9,6.9,0,0,0-.379-.82q.98-.158,1.987-.357t1.966-.434q.96-.235,1.811-.5A13.379,13.379,0,0,0-61.286-15.221ZM-64.918-9l1.451.643q-.342,1.012-.8,2.087t-1,2.108A22.214,22.214,0,0,1-66.407-2.22,10.851,10.851,0,0,1-67.652-.648a4.716,4.716,0,0,0-.3-.706q-.2-.381-.409-.757t-.391-.654a11.847,11.847,0,0,0,1.153-1.3,17.136,17.136,0,0,0,1.081-1.579q.512-.843.924-1.706A15.218,15.218,0,0,0-64.918-9Zm1.812,1.824q.266.17.751.555t1.037.837q.552.452,1.014.839t.654.557l-1.227,1.86q-.294-.364-.726-.844t-.909-.981q-.478-.5-.928-.949t-.784-.748Zm15.768-6.914h11.047v2.056H-47.338Zm0,4.15h11.083v2.014H-47.338ZM-47.374-5.7h11.189v2.038H-47.374Zm-1.207-8.393h2.137v6.476q0,1.07-.095,2.323A19.93,19.93,0,0,1-46.9-2.768a12,12,0,0,1-.772,2.427,7.389,7.389,0,0,1-1.344,2.056,3.506,3.506,0,0,0-.48-.488Q-49.81.951-50.142.7a5.027,5.027,0,0,0-.572-.387,6.68,6.68,0,0,0,1.171-1.8,9.781,9.781,0,0,0,.638-2.031,15.054,15.054,0,0,0,.267-2.1q.058-1.051.058-2.005Zm11.53,0H-34.9V-.927A3.3,3.3,0,0,1-35.116.406a1.5,1.5,0,0,1-.759.734,4.119,4.119,0,0,1-1.4.32q-.846.065-2.08.047A5.694,5.694,0,0,0-39.626.469a8.545,8.545,0,0,0-.425-1.032q.517.032,1.039.039t.93,0l.574,0a.546.546,0,0,0,.357-.1.441.441,0,0,0,.1-.334Zm-5.98.822h2.183V1.391h-2.183Zm17.39-1.6h2.478q-.036.76-.126,1.944t-.328,2.635a22.728,22.728,0,0,1-.728,3.035,18.194,18.194,0,0,1-1.326,3.156,15.008,15.008,0,0,1-2.124,3,14.048,14.048,0,0,1-3.122,2.554A5.224,5.224,0,0,0-31.693.57a7.836,7.836,0,0,0-1.048-.833A12.375,12.375,0,0,0-29.7-2.568,12.85,12.85,0,0,0-27.715-5.3a14.779,14.779,0,0,0,1.186-2.88,19.582,19.582,0,0,0,.6-2.748q.18-1.3.219-2.323T-25.641-14.864Zm2.4.477q.018.34.069,1.082t.219,1.768a21.985,21.985,0,0,0,.495,2.224,17.505,17.505,0,0,0,.884,2.459,14.989,14.989,0,0,0,1.388,2.463A12.124,12.124,0,0,0-18.184-2.16,11.81,11.81,0,0,0-15.42-.383,6.323,6.323,0,0,0-16.379.5a6.052,6.052,0,0,0-.705.95A12.16,12.16,0,0,1-19.978-.516,13.365,13.365,0,0,1-22.087-3,16.78,16.78,0,0,1-23.54-5.725a20.533,20.533,0,0,1-.928-2.728,24.593,24.593,0,0,1-.523-2.49q-.175-1.153-.242-2t-.1-1.233ZM-14.6-5.9h9.105v1.743H-14.6Zm.211-6.354h8.837v1.7h-8.837Zm3.035,5.07,2,.421q-.448.926-.965,1.924t-1.018,1.919q-.5.921-.939,1.651l-1.89-.575q.434-.694.935-1.613t1-1.9Q-11.741-6.339-11.353-7.187ZM-8.8-4.7l1.986.176A9,9,0,0,1-7.56-2.086,5.429,5.429,0,0,1-8.876-.358,7.039,7.039,0,0,1-10.868.83a15.869,15.869,0,0,1-2.784.8A3.826,3.826,0,0,0-14,.678a4.435,4.435,0,0,0-.526-.831,11.147,11.147,0,0,0,2.958-.733A4.248,4.248,0,0,0-9.747-2.307,6.034,6.034,0,0,0-8.8-4.7Zm1.271-10.381,1.824.723q-.44.6-.858,1.188t-.772,1l-1.387-.621q.308-.472.651-1.124A11.369,11.369,0,0,0-7.533-15.076Zm-3.426-.233h1.982v8.373H-10.96Zm-2.988.957L-12.394-15a8.965,8.965,0,0,1,.667,1.142,5.537,5.537,0,0,1,.425,1.1l-1.651.726a5.233,5.233,0,0,0-.376-1.123A10.467,10.467,0,0,0-13.947-14.352Zm3.044,2.942,1.4.848a9.5,9.5,0,0,1-1.131,1.435,13.849,13.849,0,0,1-1.468,1.349,11.993,11.993,0,0,1-1.547,1.054,9.481,9.481,0,0,0-.492-.819,4.387,4.387,0,0,0-.612-.759A8.524,8.524,0,0,0-13.291-9.1a10.4,10.4,0,0,0,1.37-1.092A6.129,6.129,0,0,0-10.9-11.411Zm1.748.523q.248.116.694.37t.959.55q.513.3.934.55t.6.388L-7.107-7.538q-.248-.24-.644-.577t-.847-.7q-.451-.361-.867-.689t-.714-.532Zm4.85-1.15H2.311v2H-4.306Zm.2-3.272,2.183.315a34.475,34.475,0,0,1-.73,3.586A22.242,22.242,0,0,1-3.745-8.2a12.325,12.325,0,0,1-1.476,2.58A4.164,4.164,0,0,0-5.7-6.115q-.315-.286-.652-.571t-.578-.462A9.306,9.306,0,0,0-5.617-9.37a18.212,18.212,0,0,0,.928-2.807A27.274,27.274,0,0,0-4.109-15.309Zm3.268,4.5,2.211.2A26.561,26.561,0,0,1,.163-5.189,12.551,12.551,0,0,1-2.094-1.154,11.569,11.569,0,0,1-5.811,1.675a5.72,5.72,0,0,0-.324-.63Q-6.352.669-6.6.3a4.47,4.47,0,0,0-.46-.591A9.447,9.447,0,0,0-3.739-2.634,9.9,9.9,0,0,0-1.788-6.109,21.8,21.8,0,0,0-.841-10.81Zm-2.238.372A25.526,25.526,0,0,0-2.032-6.166,12.828,12.828,0,0,0-.231-2.66,8.027,8.027,0,0,0,2.536-.291,5.7,5.7,0,0,0,2,.249q-.292.332-.551.687a6.529,6.529,0,0,0-.426.651,9.489,9.489,0,0,1-2.99-2.792,14.985,14.985,0,0,1-1.9-3.973,35.557,35.557,0,0,1-1.172-4.946Zm-9.5,8.608L-11.424-3.3q1.056.4,2.113.923T-7.349-1.3A14.814,14.814,0,0,1-5.829-.26l-1.5,1.537A11.943,11.943,0,0,0-8.742.211q-.848-.559-1.838-1.091A21.961,21.961,0,0,0-12.579-1.831ZM19.367-15.295l2.119.621a14.169,14.169,0,0,1-1.155,1.949A16.286,16.286,0,0,1,18.9-10.963a14.908,14.908,0,0,1-1.515,1.421,5.121,5.121,0,0,0-.517-.477q-.327-.269-.662-.523t-.59-.417a10.808,10.808,0,0,0,2.153-1.914A10.182,10.182,0,0,0,19.367-15.295Zm-.147,1.9h12.4v1.9H18.7ZM16.009-9.2H32.282v1.93H16.009ZM16.3-4.983H32.02v1.93H16.3Zm5.341-7.736h1.8v8.744h-1.8Zm-3.2,0h1.912v8.764H18.447Zm6.329,0h1.8v8.764h-1.8Zm3.167,0h1.982v8.764H27.943ZM21.1-2.048l2-.229q.18.816.311,1.775a15.4,15.4,0,0,1,.149,1.62l-2.123.311q0-.442-.04-1.038T21.286-.847Q21.212-1.488,21.1-2.048ZM24.68-2l2.03-.347q.228.532.445,1.145t.38,1.19a9.756,9.756,0,0,1,.239,1.033l-2.161.425A13.3,13.3,0,0,0,25.256-.2Q24.991-1.17,24.68-2Zm3.579-.1,2.069-.647q.42.55.859,1.2T32.013-.26A9.7,9.7,0,0,1,32.625.883l-2.213.739A9.621,9.621,0,0,0,29.867.485q-.353-.642-.778-1.323T28.259-2.1Zm-10.4-.575,2.1.509A11.877,11.877,0,0,1,19.108-.1a7.744,7.744,0,0,1-1.2,1.737L15.825.8A6.553,6.553,0,0,0,17-.734,9.1,9.1,0,0,0,17.858-2.677ZM44.7-13.8h2.01V-3.619H44.7Zm3.238-1.184h2.075V-.939a3.728,3.728,0,0,1-.2,1.356,1.486,1.486,0,0,1-.692.753,3.7,3.7,0,0,1-1.285.336,17.9,17.9,0,0,1-1.824.081,7.606,7.606,0,0,0-.254-1.08,8.971,8.971,0,0,0-.4-1.1q.7.018,1.327.027t.862.005a.462.462,0,0,0,.3-.083.4.4,0,0,0,.088-.3ZM37.9-15.175h2.052V1.6H37.9ZM41.53-6.342h1.944v4.614A3.488,3.488,0,0,1,43.349-.7a1.151,1.151,0,0,1-.521.643,2.235,2.235,0,0,1-.912.28,9.954,9.954,0,0,1-1.2.039,4.343,4.343,0,0,0-.193-.928,7.4,7.4,0,0,0-.336-.9q.371.018.687.018t.44,0a.189.189,0,0,0,.214-.214Zm-7.04,0H42.3v1.926H36.416V.169H34.49Zm-.7-3.249H43.9v1.958H33.789Zm1.879-3.3h7.525v1.954H35.279Zm-.5-2.061,1.986.4a23.4,23.4,0,0,1-.773,2.784,14.349,14.349,0,0,1-1,2.312,4.835,4.835,0,0,0-.551-.286q-.343-.155-.7-.292t-.617-.224A9.748,9.748,0,0,0,34.5-12.4,18.981,18.981,0,0,0,35.169-14.955ZM60.231-11.19h6.207v1.758H60.231ZM57.136-.76q.818-.124,1.889-.3T61.3-1.452q1.2-.209,2.4-.427L63.865,0q-1.559.358-3.14.709t-2.875.629Zm1.873-13.729H61.1V-.261H59.009Zm1.223,0h7.187v8.42H60.231V-7.924h5.05v-4.709h-5.05ZM63.983-7.3a15.854,15.854,0,0,0,.929,2.986A8.922,8.922,0,0,0,66.429-1.89,6.434,6.434,0,0,0,68.677-.261a6.605,6.605,0,0,0-.5.526,7.406,7.406,0,0,0-.514.665q-.238.348-.391.626A7.51,7.51,0,0,1,64.834-.456a10.92,10.92,0,0,1-1.612-2.907A22.744,22.744,0,0,1,62.2-7.007Zm2.606,1.359,1.692,1.175q-.742.716-1.56,1.413t-1.5,1.177l-1.339-1.03q.428-.356.926-.822T65.784-5A11.6,11.6,0,0,0,66.589-5.942ZM52.455-14.517h4.491v1.926H54.469V1.625H52.455Zm3.9,0h.375l.3-.078,1.469.846q-.24.786-.528,1.67t-.581,1.743q-.293.86-.576,1.566a5.393,5.393,0,0,1,1.147,1.976,6.436,6.436,0,0,1,.258,1.717,4.409,4.409,0,0,1-.2,1.475,1.83,1.83,0,0,1-.648.895,1.674,1.674,0,0,1-.5.257,3.98,3.98,0,0,1-.567.139,4.833,4.833,0,0,1-.589.041q-.331.005-.663,0a6.048,6.048,0,0,0-.135-.968,3.347,3.347,0,0,0-.348-.962q.253.026.46.028t.372,0a1.285,1.285,0,0,0,.289-.046.966.966,0,0,0,.253-.114.679.679,0,0,0,.245-.385,2.323,2.323,0,0,0,.069-.641A4.825,4.825,0,0,0,56-6.811,4.973,4.973,0,0,0,54.928-8.54q.2-.6.408-1.344t.4-1.49q.192-.747.354-1.4t.266-1.087Z" transform="translate(670.64 1351.781)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,381 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  ラベル管理でIT機器を棚卸
+  ----------------
+*/
+
+.is_inventory {
+
+  .containers-s {
+    padding: 120px 15px;
+    @media #{vars.$sp} {
+      padding: 40px 15px;
+    }
+  }
+
+  .hero-col2 {
+    &__img {
+      img {
+        width: 490px;
+        @media #{vars.$sp} {
+          width: 75%;
+        }
+      }
+    }
+  }
+
+  .merit {
+    .lead {
+      font-weight: normal;
+      text-align: left;
+      &.mb30 {
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &.mb0 {
+        margin-bottom: 0;
+      }
+    }
+    .group {
+      border: 5px solid #F5F5F5;
+      padding: 50px 70px 60px;
+      @media #{vars.$sp} {
+        border: 3px solid #F5F5F5;
+        padding: 15px 15px 20px;
+      }
+      &:not(:last-child) {
+        margin-bottom: 60px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        font-size: clamp(16px, (24 / vars.$max * 100vw), 24px);
+        font-weight: bold;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #CCC;
+        margin-bottom: 30px;
+        @media #{vars.$sp} {
+          padding-bottom: 10px;
+          margin-bottom: 15px;
+        }
+        span {
+          display: inline-block;
+          color: #B81C21;
+          padding: 5px 1.5em;
+          margin-right: 1.5em;
+          font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          @media #{vars.$sp} {
+            margin-bottom: 10px;
+          }
+          b {
+            display: inline-block;
+            padding-left: 25px;
+            position: relative;
+            &::before {
+              content: " ";
+              position: absolute;
+              top: 0;
+              bottom: 0;
+              left: 0;
+              margin: auto;
+              font-size: clamp(18px, (27 / vars.$max * 100vw), 27px);
+              line-height: 1;
+              color: #B81C21;
+              @media #{vars.$sp} {
+                line-height: 1.4;
+              }
+            }
+            &::after {
+              content: "";
+              position: absolute;
+              top: 0;
+              bottom: 0;
+              right: -30px;
+              margin: auto;
+              width: 13px;
+              height: 13px;
+              border-top: 1px solid #262626;
+              border-right: 1px solid #262626;
+              transform: rotate(45deg);
+            }
+            &.v1 {
+              &::before {
+                content: "1";
+              }
+            }
+            &.v2 {
+              &::before {
+                content: "2";
+              }
+            }
+            &.v3 {
+              &::before {
+                content: "3";
+              }
+            }
+          }
+        }
+        &.flex {
+          @media #{vars.$sp} {
+            flex-direction: column;
+            align-items: flex-start;
+          }
+        }
+      }
+      &__img {
+        width: 95%;
+        margin: 0 auto 40px;
+        @media #{vars.$sp} {
+          width: 100%;
+          margin: 0 auto 20px;
+        }
+      }
+      .item {
+        &__box {
+          width: calc(100% - 45% - 50px);
+          @media #{vars.$sp} {
+            width: 100%;
+          }
+          small {
+            display: block;
+            margin-top: 30px;
+            font-size: clamp(10px, (14 / vars.$max * 100vw), 14px);
+            @media #{vars.$sp} {
+              margin-top: 15px;
+            }
+          }
+        }
+        &__img {
+          width: 45%;
+          @media #{vars.$sp} {
+            width: 100%;
+            margin-bottom: 15px;
+          }
+        }
+      }
+    }
+  }
+
+  .label {
+    background: #F9F5EE;
+    .lead {
+      font-weight: normal;
+      margin-bottom: 65px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    .area {
+      &__box {
+        padding: 40px 60px 70px;
+        @media #{vars.$sp} {
+          padding: 20px 15px 30px;
+        }
+      }
+      &:not(:last-child) {
+        margin-bottom: 65px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        text-align: center;
+        font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+        font-weight: 700;
+        margin-bottom: 20px;
+        span {
+          position: relative;
+          &::before {
+            content: "";
+            position: absolute;
+            left: -1em;
+            bottom: 10px;
+            display: inline-block;
+            margin-right: 3px;
+            width: 15px;
+            height: 1px;
+            background-color: #333;
+            transform: rotate(60deg);
+            vertical-align: 0.3em;
+            @media #{vars.$sp} {
+              width: 15px;
+              left: -1.5em;
+            }
+          }
+          &::after {
+            content: "";
+            position: absolute;
+            right: -1em;
+            bottom: 10px;
+            display: inline-block;
+            margin-left: 3px;
+            width: 15px;
+            height: 1px;
+            background-color: #333;
+            transform: rotate(-60deg);
+            vertical-align: 0.3em;
+            @media #{vars.$sp} {
+              width: 15px;
+              right: -1.5em;
+            }
+          }
+        }
+      }
+      &__box {
+        background: #fff;
+        padding: 40px 60px 70px;
+        @media #{vars.$sp} {
+          padding: 20px 15px 30px;
+        }
+        .item {
+          &__img {
+            width: 15%;
+            @media #{vars.$sp} {
+              width: 150px;
+              margin: 0 auto 15px;
+            }
+          }
+          &__box {
+            width: calc(85% - 15% - 50px);
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            &--ttl {
+              font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+              font-weight: bold;
+              color: #B81C21;
+              margin-bottom: 30px;
+              @media #{vars.$sp} {
+                margin-bottom: 15px;
+              }
+              &.best {
+                padding-left: 80px;
+                position: relative;
+                @media #{vars.$sp} {
+                  padding-left: 50px;
+                }
+                &::before {
+                  content: "";
+                  position: absolute;
+                  top: 0;
+                  bottom: 0;
+                  left: 0;
+                  margin: auto;
+                  width: 60px;
+                  height: 60px;
+                  background: url("../img/is_inventory/best.svg") 50% / contain no-repeat;
+                  @media #{vars.$sp} {
+                    width: 40px;
+                    height: 40px;
+                  }
+                }
+              }
+            }
+            &--txt {
+              font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+              small {
+                margin-top: 10px;
+                display: inline-block;
+                font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+                line-height: 1.5;
+              }
+            }
+            &.full {
+              width: calc(100% - 15% - 50px);
+              @media #{vars.$sp} {
+                width: 100%;
+              }
+            }
+          }
+        }
+        &--catch {
+          text-align: center;
+          font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+          font-weight: bold;
+          span {
+            background-image: linear-gradient(to bottom, transparent 60%, #FFFF66 60%);
+          }
+        }
+        ul {
+          margin: 50px 0;
+          @media #{vars.$sp} {
+            margin: 25px 0;
+          }
+          li {
+            width: calc(100% / 2 - 20px);
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            .item {
+              &__img {
+                width: 30%;
+                @media #{vars.$sp} {
+                  width: 150px;
+                  margin: 0 auto 15px;
+                }
+              }
+              &__box {
+                width: calc(100% - 30% - 30px);
+                @media #{vars.$sp} {
+                  width: 100%;
+                }
+                &--ttl {
+                  font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+                  margin-bottom: 25px;
+                  @media #{vars.$sp} {
+                    margin-bottom: 15px;
+                  }
+                }
+                &--txt {
+                  font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .fulfillment {
+    .ttl-secondary {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    .sp-reverse {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    &__box {
+      width: calc(100% / 2 - 10px);
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      p {
+        font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+        &:not(:last-child) {
+          margin-bottom: 1em;
+        }
+      }
+    }
+    &__img {
+      width: calc(100% / 2 - 20px);
+      @media #{vars.$sp} {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+  }
+
+  .inquiry {
+    background: linear-gradient(to bottom, #F9F5EE, #EDE1D1);
+  }
+
+}

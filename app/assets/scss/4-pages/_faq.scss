@@ -1,0 +1,195 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  よくあるご質問
+  ----------------
+*/
+
+.faq {
+
+  &-anc {
+    font-size: clamp(12px, (18 / vars.$max * 100vw), 18px);
+    font-weight: bold;
+    .containers {
+      max-width: 780px;
+    }
+    ul {
+      li {
+        width: calc(100% / 3 - 20px);
+        @media #{vars.$sp} {
+          width: calc(100% / 2 - 10px);
+        }
+        a {
+          position: relative;
+          padding-left: 30px;
+          @media #{vars.$sp} {
+            padding-left: 20px;
+          }
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            width: 12px;
+            height: 12px;
+            background: url("../img/faq/arrow.svg") 50% / contain no-repeat;
+          }
+          &:hover {
+            opacity: 1;
+            color: #B81C21;
+          }
+        }
+      }
+    }
+  }
+
+  &__box {
+    .containers {
+      max-width: 880px;
+      padding: 0 15px;
+      @media #{vars.$sp} {
+        padding: 0 15px;
+      }
+    }
+    .area {
+      &:not(:last-child) {
+        margin-bottom: 100px;
+        @media #{vars.$sp} {
+          margin-bottom: 40px;
+        }
+      }
+      &__ttl {
+        font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+        font-weight: bold;
+        padding: 0 20px 10px;
+        margin-bottom: 50px;
+        border-bottom: 1px solid #B1B1B1;
+        border-left: 6px solid #B81C21;
+        position: relative;
+        @media #{vars.$sp} {
+          padding: 0 10px 5px;
+          margin-bottom: 30px;
+          border-left: 4px solid #B81C21;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          bottom: -1px;
+          left: 0;
+          width: 70px;
+          height: 1px;
+          background: #B81C21;
+          @media #{vars.$sp} {
+            width: 50px;
+          }
+        }
+      }
+      dl {
+        &:not(:last-child) {
+          margin-bottom: 20px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+        }
+        .question {
+          position: relative;
+          background: #F3F3F3;
+          padding: 15px 60px;
+          font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          font-weight: bold;
+          cursor: pointer;
+          transition: all .3s;
+          @media #{vars.$sp} {
+            font-size: 14px;
+            padding: 10px 40px;
+          }
+          &::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 18px;
+            height: 22px;
+            background: url("../img/faq/q.svg") 50% / contain no-repeat;
+            @media #{vars.$sp} {
+              top: 13px;
+              left: 15px;
+              width: 15px;
+              height: 20px;
+            }
+          }
+          &__ttl {
+            font-weight: bold;
+            position: relative;
+            &::before,&::after {
+              content: '';
+              width: 20px;
+              height: 2px;
+              background: #B81C21;
+              position: absolute;
+              top: 50%;
+              right: -30px;
+              transform: translateY(-50%);
+              @media #{vars.$sp} {
+                width: 15px;
+                height: 2px;
+              }
+            }
+            &::after {
+              transform: translateY(-50%) rotate(90deg);
+              transition: .5s;
+            }
+          }
+          &.open {
+            .question__ttl::after {
+              transform: translateY(-50%) rotate(0);
+            }
+          } 
+        }
+        .answer {
+          display: none;
+          margin-top: 15px;
+          padding: 15px 60px;
+          position: relative;
+          @media #{vars.$sp} {
+            padding: 10px 40px;
+            margin-top: 5px;
+          }
+          &::before {
+            content: "";
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 19px;
+            height: 20px;
+            background: url("../img/faq/a.svg") 50% / contain no-repeat;
+            @media #{vars.$sp} {
+              top: 13px;
+              left: 15px;
+              width: 15px;
+              height: 18px;
+            }
+          }
+          a {
+            color: #B81C21;
+            text-decoration: underline;
+            &:hover {
+              opacity: 1;
+              text-decoration: none;
+            }
+          }
+          ul {
+            margin: 1em 0;
+            padding-left: 1.5em;
+            li {
+              list-style: disc;
+            }
+          }
+        }
+      }
+    }
+  }
+
+}

@@ -1,0 +1,336 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  ボタン
+  ----------------
+*/
+.more {
+	display: block;
+  width: 310px;
+	color: #fff;
+	font-weight: 500;
+	text-align: center;
+	padding: 13px;
+	background: #2A3351;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.16);
+	position: relative;
+  border-radius: 5px;
+  margin: 0 auto;
+  border: 1px solid #2A3351;
+	@media #{vars.$sp} {
+    width: 85%;
+	}
+  &:before {
+		content: "";
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		margin: auto;
+		right: 10px;
+    width: 17px;
+    height: 17px;
+    background: url("../img/common/btn-b.svg") 50% / contain no-repeat;
+    transition: all .3s;
+	}
+  &:hover {
+    opacity: 1;
+    background: #fff;
+    color: #2A3351;
+    &::before {
+      right: 5px;
+    }
+  }
+  &.red {
+    background: #B81C22;
+    border: 1px solid #B81C22;
+    &:before {
+      background: url("../img/common/btn-r.svg") 50% / contain no-repeat;
+    }
+    &:hover {
+      background: #fff;
+      color: #B81C22;
+    }
+  }
+  &.white {
+    color: #B81C22;
+    background: #fff;
+    border: 1px solid #fff;
+    &:before {
+      background: url("../img/common/btn-r2.svg") 50% / contain no-repeat;
+    }
+    &:hover {
+      background: #B81C22;
+      color: #fff;
+    }
+  }
+  &.gray {
+    color: #B81C22;
+    background: #F5F5F5;
+    border: 1px solid #F5F5F5;
+    &:before {
+      background: url("../img/common/btn-r2.svg") 50% / contain no-repeat;
+    }
+    &:hover {
+      background: #B81C22;
+      color: #fff;
+    }
+  }
+  &.big {
+    width: 450px;
+    padding: 25px;
+    font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+    font-weight: bold;
+    @media #{vars.$sp} {
+      width: 85%;
+      padding: 15px;
+    }
+  }
+  // サムネ付きボタン
+  &.thumb {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -50px;
+      margin: auto;
+      width: 126px;
+      height: 88px;
+      background: url("../img/common/img-thumb01.png") 50% / contain no-repeat;
+      transition: all .3s;
+      @media #{vars.$sp} {
+        left: -30px;
+        width: 90px;
+        height: 55px;
+      }
+    }
+    &:hover {
+      &::after {
+        width: 136px;
+        height: 98px;
+      }
+    }
+  }
+  // 小さいボタン
+  &.small {
+    max-width: 330px;
+    padding: 10px;
+    &:before {
+      width: 6px;
+      height: 6px;
+      border-top: solid 2px #fff;
+      border-right: solid 2px #fff;
+    }
+    &:hover {
+      &::before {
+        border-top: solid 2px #F7A307;
+        border-right: solid 2px #F7A307;
+      }
+    }
+  }
+  // 最小ボタン
+  &.tiny {
+    font-size: clamp(12px, (13 / vars.$max * 100vw), 13px);
+    width: 140px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.16);
+    &:before {
+      content: none;
+    }
+  }
+}
+
+.view {
+  display: inline-block;
+  font-weight: 500;
+  padding-left: 30px;
+  position: relative;
+  &::before {
+		content: "";
+		position: absolute;
+		top: 0;
+		bottom: 0;
+    left: 0;
+		margin: auto;
+    width: 21px;
+    height: 21px;
+    background: url("../img/common/view.svg") 50% / contain no-repeat;
+    transition: all .3s;
+	}
+  &:hover {
+    opacity: 1;
+    color: #B81C21;
+    text-decoration: underline;
+  }
+}
+
+// 電話番号
+.tel {
+  display: inline-block;
+  font-size: clamp(20px, (36 / vars.$max * 100vw), 36px);
+  font-weight: 700;
+  color: #000;
+  padding-left: 35px;
+  position: relative;
+  @media #{vars.$sp} {
+    padding-left: 30px;
+  }
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    width: 22px;
+    height: 33px;
+    background: url('../img/common/tel.svg') 50% / contain no-repeat;
+    @media #{vars.$sp} {
+      width: 15px;
+      height: 25px;
+    }
+  } 
+}
+
+.txt-link {
+  color: #B81C21;
+  text-decoration: underline;
+  padding-left: 20px;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-top: 1px solid #b81c21;
+    border-right: 1px solid #b81c21;
+    transform: rotate(45deg);
+  }
+  &:hover {
+    opacity: 1;
+    text-decoration: none;
+  }
+  &.non {
+    padding-left: 0;
+    &::before {
+      content: none;
+    }
+  }
+  &.blank {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: -15px;
+      margin: auto;
+      width: 11px;
+      height: 10px;
+      background: url("../img/common/blank-r.svg") 50% / contain no-repeat;
+    }
+  }
+}
+
+// 吹き出し付きボタン
+.ctabtn {
+  position: relative;
+  width: 350px;
+  margin: 0 auto;
+  text-align: center;
+  .balloon {
+    display: inline-block;
+    position: absolute;
+    top: -60px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 2;
+    &__txt {
+      display: inline-block;
+      width: 100%;
+      font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+      font-weight: 500;
+      padding: 8px 10px;
+      background: #F4F2E9;
+      position: relative;
+      &::before {
+        content: "";
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        margin: auto;
+        width: 0;
+        height: 0;
+        border-color: #F4F2E9 rgba(0,0,0,0) rgba(0,0,0,0);
+        border-style: solid;
+        border-width: 8px 8px 0;
+        z-index: 2;
+      }
+    }
+  }
+  .tooltip {
+    margin-top: 5px;
+    font-size: clamp(12px, (13 / vars.$max * 100vw), 13px);
+    font-weight: bold;
+    color: #0D5BAB;
+    &.cW {
+      color: #fff;
+    }
+  }
+}
+
+button[type="submit"],
+button[type="button"] {
+  display: block;
+  font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+  font-weight: 500;
+  border-radius: 3px;
+  width: 250px;
+  text-align: center;
+  padding: 10px;
+  color: #fff;
+  border: 1px solid #DC1E28;
+  background: #DC1E28;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.16);
+  margin: 0 auto;
+  transition: all .3s;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 10px;
+    margin: auto;
+    width: 17px;
+    height: 17px;
+    background: url("../img/dns/common/submit.svg") 50% / contain no-repeat;
+  }
+  &:hover {
+    opacity: 1;
+    background: #fff;
+    color: #DC1E28;
+  }
+}
+
+button[type="button"] {
+  border: 1px solid #ddd;
+  background: #ddd;
+  color: #262626;
+  &::before {
+    right: auto;
+    left: 10px;
+    margin: auto;
+    background: url("../img/dns/common/button.svg") 50% / contain no-repeat;
+  }
+  &:hover {
+    color: #262626;
+  }
+}

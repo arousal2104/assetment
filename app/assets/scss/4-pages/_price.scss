@@ -1,0 +1,366 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  価格 共通
+  ----------------
+*/
+
+.price {
+
+  .fluctuation {
+    .containers {
+      max-width: 830px;
+    }
+    &__lead {
+      font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+      margin-bottom: 100px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+      a {
+        color: #B81C21;
+        text-decoration: underline;
+        &:hover {
+          opacity: 1;
+          text-decoration: none;
+        }
+      }
+    }
+    &__img {
+      margin-bottom: 80px;
+      @media #{vars.$sp} {
+        // width: 600px;
+        margin-bottom: 40px;
+      }
+    }
+    &__menu {
+      border: 1px solid #CDCDCD;
+      @media #{vars.$sp} {
+        // width: 700px;
+      }
+      &.v2 {
+        col {
+          &:nth-child(1) {
+            width: 8%;
+          }
+          &:nth-child(2) {
+            width: 18%;
+          }
+          &:nth-child(3) {
+            width: 22%;
+          }
+          &:nth-child(4) {
+            width: 17%;
+          }
+          &:nth-child(5) {
+            width: 18%;
+          }
+          &:nth-child(6) {
+            width: 17%;
+          }
+        }
+      }
+      col {
+        &:nth-child(1) {
+          width: 10%;
+        }
+        &:nth-child(2) {
+          width: 20%;
+        }
+        &:nth-child(3) {
+          width: 22%;
+        }
+        &:nth-child(4) {
+          width: 24%;
+        }
+        &:nth-child(5) {
+          width: 24%;
+        }
+      }
+      th,td {
+        padding: 10px 15px;
+        border: 1px solid #CDCDCD;
+        font-size: clamp(12px, (16 / vars.$max * 100vw), 16px);
+        @media #{vars.$sp} {
+          padding: 5px 10px;
+        }
+        &.taL {
+          text-align: left;
+        }
+      }
+      th {
+        padding: 20px;
+        background: #F3F3F3;
+        @media #{vars.$sp} {
+          padding: 10px;
+        }
+      }
+      td {
+        &.plus {
+          position: relative;
+          @media #{vars.$sp} {
+            padding-bottom: 15px;
+          }
+          &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 10px;
+            margin: auto;
+            width: 80px;
+            height: 18px;
+            background: url("../img/price/plus.svg") 50% / contain no-repeat;
+            @media #{vars.$sp} {
+              width: 60px;
+              top: auto;
+              right: 0;
+              left: 0;
+            }
+          }
+        }
+        b {
+          &.cR {
+            color: #B81C21;
+          }
+        }
+        a {
+          color: #B81C21;
+          text-decoration: underline;
+          &:hover {
+            opacity: 1;
+            text-decoration: none;
+          }
+        }
+        &.join {
+          position: relative;
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -6px;
+            background: #fff;
+            width: 10px;
+            height: 100%;
+          }
+        }
+        &.fz14 {
+          font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+        }
+      }
+    }
+    &__note {
+      margin-top: 20px;
+      font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+      @media #{vars.$sp} {
+        margin-top: 15px;
+      }
+      li {
+        counter-increment: number 1;
+        padding-left: 2.5em;
+        position: relative;
+        &::before {
+          content: "※"counter(number);
+          position: absolute;
+          top: 0;
+          left: 0;
+        }
+      }
+    }
+  }
+
+  .standard {
+    background: #F9F5EE;
+    .containers-s {
+      padding: 120px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+    }
+    .ttl-secondary {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    .summary {
+      background: #fff;
+      padding: 40px 80px 60px;
+      @media #{vars.$sp} {
+        padding: 15px;
+      }
+      &:not(:last-of-type) {
+        margin-bottom: 60px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        text-align: center;
+        margin-bottom: 50px;
+        @media #{vars.$sp} {
+          margin-bottom: 20px;
+        }
+        span {
+          display: inline-block;
+          font-size: clamp(16px, (22 / vars.$max * 100vw), 22px);
+          font-weight: bold;
+          padding: 5px 25px;
+          background: #F3F3F3;
+          @media #{vars.$sp} {
+            padding: 5px 10px;
+          }
+          small {
+            color: #B81C21;
+            font-size: clamp(14px, (18 / vars.$max * 100vw), 18px);
+          }
+        }
+      }
+      &__box {
+        &--item {
+          border: 1px solid #CCCCCC;
+          margin-bottom: 25px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+          dt, dd {
+            padding: 20px 30px;
+            border: 1px solid #CCCCCC;
+            @media #{vars.$sp} {
+              padding: 15px;
+            }
+          }
+          dt {
+            width: 150px;
+            background: #DDDDDD;
+            font-weight: bold;
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+          }
+          dd {
+            width: calc(100% - 150px);
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+          }
+        }
+        &--price {
+          margin-bottom: 40px;
+          @media #{vars.$sp} {
+            margin-bottom: 20px;
+          }
+          dt {
+            color: #B81C21;
+            font-size: clamp(18px, (22 / vars.$max * 100vw), 22px);
+            font-weight: bold;
+            padding-right: 30px;
+            position: relative;
+            @media #{vars.$sp} {
+              width: 100%;
+              padding: 0 0 20px 0;
+              text-align: center;
+            }
+            &::before {
+              content: "";
+              position: absolute;
+              top: 0;
+              bottom: 0;
+              right: 0;
+              margin: auto;
+              width: 22px;
+              height: 10px;
+              background: url("../img/common/arrow03.svg") 50% / contain no-repeat;
+              @media #{vars.$sp} {
+                left: 0;
+                top: auto;
+                transform: rotate(90deg);
+              }
+            }
+          }
+          dd {
+            font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+            font-weight: bold;
+            padding-bottom: 10px;
+            @media #{vars.$sp} {
+              width: 100%;
+              text-align: center;
+            }
+            b {
+              font-size: clamp(24px, (40 / vars.$max * 100vw), 40px);
+              color: #B81C21;
+            }
+            span {
+              color: #B81C21;
+            }
+            small {
+              font-weight: normal;
+            }
+          }
+        }
+        .card {
+          text-align: center;
+          &__box {
+            width: calc(100% / 2 - 20px);
+            position: relative;
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+            &:not(:last-child) {
+              &::before {
+                content: "";
+                position: absolute;
+                bottom: 35%;
+                right: -65px;
+                width: 80px;
+                height: 60px;
+                background: url("../img/price/bg-select.svg") 50% / contain no-repeat;
+                z-index: 3;
+                @media #{vars.$sp} {
+                  left: 0;
+                  right: 0;
+                  bottom: -50px;
+                  margin: auto;
+                  background: url("../img/price/bg-select-sp.svg") 50% / contain no-repeat;
+                }
+              }
+              @media #{vars.$sp} {
+                margin-bottom: 50px;
+              }
+            }
+            &--ttl {
+              font-size: clamp(18px, (20 / vars.$max * 100vw), 20px);
+              font-weight: bold;
+              margin-bottom: 15px;
+              &.v2 {
+                color: #DB5C35;
+              }
+            }
+            &--img {
+              padding: 40px 30px 30px;
+              background: #fff;
+              box-shadow: 0 0 6px rgba(0,0,0,0.16);
+              // height: 365px;
+              @media #{vars.$sp} {
+                // height: auto;
+                padding: 15px;
+              }
+              img {
+                // display: block;
+                // margin-top: auto;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .inquiry {
+    background: linear-gradient(to bottom, #F9F5EE, #EDE1D1);
+  }
+
+}
+
+
+

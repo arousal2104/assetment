@@ -1,0 +1,107 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  実績・事例
+  ----------------
+*/
+
+.casestudy {
+
+  .hero-lower {
+    &__lead {
+      font-weight: 500;
+      span {
+        font-size: clamp(18px, (23 / vars.$max * 100vw), 23px);
+        font-weight: bold;
+      }
+      small {
+        font-size: clamp(16px, (18 / vars.$max * 100vw), 18px);
+        font-weight: bold;
+      }
+    }
+  }
+
+  .marketing {
+    .containers-s {
+      padding: 80px 15px;
+      @media #{vars.$sp} {
+        padding: 40px 15px;
+      }
+    }
+    .ttl-secondary {
+      small {
+        font-size: clamp(14px, (16 / vars.$max * 100vw), 16px);
+        font-weight: 500;
+      }
+    }
+    &__box {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+      &--list {
+        padding-left: 1.5em;
+        li {
+          width: calc(100% / 4);
+          list-style: disc;
+          @media #{vars.$sp} {
+            width: 100%;
+          }
+          &:not(:last-child) {
+            margin-bottom: 10px;
+          }
+          &::marker {
+            color: #B81C22;
+          }
+        }
+      }
+      .note {
+        font-size: clamp(12px, (14 / vars.$max * 100vw), 14px);
+        margin-top: 30px;
+        @media #{vars.$sp} {
+          margin-top: 20px;
+        }
+      }
+    }
+    &__summary {
+      background: #fff;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.16);
+      padding: 40px;
+      @media #{vars.$sp} {
+        padding: 15px;
+      }
+      &--ttl {
+        font-size: clamp(18px, (24 / vars.$max * 100vw), 24px);
+        font-weight: bold;
+        color: #B81C21;
+        text-align: center;
+        margin-bottom: 50px;
+        @media #{vars.$sp} {
+          margin-bottom: 20px;
+        }
+      }
+      &--graph {
+        li {
+          width: calc(100% / 2 - 60px);
+          @media #{vars.$sp} {
+            width: 100%;
+          }
+          div {
+            font-size: clamp(12px, (13 / vars.$max * 100vw), 13px);
+          }
+        }
+      }
+    }
+  }
+
+  // .voice {
+  //   .note {
+  //     margin-top: 0;
+  //   }
+  // }
+
+  .inquiry {
+    background: linear-gradient(to bottom, #F9F5EE, #EDE1D1);
+  }
+
+}

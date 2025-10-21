@@ -1,0 +1,67 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  ニュース
+  ----------------
+*/
+
+.content {
+
+  &__box {
+    position: relative;
+    .ttl-primary-lower {
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+        margin-bottom: 30px;
+      }
+    }
+    .group {
+      &:not(:last-child) {
+        margin-bottom: 60px;
+        @media #{vars.$sp} {
+          margin-bottom: 30px;
+        }
+      }
+      &__ttl {
+        font-size: clamp(18px, (22 / vars.$max * 100vw), 22px);
+        font-weight: bold;
+        padding: 0 0 10px 25px;
+        border-bottom: 1px solid #B1B1B1;
+        border-left: 6px solid #B81C21;
+        font-weight: bold;
+        margin-bottom: 30px;
+        position: relative;
+        @media #{vars.$sp} {
+          padding: 0 0 10px 15px;
+          border-left: 4px solid #B81C21;
+          margin-bottom: 20px;
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          bottom: -1px;
+          width: 70px;
+          height: 1px;
+          background: #B81C21;
+        }
+      }
+      &__txt {
+        p {
+          &:not(:last-child) {
+            margin-bottom: 1em;
+          }
+        }
+        a {
+          color: #B81C21;
+          text-decoration: underline;
+          &:hover {
+            opacity: 1;
+            text-decoration: none;
+          }
+        }
+      }
+    }
+  }
+
+}

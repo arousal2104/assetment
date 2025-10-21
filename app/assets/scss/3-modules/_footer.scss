@@ -1,0 +1,199 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  Footer
+  ----------------
+*/
+footer {
+  border-top: 1px solid #EEEEEE;
+  background: #F5F5F5;
+}
+
+.lp-footer {
+	padding: 10px;
+  background: #1B2030;
+  text-align: center;
+  color: rgba(255,255,255,0.7);
+  font-size: 10px;
+}
+
+.footer {
+  .containers {
+    max-width: 1070px;
+    padding: 80px 15px 75px;
+    @media #{vars.$sp} {
+      padding: 35px 15px;
+    }
+  }
+  .aside {
+    width: 300px;
+    @media #{vars.$sp} {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    &__img {
+      width: inherit;
+      margin-bottom: 30px;
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+      }
+    }
+    &__txt {
+      font-size: 12px;
+      margin-bottom: 30px;
+      @media #{vars.$sp} {
+        margin-bottom: 15px;
+        font-size: 11px;
+      }
+    }
+    &__btn {
+      width: 180px;
+      text-align: center;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 500;
+      background: #B81C22;
+      border-radius: 3px;
+      padding: 8px;
+      &:not(:last-child) {
+        background: #2A3351;
+        margin-bottom: 10px;
+      }
+    }
+  }
+  .nav {
+    width: calc(100% - 300px - 20px);
+    @media #{vars.$sp} {
+      width: 100%;
+      justify-content: space-between;
+    }
+    &__list {
+      font-weight: 500;
+      @media #{vars.$sp} {
+        width: calc(100% / 2 - 10px);
+      }
+      &--ttl {
+        font-size: 14px;
+        position: relative;
+        padding-left: 1em;
+        margin-bottom: 10px;
+        &::before {
+          content: '';
+          width: 4px;
+          height: 4px;
+          border-top: solid 1px #4F4F4F;
+          border-right: solid 1px #4F4F4F;
+          position: absolute;
+          left: 0;
+          top: 10px;
+          transform: rotate(45deg);
+        }
+        &.disabled {
+          padding-left: 0;
+          &::before {
+            content: none;
+          }
+        }
+        &.blank {
+          position: relative;
+          &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: -15px;
+            margin: auto;
+            width: 10px;
+            height: 9px;
+            background: url("../img/common/blank.svg") 50% / contain no-repeat;
+          }
+        }
+        @media #{vars.$sp} {
+          font-size: 13px;
+        }
+        &:hover {
+          opacity: 1;
+          text-decoration: underline;
+        }
+      }
+      &--txt {
+        font-size: 12px;
+        margin-bottom: 20px;
+        color: #4F4F4F;
+        @media #{vars.$sp} {
+          font-size: 11px;
+          margin-bottom: 15px;
+          padding-left: 0.5em;
+        }
+        li {
+          &:not(:last-child) {
+            margin-bottom: 10px;
+          }
+          a {
+            position: relative;
+            padding-left: 1em;
+            &::before {
+              content: '';
+              width: 4px;
+              height: 4px;
+              border-top: solid 1px #4F4F4F;
+              border-right: solid 1px #4F4F4F;
+              position: absolute;
+              left: 0;
+              top: 10px;
+              transform: rotate(45deg);
+            }
+            &:hover {
+              opacity: 1;
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+  .copy {
+    font-size: clamp(10px, (12 / vars.$max * 100vw), 12px);
+    font-weight: 500;
+    border-top: 1px solid #ccc;
+    &__box {
+      max-width: 1070px;
+      padding: 35px;
+      margin: 0 auto;
+      @media #{vars.$sp} {
+        padding: 20px;
+      }
+      &--nav {
+        @media #{vars.$sp} {
+          margin-bottom: 20px;
+        }
+        .blank {
+          position: relative;
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: -15px;
+            margin: auto;
+            width: 10px;
+            height: 9px;
+            background: url("../img/common/blank.svg") 50% / contain no-repeat;
+          }
+        }
+        a {
+          &:hover {
+            opacity: 1;
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+    .flex.gap30 {
+      gap: clamp(15px, (30 / 1200 * 100vw), 30px);
+      @media #{vars.$sp} {
+        gap: 5px 20px;
+      }
+    }
+  }
+}

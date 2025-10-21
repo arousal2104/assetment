@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="41" viewBox="0 0 40 41">
+  <g id="グループ_2986" data-name="グループ 2986" transform="translate(-1385 -714)">
+    <rect id="長方形_103" data-name="長方形 103" width="40" height="41" transform="translate(1385 714)" fill="#1b2030"/>
+    <g id="グループ_469" data-name="グループ 469" transform="translate(1397 726)">
+      <path id="パス_1" data-name="パス 1" d="M8.557,9.058a.5.5,0,0,1-.5-.5V.5H0A.5.5,0,0,1-.5,0,.5.5,0,0,1,0-.5H9.057V8.558A.5.5,0,0,1,8.557,9.058Z" transform="translate(2.085 6.051) rotate(-45)" fill="#fff"/>
+      <path id="パス_20" data-name="パス 20" d="M277,772.6a.5.5,0,0,1-.5-.5v-15.66a.5.5,0,0,1,1,0V772.1A.5.5,0,0,1,277,772.6Z" transform="translate(-268.864 -756.29)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

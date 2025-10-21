@@ -1,0 +1,59 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+
+  <section class="hero-lower core">
+    <div class="containers">
+      <div class="breadcrumb">
+        <ul class="flex fS">
+          <li><a href="/">TOP</a></li>
+          <li><a href="">Assetment Neo for 情シス</a></li>
+          <li>機能一覧</li>
+        </ul>
+      </div>
+      <div class="hero-lower__sub">Assetment Neo for 情シス</div>
+      <h1 class="ttl-primary-lower">機能一覧</h1>
+      <div class="hero-lower__lead">Assetment Neo for 情シスは、セキュリティ対策と物品管理の効率化を<br>実現する機能をワンセットでご提供しています。</div>
+    </div>
+  </section>
+
+  <nav class="pagination">
+		<div class="nav-links">
+      <a class="prev page-numbers" href="#"><span>Previous</span></a>
+      <a class="page-numbers" href="#">1</a>
+      <span class="page-numbers current">2</span>
+      <a class="page-numbers" href="#">3</a>
+      <a class="next page-numbers" href="#"><span>Next</span></a>
+    </div>
+	</nav>
+
+  <div class="brand">
+    <div class="brand__in">
+      <h3 class="brand__ttl">Assetment Neo for 情シスなら<br>「ラベル管理の棚卸」を簡単に実現できます！</h3>
+      <div class="speech"><span>「対象物を限定した棚卸で、<br class="sp-only">少しでも棚卸の労力を減らしたい」という方はこちら</span></div>
+      <a href="#" class="more gray">ラベル管理の棚卸をさらに詳しくみる</a>
+    </div>
+  </div>
+
+</main>
+
+{% endblock %}

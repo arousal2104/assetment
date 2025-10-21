@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="106" viewBox="0 0 205 106">
+  <g id="グループ_7700" data-name="グループ 7700" transform="translate(-1016 -1183)">
+    <rect id="長方形_1823" data-name="長方形 1823" width="205" height="106" transform="translate(1016 1183)" fill="#fff" opacity="0"/>
+    <g id="グループ_7692" data-name="グループ 7692" transform="translate(-2)">
+      <g id="グループ_7672" data-name="グループ 7672" transform="translate(25)">
+        <rect id="長方形_1829" data-name="長方形 1829" width="48" height="42" transform="translate(1063 1211)" fill="#293351"/>
+        <rect id="長方形_1830" data-name="長方形 1830" width="13" height="14" transform="translate(1081 1211)" fill="#293351"/>
+        <path id="長方形_1830_-_アウトライン" data-name="長方形 1830 - アウトライン" d="M0,0V14H13V0H0M-1-1H14V15H-1Z" transform="translate(1081 1211)" fill="#fff"/>
+      </g>
+      <g id="グループ_7673" data-name="グループ 7673" transform="translate(10)">
+        <path id="パス_16322" data-name="パス 16322" d="M11538.149-11114.351a2.492,2.492,0,0,1-1.768-.732l-17.149-17.149a2.5,2.5,0,0,1,0-3.535,2.5,2.5,0,0,1,3.535,0l17.149,17.149a2.5,2.5,0,0,1,0,3.535A2.492,2.492,0,0,1,11538.149-11114.351Z" transform="translate(-10392 12352)" fill="#293351"/>
+        <circle id="楕円形_167" data-name="楕円形 167" cx="14" cy="14" r="14" transform="translate(1115 1204)" fill="#fff"/>
+        <path id="楕円形_167_-_アウトライン" data-name="楕円形 167 - アウトライン" d="M14,5a9,9,0,1,0,9,9,9.01,9.01,0,0,0-9-9m0-5A14,14,0,1,1,0,14,14,14,0,0,1,14,0Z" transform="translate(1115 1204)" fill="#293351"/>
+      </g>
+    </g>
+  </g>
+</svg>

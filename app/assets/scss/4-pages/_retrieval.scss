@@ -1,0 +1,72 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  検索結果
+  ----------------
+*/
+
+.retrieval {
+
+  .hero-non {
+    position: relative;
+  }
+
+  .containers-s {
+    padding: 120px 15px;
+    @media #{vars.$sp} {
+      padding: 40px 15px;
+    }
+  }
+
+  .output {
+
+    .ttl-primary-lower {
+
+    }
+
+    .local {
+      display: block;
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+      &__ttl {
+        font-size: clamp(16px, (18 / vars.$max * 100vw), 18px);
+        margin-bottom: 15px;
+        color: #b81c22;
+        font-weight: 500;
+      }
+      &__box {
+        &--img {
+          text-align: center;
+          width: 150px;
+          @media #{vars.$sp} {
+            width: 100px;
+          }
+          img {
+            object-fit: contain;
+          }
+          &.hidden {
+            display: none;
+          }
+        }
+        &--txt {
+          overflow: hidden;
+          display: -webkit-box;
+          text-overflow: ellipsis;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 3;
+          width: calc(100% - 150px - 30px);
+          @media #{vars.$sp} {
+            width: calc(100% - 100px - 20px);
+          }
+        }
+      }
+    }
+
+  }
+
+
+
+}
+
+
+

@@ -1,0 +1,44 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  thanks
+  ----------------
+*/
+
+.thanks {
+
+  .containers {
+    text-align: center;
+    padding: 70px 30px 100px;
+    @media #{vars.$sp} {
+      padding: 35px 15px 50px;
+    }
+  }
+
+  .ttl-primary-lower {
+    font-size: clamp(20px, (35 / vars.$max * 100vw), 35px);
+  }
+
+  .lead {
+    font-size: clamp(14px, (20 / vars.$max * 100vw), 20px);
+    font-weight: normal;
+    margin-bottom: 40px;
+    @media #{vars.$sp} {
+      margin-bottom: 20px;
+    }
+    p {
+      &:not(:last-child) {
+        margin-bottom: 1em;
+      }
+      small {
+        font-weight: 500;
+      }
+      a {
+        opacity: 1;
+        text-decoration: underline;
+      }
+    }
+  }
+
+}
+

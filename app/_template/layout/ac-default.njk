@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+{% include 'partial/meta.njk' %}
+{# Custom head #}
+{%- block customHead %}
+{% endblock -%}
+</head>
+<body class="{% if page %}{{ page }}{% endif %}">
+  {% include 'partial/ac-header.njk' %}
+  {# Page content #}
+  {%- block content %}
+  {% endblock -%}
+
+  {% include 'partial/footer.njk' %}
+  <script src="/assets/js/all.min.js"></script>
+  <script src="//cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+  <script>
+    $('[data-fancybox]').fancybox({
+      zoom: false, // ズーム機能を無効化
+      clickContent: false // 画像クリック時のズーム動作を無効化
+    });
+  </script>
+  {# Custom js #}
+  {%- block customJs %}
+  {% endblock -%}
+</body>
+</html>

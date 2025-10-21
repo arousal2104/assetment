@@ -1,0 +1,76 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  modal
+  ----------------
+*/
+
+// .modal-wrapper {
+//   width: 100%;
+//   height: 100%;
+//   position: fixed;
+//   top: 0;
+//   left: 0;
+//   background: rgba(0,0,0,0.5);
+//   pointer-events: none;
+//   opacity: 0;
+//   transition: 0.25s ease-out;
+//   z-index: 9;
+// }
+
+// .modal-wrapper.show {
+//   opacity: 1;
+//   pointer-events: all;
+// }
+
+// .modal-image {
+//   position: absolute;
+//   // width: 80vw;
+//   // max-height: 80%;
+//   max-width: 75vw;
+//   top: 50%;
+//   left: 50%;
+//   transform: translate(-50%, -50%);
+//   object-fit: contain;
+//   opacity: 0;
+//   transition: 0.5s ease-out;
+//   @media #{vars.$sp} {
+//     max-width: 80%;
+//   }
+// }
+
+// .modal-image.show {
+//   opacity: 1;
+// }
+
+.image {
+  cursor: pointer;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    width: 22px;
+    height: 22px;
+    background: url("../img/common/zoom.svg") 50% / contain no-repeat;
+    @media #{vars.$sp} {
+      // width: 30px;
+      // height: 30px;
+      z-index: 20;
+    }
+  }
+  &.non {
+    &::before {
+      content: none;
+    }
+  }
+}
+
+.fancybox-image, .fancybox-spaceball {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: auto;
+}
